@@ -2,7 +2,7 @@
 <html lang="fa" dir="rtl">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>V2GURD | فروشگاه اینترنت امن و پایدار</title>
   <meta name="description" content="V2GURD ارائه‌دهنده سرویس‌های اینترنت امن، سریع و پایدار شامل WireGuard، V2Box و JumpJump با پشتیبانی ۲۴ ساعته.">
@@ -16,7 +16,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://v2gurd.github.io/-v2guard.github.io/">
 
-  <meta name="theme-color" content="#1d6fe8">
+  <meta name="theme-color" content="#0c6b5b">
 
   <link rel="manifest" href="manifest.json">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,25 +27,25 @@
 
   <style>
     :root{
-      --primary:#1d6fe8;
-      --primary-dark:#1450b8;
-      --primary-soft:#e6f0ff;
-      --gold:#e11d48;
-      --gold-soft:#ffe9ee;
+      --primary:#087765;
+      --primary-dark:#05594d;
+      --primary-soft:#e8f5f1;
+      --gold:#b78935;
+      --gold-soft:#fbf5e8;
 
-      --ink:#0f1c33;
-      --muted:#5d6e8c;
+      --ink:#14211f;
+      --muted:#687673;
       --muted-2:#8b9895;
 
-      --bg:#eef4ff;
+      --bg:#f5f7f6;
       --surface:#ffffff;
-      --surface-2:#f6f9ff;
-      --border:#dbe6f7;
-      --border-strong:#c7d7f0;
+      --surface-2:#f9fbfa;
+      --border:#e4ebe8;
+      --border-strong:#d5dfdc;
 
-      --success:#1a8fd8;
+      --success:#16845e;
       --danger:#c74848;
-      --warning:#be123c;
+      --warning:#a9781f;
       --purple:#6946c6;
 
       --shadow-sm:0 4px 16px rgba(20,33,31,.05);
@@ -253,7 +253,7 @@
       place-items:center;
       font-size:16px;
       font-weight:900;
-      box-shadow:0 7px 18px rgba(29,111,232,.2);
+      box-shadow:0 7px 18px rgba(8,119,101,.2);
     }
 
     .brand-text{
@@ -473,7 +473,7 @@
     .btn-primary{
       background:var(--primary);
       color:#fff;
-      box-shadow:0 8px 20px rgba(29,111,232,.16);
+      box-shadow:0 8px 20px rgba(8,119,101,.16);
     }
 
     .btn-primary:hover{
@@ -990,7 +990,7 @@
     }
 
     .product-features li::before{
-      content:"";
+      content:"✓";
       color:var(--success);
       font-weight:900;
     }
@@ -1606,7 +1606,7 @@
     }
 
     .rules-list li::before{
-      content:"";
+      content:"✓";
       color:var(--primary);
       font-weight:900;
       margin-left:7px;
@@ -2672,316 +2672,124 @@
     .account-status.rejected{background:#fff2f2;color:var(--danger)}
     .subscription-value{margin-top:8px;padding:8px;border-radius:8px;background:var(--surface-2);border:1px dashed var(--border-strong);direction:ltr;text-align:left;font-size:9px;overflow:auto;white-space:nowrap}
     .account-empty{padding:14px;border:1px dashed var(--border-strong);border-radius:11px;color:var(--muted);text-align:center;font-size:9px}
-
-    /* TEMPORARILY HIDE ALL OLD STORE PRODUCTS UNTIL NEW PRODUCTS ARE ADDED */
-    #wireguardProducts:empty::after,
-    #v2boxProducts:empty::after,
-    #jumpjumpProducts:empty::after {
-      content: "در حال آماده‌سازی محصولات جدید هستیم. به‌زودی برمی‌گردیم.";
-      display: block;
-      width: 100%;
-      padding: 28px 18px;
-      text-align: center;
-      color: #64748b;
-      background: #f8fafc;
-      border: 1px dashed #cbd5e1;
-      border-radius: 16px;
-      font-weight: 700;
-      grid-column: 1 / -1;
-    }
 </style>
-<style>
-<!-- V2GURD CLEAN TRUST-FIRST THEME -->
-/* V2GURD clean trust-first visual refresh. Layout and functionality remain unchanged. */
+  <meta name="theme-color" content="#15182b">
+  <style id="v2gurd-editorial-redesign">
+
+/* V2GURD — editorial cinematic redesign inspired by Haldoren's composition,
+   with an original midnight / cobalt / coral / warm-ivory palette. */
 :root{
- --primary:#2563eb!important;--primary-dark:#1d4ed8!important;--primary-soft:#eff6ff!important;
- --gold:#2563eb!important;--gold-soft:#eff6ff!important;
- --ink:#172033!important;--muted:#64748b!important;--muted-2:#94a3b8!important;
- --bg:#f8fafc!important;--surface:#fff!important;--surface-2:#f8fafc!important;
- --border:#e2e8f0!important;--border-strong:#cbd5e1!important;
- --success:#15803d!important;--danger:#dc2626!important;--warning:#d97706!important;--purple:#475569!important;
- --shadow-sm:0 1px 3px rgba(15,23,42,.05)!important;
- --shadow:0 4px 16px rgba(15,23,42,.06)!important;
- --shadow-lg:0 12px 32px rgba(15,23,42,.08)!important;
- --radius-sm:8px!important;--radius:12px!important;--radius-lg:16px!important;--radius-xl:20px!important;
+  --primary:#5965e8 !important;
+  --primary-dark:#3945c4 !important;
+  --primary-soft:#e9eaff !important;
+  --gold:#ff806b !important;
+  --gold-soft:#fff0eb !important;
+  --ink:#15182b !important;
+  --muted:#697087 !important;
+  --muted-2:#9299ac !important;
+  --bg:#f4f2ed !important;
+  --surface:#fffefa !important;
+  --surface-2:#f8f6f1 !important;
+  --border:#e7e4dc !important;
+  --border-strong:#d8d4ca !important;
+  --shadow-sm:0 8px 24px rgba(21,24,43,.06) !important;
+  --shadow:0 18px 48px rgba(21,24,43,.09) !important;
+  --shadow-lg:0 30px 90px rgba(21,24,43,.16) !important;
+  --radius:18px !important;
+  --radius-lg:26px !important;
+  --radius-xl:34px !important;
 }
-html{scroll-behavior:smooth}
-body{background:#f8fafc!important;color:#172033!important;line-height:1.75}
-#bg3d{display:none!important}
-#intro{background:#fff!important}
-.intro-logo{color:#172033!important}.intro-logo span,.brand-text span{color:#2563eb!important}
-.intro-line{background:#2563eb!important;width:48px;height:2px}
-.intro-sub{letter-spacing:1.5px!important}
-.topbar{background:#172033!important;color:#e2e8f0!important;min-height:34px}
-.topbar strong{color:#fff!important}.top-dot{box-shadow:none!important;background:#22a06b!important}
-header{background:rgba(255,255,255,.98)!important;border-bottom:1px solid #e2e8f0!important;backdrop-filter:none!important}
-.brand-mark{background:#2563eb!important;box-shadow:none!important;border-radius:9px!important}
-.verified{background:#15803d!important}
-nav a{color:#475569!important;border-radius:8px!important}
-nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
-.icon-btn{border-color:#e2e8f0!important;border-radius:9px!important;box-shadow:none!important}
-.icon-btn:hover{transform:none!important;background:#f8fafc!important}
-.telegram-btn{background:#172033!important;border-radius:9px!important}
-.telegram-btn:hover{background:#1d4ed8!important;transform:none!important}
-.hero{padding:52px 0 30px!important}
-.eyebrow{background:#eff6ff!important;color:#1d4ed8!important;border:1px solid #dbeafe!important;border-radius:8px!important}
-.eyebrow-dot{background:#2563eb!important}
-.hero h1 span{color:#2563eb!important;background:none!important;-webkit-text-fill-color:#2563eb!important}
-.hero-description{color:#64748b!important}
-.btn{border-radius:9px!important;box-shadow:none!important;transform:none!important}
-.btn:hover{transform:translateY(-1px)!important;box-shadow:0 3px 8px rgba(15,23,42,.08)!important}
-.btn-primary{background:#2563eb!important;color:#fff!important}
-.btn-primary:hover{background:#1d4ed8!important}
-.btn-dark{background:#172033!important}.btn-gold,.btn-purple{background:#475569!important}
-.hero-card,.card,.plan-card,.price-card,.content-box,.wd-card{border:1px solid #e2e8f0!important;border-radius:14px!important;box-shadow:0 3px 12px rgba(15,23,42,.045)!important;background:#fff!important}
-.hero-card{animation:none!important;transform:none!important;overflow:hidden}
-.hero-card::before,.hero-card::after,.content-box::before,.content-box::after{display:none!important;animation:none!important}
-.card:hover,.plan-card:hover,.price-card:hover,.hero-card:hover{transform:none!important;box-shadow:0 5px 16px rgba(15,23,42,.07)!important}
-/* Replace decorative gradient panels with calm solid surfaces. */
-.cart-drawer{background:#fff!important;border-left:1px solid #e2e8f0!important;box-shadow:-12px 0 35px rgba(15,23,42,.12)!important}
-.cart-drawer::before,.cart-header::after,.total-row::after,.cart-item::before{display:none!important;animation:none!important}
-.cart-header{background:#172033!important;color:#fff!important}
-.cart-header h2{color:#fff!important;text-shadow:none!important}
-.cart-close{background:rgba(255,255,255,.12)!important;border-radius:8px!important}
-.cart-item{border:1px solid #e2e8f0!important;border-radius:10px!important;box-shadow:none!important;animation:none!important}
-.cart-item:hover{transform:none!important;border-color:#cbd5e1!important;box-shadow:0 2px 8px rgba(15,23,42,.05)!important}
-.cart-item-price{background:none!important;color:#1d4ed8!important;-webkit-text-fill:#1d4ed8!important}
-.qty-btn{background:#2563eb!important;box-shadow:none!important;border-radius:7px!important}
-.coupon button{background:#2563eb!important;box-shadow:none!important}
-.total-row{background:#f1f5f9!important;color:#334155!important}
-.total-price{color:#172033!important;text-shadow:none!important}
-.cart-count{background:#2563eb!important;animation:none!important}
-#page-support .inner-hero-box,.wd-sum{background:#172033!important;box-shadow:none!important}
-#page-support .inner-hero-box::before{display:none!important;animation:none!important}
-#page-support .content-box{background:#fff!important;border:1px solid #e2e8f0!important;box-shadow:0 3px 12px rgba(15,23,42,.045)!important}
-#page-support .content-box::after{display:none!important}
-#page-support .field input:focus,#page-support .field textarea:focus,.field input:focus{border-color:#2563eb!important;box-shadow:0 0 0 3px rgba(37,99,235,.10)!important;transform:none!important}
-#signupNote{background:#f8fafc!important;border:1px solid #e2e8f0!important;color:#475569!important}
-#signupNote strong{color:#1d4ed8!important}
-.sup-live{background:#f0fdf4!important;border:1px solid #dcfce7!important;color:#166534!important}
-.wd-opt{border:1px solid #e2e8f0!important;border-radius:10px!important}
-.wd-opt.on{border-color:#2563eb!important;background:#eff6ff!important}
-.wd-opt:hover{border-color:#93c5fd!important}
-.wd-sum{border-radius:14px!important}
-.rv,.rv.in{opacity:1!important;transform:none!important;transition:none!important}
-*{scrollbar-color:#cbd5e1 #f1f5f9}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
-@media(max-width:900px){.hero{padding:32px 0 22px!important}.hero-grid{gap:24px!important}.hero h1{letter-spacing:-.7px!important}}
-
-</style>
-<style id="v2gurd-mobile-catalog-fix">
-
-.store-db-product{display:flex!important;flex-direction:column!important;gap:0!important;overflow:hidden!important;padding:0!important}
-.store-product-image{display:block;width:100%;height:180px;object-fit:cover;background:#e8eadf}
-.store-product-placeholder{background:linear-gradient(135deg,#242a22,#47533d)}
-.store-db-content{display:flex;flex-direction:column;align-items:flex-start;gap:9px;padding:18px;flex:1}
-.store-db-content h3{font-size:18px;line-height:1.6;margin:0;color:#171a18}
-.store-db-description{font-size:13px;line-height:1.9;color:#6d746d;margin:0}
-.store-db-meta{font-size:12px;color:#6d746d}
-.store-db-price{font-size:20px;font-weight:900;color:#4f7629;margin-top:auto}
-.store-db-price small{font-size:11px;font-weight:600}
-.store-db-discount{font-size:11px;color:#a33f35}
-.store-db-content .btn{width:100%;margin-top:7px}
-@media(max-width:700px){.store-product-image{height:160px}.store-db-content{padding:15px}.store-db-content h3{font-size:17px}.store-db-description{font-size:14px}}
-
-/* V2GURD mobile repair + genuinely empty legacy catalogue */
-#featuredProductSection,#catalogCategoriesSection{display:none!important}
-.store-empty-state{grid-column:1/-1;width:100%;min-height:150px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:9px;padding:28px 20px;margin:8px 0;background:#20251f;border:1px solid rgba(185,239,84,.28);border-radius:16px;text-align:center;color:#f5f6ef}
-.store-empty-state strong{font-size:17px;font-weight:800;color:#c7f276}
-.store-empty-state span{max-width:440px;font-size:14px;line-height:2;color:#c5cbbf}
-@media(max-width:700px){
-  html{width:100%;overflow-x:hidden}
-  body{width:100%;overflow-x:hidden;padding-bottom:calc(82px + env(safe-area-inset-bottom))!important}
-  .container{width:calc(100% - 32px)!important;max-width:100%!important}
-  header{height:64px!important;min-height:64px!important}
-  .header-inner{width:calc(100% - 28px)!important;min-width:0!important;gap:8px!important}
-  .brand-text{font-size:18px!important;white-space:nowrap}
-  .hero{padding:42px 0 34px!important}
-  .hero-grid{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:24px!important}
-  .hero h1{font-size:clamp(29px,8vw,36px)!important;line-height:1.55!important;letter-spacing:-.7px!important;overflow-wrap:anywhere}
-  .hero-description{font-size:15px!important;line-height:2.05!important;max-width:none!important}
-  .hero-actions{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
-  .hero-actions .btn{width:100%!important;min-width:0!important;min-height:48px!important;padding:8px 9px!important;font-size:14px!important;white-space:normal!important;line-height:1.5!important}
-  .hero-visual{width:100%!important;min-width:0!important;min-height:0!important;margin:0!important}
-  .hero-card{width:100%!important;max-width:none!important;padding:16px!important;margin:0!important;border-radius:16px!important}
-  .hero-card-title{font-size:15px!important}
-  .network-card{padding:13px!important;min-width:0!important}
-  .network-route{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:7px!important}
-  .route-node{min-width:0!important;min-height:68px!important;padding:8px 4px!important;font-size:12px!important;line-height:1.5!important;overflow-wrap:anywhere}
-  .route-node small{font-size:10px!important;line-height:1.4!important}
-  .network-stats{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
-  .network-stats .stat{min-width:0!important;padding:10px!important}
-  .network-stats .stat strong{font-size:16px!important}
-  .network-stats .stat span{font-size:11px!important}
-  .section{padding:34px 0!important}
-  .section-title{font-size:23px!important;line-height:1.5!important}
-  .section-description{font-size:14px!important;line-height:1.9!important}
-  .mobile-nav{height:calc(66px + env(safe-area-inset-bottom))!important;padding-bottom:env(safe-area-inset-bottom)!important;box-sizing:border-box!important;grid-template-columns:repeat(4,minmax(0,1fr))!important}
-  .mobile-nav button{font-size:11px!important;min-width:0!important;padding:7px 2px!important;line-height:1.5!important}
-  .mobile-nav button span{display:none!important}
-  .quickbar{bottom:calc(74px + env(safe-area-inset-bottom))!important}
-  .ai-fab{bottom:calc(82px + env(safe-area-inset-bottom))!important}
-  .store-empty-state{min-height:132px!important;padding:22px 14px!important}
-  .store-empty-state strong{font-size:16px!important}
-  .store-empty-state span{font-size:13px!important}
-}
-@media(max-width:390px){
-  .hero-actions{grid-template-columns:1fr!important}
-  .hero h1{font-size:29px!important}
-  .route-node{font-size:11px!important}
-}
-</style>
-
-<style id="v2gurd-final-contrast-and-store-guard">
-/* Accessible button contrast across all sections and modal states */
-.btn, .quickbar button, .mobile-nav button, .coupon button, .qty-btn, .remove-btn, .auth-tab, .icon-btn, .telegram-btn {
-  -webkit-text-fill-color: currentColor;
-  text-shadow: none !important;
-}
-.btn-primary, .btn-gold, .btn-purple, .btn-danger, .telegram-btn, .quickbar button.primary, .coupon button, .qty-btn {
-  color: #fff !important;
-  -webkit-text-fill-color: #fff !important;
-}
-.hero .btn-primary, .hero .btn-gold, .hero .btn-dark {
-  color: #171a18 !important; -webkit-text-fill-color: #171a18 !important;
-}
-.btn-outline, .auth-tab, .mobile-nav button, .quickbar button:not(.primary) {
-  color: #242a22 !important; -webkit-text-fill-color: #242a22 !important;
-}
-.btn-dark { color:#fff !important; -webkit-text-fill-color:#fff !important; }
-.btn-danger { color:#fff !important; -webkit-text-fill-color:#fff !important; }
-button:disabled, .btn:disabled { opacity:.62; }
-/* Never show hard-coded legacy plans; only database-backed active products are allowed. */
-#wireguardProducts .product-card:not(.store-db-product),
-#v2boxProducts .product-card:not(.store-db-product),
-#jumpjumpProducts .product-card:not(.store-db-product) { display:none !important; }
-#featuredProductSection { display:none !important; }
-</style>
-
-
-<style id="v2gurd-haldoren-inspired-v2">
-/* V2GURD — cinematic editorial redesign */
-:root{
- --primary:#c8f36a!important;--primary-dark:#a8d84c!important;--primary-soft:#eaf6d5!important;
- --gold:#c8f36a!important;--gold-soft:#edf7dc!important;
- --ink:#101812!important;--muted:#aab5a8!important;--muted-2:#7f8b80!important;
- --bg:#111a14!important;--surface:#18231b!important;--surface-2:#202c23!important;
- --border:rgba(222,239,215,.13)!important;--border-strong:rgba(222,239,215,.23)!important;
- --success:#c8f36a!important;--shadow-sm:0 8px 24px rgba(0,0,0,.18)!important;
- --shadow:0 18px 48px rgba(0,0,0,.24)!important;--shadow-lg:0 30px 90px rgba(0,0,0,.34)!important;
-}
-html{background:#111a14!important;scroll-padding-top:90px}
-body{background:#111a14!important;color:#f4f6ef!important}
-.topbar{background:#0b100d!important;border-bottom:1px solid rgba(200,243,106,.13)!important;color:#c5cec2!important}
-.topbar strong{color:#c8f36a!important}
-header{background:rgba(15,24,18,.91)!important;border-bottom:1px solid rgba(222,239,215,.12)!important;backdrop-filter:blur(20px)!important}
-.brand-mark{background:#c8f36a!important;color:#101812!important;border-radius:4px!important;box-shadow:none!important}
-.brand-text{color:#f4f6ef!important;letter-spacing:-.7px}
-.brand-text span{color:#c8f36a!important}
-nav a{color:#c2ccc0!important;border-radius:3px!important;font-weight:600}
-nav a:hover,nav a.active{background:rgba(200,243,106,.1)!important;color:#d4fa8b!important}
-.icon-btn{background:#18231b!important;color:#f4f6ef!important;border:1px solid var(--border)!important}
-.cart-count{background:#c8f36a!important;color:#101812!important}
-.hero{min-height:650px!important;padding:100px 0 86px!important;background:#101812!important;color:#f7f8f2!important;isolation:isolate}
-.hero:before{inset:0!important;background:linear-gradient(90deg,rgba(9,16,11,.97) 0%,rgba(9,16,11,.86) 43%,rgba(9,16,11,.30) 100%),linear-gradient(0deg,rgba(9,16,11,.45),transparent 55%),url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=2200&q=88') center/cover no-repeat!important;opacity:1!important;transform:scale(1.015);animation:v2HeroDrift 24s ease-in-out infinite alternate}
-@keyframes v2HeroDrift{from{transform:scale(1.015) translateX(0)}to{transform:scale(1.09) translateX(-1.2%)}}
-.hero-grid{grid-template-columns:1.04fr .96fr!important;gap:6vw!important;align-items:center!important}
-.hero .eyebrow{background:rgba(200,243,106,.1)!important;border:1px solid rgba(200,243,106,.3)!important;color:#d7f89d!important;border-radius:2px!important;letter-spacing:.04em}
-.eyebrow-dot{background:#c8f36a!important;box-shadow:0 0 16px #c8f36a!important}
-.hero h1{font-size:clamp(42px,5.7vw,76px)!important;line-height:1.28!important;letter-spacing:-2px!important;color:#fff!important;font-weight:900!important;max-width:680px}
-.hero h1 span{color:#c8f36a!important;background:none!important;-webkit-text-fill-color:#c8f36a!important}
-.hero-description{font-size:16px!important;line-height:2.2!important;color:#c1cbc0!important;max-width:550px!important}
-.hero-actions{gap:12px!important;margin-top:30px!important}
-.btn{border-radius:3px!important;min-height:46px;font-weight:800!important;transition:transform .25s ease,background .25s ease,border-color .25s ease!important}
-.btn:hover{transform:translateY(-3px)!important}
-.btn-primary,.hero .btn-primary{background:#c8f36a!important;color:#101812!important;border-color:#c8f36a!important;box-shadow:none!important}
-.btn-primary:hover{background:#ddffa0!important}
-.hero .btn-outline{background:rgba(255,255,255,.06)!important;color:#fff!important;border-color:rgba(255,255,255,.35)!important}
-.hero .btn-dark{background:#f2f5eb!important;color:#101812!important}
-.hero .btn-gold{background:transparent!important;color:#d7f89d!important;border:1px solid #c8f36a!important}
-.hero-visual{min-height:390px!important}
-.hero-card{background:rgba(19,30,22,.76)!important;color:#f5f7f0!important;border:1px solid rgba(220,242,207,.24)!important;border-radius:5px!important;box-shadow:0 28px 80px rgba(0,0,0,.38)!important;backdrop-filter:blur(18px)!important}
-.hero-card-title{color:#f5f7f0!important}
-.network-card,.route-node,.stat{background:rgba(239,246,230,.07)!important;color:#f5f7f0!important;border-color:rgba(220,242,207,.16)!important;border-radius:3px!important}
-.route-node small,.stat span{color:#aebbaa!important}
-.route-arrow{color:#c8f36a!important}
-.live-badge{background:rgba(200,243,106,.13)!important;color:#d6f89b!important;border-color:rgba(200,243,106,.3)!important}
-.trust-strip{background:#19251c!important;color:#f1f5eb!important;border-top:1px solid var(--border)!important;border-bottom:1px solid var(--border)!important}
-.trust-item{border-color:var(--border)!important;color:#e5ecdf!important}
-.trust-icon{color:#c8f36a!important;background:rgba(200,243,106,.1)!important}
-.section{padding:76px 0 42px!important;background:#111a14!important;color:#f4f6ef!important}
-.section:nth-of-type(even){background:#151f18!important}
-.section-kicker{color:#c8f36a!important;letter-spacing:.12em!important;font-weight:800!important}
-.section-title{color:#f5f7f0!important;font-size:clamp(26px,3vw,40px)!important;letter-spacing:-1px!important}
-.section-description{color:#aab6a9!important;max-width:720px;line-height:2.1!important}
-.card,.product-card,.category-card,.feature-card,.guide-card,.info-card,.faq-item,.support-card{background:#1a261e!important;color:#f3f6ef!important;border:1px solid rgba(222,239,215,.13)!important;border-radius:5px!important;box-shadow:0 12px 32px rgba(0,0,0,.16)!important}
-.card:hover,.product-card:hover,.category-card:hover{border-color:rgba(200,243,106,.5)!important;transform:translateY(-4px)!important}
-.product-card h3,.category-content h3,.feature-card h3,.guide-card h3{color:#f5f7f0!important}
-.product-card p,.category-content p,.feature-card p,.guide-card p{color:#aab6a9!important}
-.product-type,.section-label{color:#c8f36a!important}
-.product-price-row,.store-db-price{color:#d2f68c!important}
-.store-db-content h3{color:#f5f7f0!important}
-.store-db-description,.store-db-meta{color:#b4c0b2!important}
-.store-db-product{background:#1a261e!important}
-.store-product-placeholder{background:linear-gradient(135deg,#25382a,#111a14)!important}
-.store-empty-state{background:#1a261e!important;border:1px solid rgba(200,243,106,.24)!important;border-radius:5px!important;color:#f5f7f0!important}
-.store-empty-state strong{color:#d2f68c!important}
-.store-empty-state span{color:#b4c0b2!important}
-.btn-outline{background:transparent!important;border-color:rgba(222,239,215,.3)!important;color:#f2f6ed!important}
-.btn-outline:hover{background:rgba(200,243,106,.09)!important;border-color:#c8f36a!important;color:#d8f9a0!important}
-.btn-dark{background:#eaf3e3!important;color:#111a14!important}
-.btn-gold{background:#c8f36a!important;color:#101812!important}
-input,select,textarea{background:#111a14!important;color:#f4f6ef!important;border:1px solid rgba(222,239,215,.2)!important;border-radius:3px!important}
-input::placeholder,textarea::placeholder{color:#829082!important}
-footer{background:#090f0b!important;color:#f4f6ef!important;border-top:1px solid rgba(200,243,106,.2)!important;margin-top:80px!important}
-footer .footer-brand p,footer .footer-col a,footer .footer-bottom{color:#aab6a9!important}
-footer .footer-col h4{color:#c8f36a!important}
-#mobileMenu{background:#121c15!important;border:1px solid var(--border)!important}
-#mobileMenu a{color:#f1f5eb!important;border-color:var(--border)!important}
-#intro{background:#0c130e!important}
-.intro-logo{color:#f5f7f0!important}.intro-logo span{color:#c8f36a!important}.intro-line{background:#c8f36a!important}.intro-sub{color:#aab6a9!important}
-.modal,.drawer,.cart-drawer,.modal-content{background:#17231a!important;color:#f4f6ef!important;border-color:var(--border)!important}
-.modal h2,.modal h3,.drawer h2{color:#f4f6ef!important}
-.mobile-nav{background:rgba(12,19,14,.97)!important;border-top:1px solid rgba(200,243,106,.2)!important;backdrop-filter:blur(18px)!important}
-.mobile-nav button{color:#d6dfd2!important}.mobile-nav button.active{color:#d2f68c!important}
-.quickbar{background:#17231a!important;border:1px solid var(--border)!important}
-.quickbar button:not(.primary){color:#f2f6ed!important}
-/* Keep the catalogue exclusively database-driven; legacy static cards stay hidden. */
-#featuredProductSection,#catalogCategoriesSection{display:none!important}
-#wireguardProducts .product-card:not(.store-db-product),#v2boxProducts .product-card:not(.store-db-product),#jumpjumpProducts .product-card:not(.store-db-product){display:none!important}
-/* Avoid overlapping fixed navigation and clipped mobile content. */
+html{background:#f4f2ed;scroll-padding-top:90px}
+body{background:#f4f2ed;color:#15182b;font-size:15px}
+::selection{background:#5965e8;color:#fff}
+header{background:rgba(250,249,245,.9)!important;backdrop-filter:blur(20px);border-bottom:1px solid rgba(21,24,43,.08)!important;box-shadow:0 8px 30px rgba(21,24,43,.04)!important}
+.header-inner{min-height:78px!important}
+.brand-mark{background:#5965e8!important;color:#fff!important;border-radius:13px!important;box-shadow:0 8px 22px rgba(89,101,232,.28)}
+.brand-text{color:#15182b!important;font-weight:900!important;letter-spacing:-.7px}
+.brand-text span:first-child{color:#5965e8!important}
+#desktopNav a{color:#424860!important;font-size:13px!important;font-weight:700!important;transition:.25s}
+#desktopNav a:hover,#desktopNav a.active{color:#5965e8!important}
+.icon-btn{background:#fff!important;color:#15182b!important;border:1px solid #e7e4dc!important;border-radius:13px!important}
+.telegram-btn{background:#15182b!important;color:#fff!important;border-radius:13px!important}
+.topbar{background:#15182b!important}
+.hero{position:relative;isolation:isolate;overflow:hidden;min-height:650px!important;padding:100px 0 90px!important;background:#15182b!important;color:#fff!important}
+.hero:before{content:"";position:absolute;inset:0;z-index:-2;background-image:linear-gradient(90deg,rgba(13,16,34,.93) 0%,rgba(13,16,34,.82) 45%,rgba(13,16,34,.28) 100%),url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=2200&q=88');background-size:cover;background-position:center 48%;transform:scale(1.025);animation:heroDrift 24s ease-in-out infinite alternate}
+.hero:after{content:"V2GURD";position:absolute;z-index:-1;left:-.02em;bottom:-.28em;font-size:clamp(120px,24vw,360px);line-height:1;font-weight:900;letter-spacing:-.09em;color:rgba(255,255,255,.055);direction:ltr;pointer-events:none}
+@keyframes heroDrift{from{transform:scale(1.025) translateX(0)}to{transform:scale(1.09) translateX(-1.5%)}}
+.hero-grid{position:relative;z-index:1;grid-template-columns:minmax(0,1.08fr) minmax(300px,.72fr)!important;align-items:center!important;gap:clamp(28px,6vw,90px)!important}
+.hero .eyebrow{display:inline-flex!important;align-items:center;gap:10px;padding:8px 14px;border:1px solid rgba(255,255,255,.22);border-radius:100px;background:rgba(255,255,255,.08);color:#e8eaff!important;backdrop-filter:blur(10px);font-size:12px!important}
+.eyebrow-dot{background:#ff806b!important;box-shadow:0 0 0 5px rgba(255,128,107,.14)}
+.hero h1{max-width:760px;color:#fff!important;font-size:clamp(42px,6.6vw,86px)!important;line-height:1.16!important;letter-spacing:-2.8px!important;font-weight:900!important;margin:24px 0!important}
+.hero h1 span{display:inline-block;color:#aab0ff!important;position:relative}
+.hero-description{max-width:570px;color:rgba(255,255,255,.76)!important;font-size:clamp(14px,1.35vw,17px)!important;line-height:2.1!important}
+.hero-actions{display:flex;flex-wrap:wrap;gap:11px!important;margin-top:30px!important}
+.btn{min-height:48px!important;padding:12px 21px!important;border-radius:13px!important;font-size:13px!important;font-weight:800!important;transition:transform .25s,box-shadow .25s,background .25s!important}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,0,0,.16)}
+.btn-primary{background:#5965e8!important;border-color:#5965e8!important;color:#fff!important}
+.btn-gold{background:#ff806b!important;border-color:#ff806b!important;color:#211b2c!important}
+.btn-outline{border:1px solid rgba(255,255,255,.35)!important;background:rgba(255,255,255,.08)!important;color:#fff!important;backdrop-filter:blur(10px)}
+.btn-dark{background:#fff!important;color:#15182b!important;border-color:#fff!important}
+.hero-visual{display:flex;justify-content:center;align-items:center;perspective:1000px}
+.hero-card{width:min(100%,440px)!important;padding:25px!important;border:1px solid rgba(255,255,255,.24)!important;border-radius:26px!important;background:linear-gradient(145deg,rgba(255,255,255,.18),rgba(255,255,255,.07))!important;box-shadow:0 35px 100px rgba(0,0,0,.3)!important;backdrop-filter:blur(22px)!important;transform:rotateY(-7deg) rotateX(2deg);animation:cardFloat 7s ease-in-out infinite}
+@keyframes cardFloat{0%,100%{transform:translateY(0) rotateY(-7deg) rotateX(2deg)}50%{transform:translateY(-12px) rotateY(-3deg) rotateX(1deg)}}
+.hero-card-title,.network-title{color:#fff!important}
+.network-card{background:rgba(13,16,34,.5)!important;border:1px solid rgba(255,255,255,.13)!important;border-radius:19px!important}
+.route-node{background:rgba(255,255,255,.1)!important;color:#fff!important;border:1px solid rgba(255,255,255,.14)!important;border-radius:14px!important}
+.route-node small,.stat span{color:rgba(255,255,255,.65)!important}
+.stat strong{color:#fff!important}
+.hero-card-header{border-color:rgba(255,255,255,.15)!important}
+.live-badge{background:rgba(72,210,157,.15)!important;color:#7bf0c1!important}
+.trust-strip{background:#fffefa!important;border-bottom:1px solid #e7e4dc!important}
+.trust-grid{padding-top:25px!important;padding-bottom:25px!important}
+.trust-item{padding:14px!important;border-radius:16px!important;transition:.25s}
+.trust-item:hover{background:#f1f0ff;transform:translateY(-3px)}
+.trust-icon{background:#eceeff!important;color:#5965e8!important;border-radius:13px!important}
+.page:not(#page-home){background:#f4f2ed!important}
+.page .container{padding-top:18px;padding-bottom:18px}
+.section-title,h2{letter-spacing:-.8px}
+.section-title{font-size:clamp(26px,3vw,42px)!important;font-weight:900!important;color:#15182b!important}
+.card,.service-card,.product-card,.feature-card,.guide-card,.support-card,.panel,.modal-content{border:1px solid #e7e4dc!important;border-radius:20px!important;box-shadow:0 12px 35px rgba(21,24,43,.055)!important;background:#fffefa!important}
+.card:hover,.service-card:hover,.product-card:hover,.feature-card:hover{transform:translateY(-4px);box-shadow:0 20px 45px rgba(21,24,43,.1)!important}
+input,select,textarea{border-radius:12px!important;border-color:#dedbd2!important;background:#fffefa!important;color:#15182b!important}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid rgba(89,101,232,.35)!important;outline-offset:3px}
+footer,.footer{background:#15182b!important;color:#fff!important}
+footer p,footer span,footer small,.footer p,.footer span{color:rgba(255,255,255,.68)!important}
+.mobile-nav{background:rgba(250,249,245,.96)!important;border-top:1px solid #e7e4dc!important;backdrop-filter:blur(18px);box-shadow:0 -8px 30px rgba(21,24,43,.08)!important}
+.mobile-nav button{color:#697087!important;font-weight:800!important}
+.mobile-nav button.active,.mobile-nav button[aria-current="page"]{color:#5965e8!important}
+#mobileMenu{background:#fffefa!important;border-color:#e7e4dc!important}
+#mobileMenu a{color:#15182b!important}
+.modal,.modal-content{backdrop-filter:blur(18px)}
 @media(max-width:900px){
- .hero{min-height:0!important;padding:76px 0 58px!important}
- .hero-grid{grid-template-columns:minmax(0,1fr)!important;gap:30px!important}
- .hero:before{background:linear-gradient(180deg,rgba(9,16,11,.88),rgba(9,16,11,.78)),url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=85') center/cover no-repeat!important}
- .hero h1{font-size:clamp(36px,8vw,54px)!important;letter-spacing:-1px!important}
- .hero-visual{min-height:0!important}
+ .hero{min-height:auto!important;padding:78px 0 58px!important}
+ .hero-grid{grid-template-columns:1fr!important;gap:38px!important}
+ .hero h1{font-size:clamp(40px,10vw,64px)!important;letter-spacing:-1.6px!important}
+ .hero-visual{width:100%;max-width:560px;margin:0 auto}
+ .hero-card{transform:none!important;animation:none!important}
+ .hero:before{background-position:58% center}
+ .hero:after{font-size:32vw;bottom:-.12em}
 }
-@media(max-width:700px){
- body{padding-bottom:calc(82px + env(safe-area-inset-bottom))!important;background:#111a14!important}
- .topbar{font-size:10px!important}.topbar-inner{gap:8px!important}.topbar-left,.topbar-right{gap:7px!important}
- header{height:64px!important;min-height:64px!important}
- .hero{padding:58px 0 44px!important}
- .hero h1{font-size:clamp(32px,9vw,42px)!important;line-height:1.5!important}
+@media(max-width:600px){
+ .container{width:min(100% - 28px,1180px)!important}
+ .hero{padding:62px 0 42px!important}
+ .hero h1{margin:18px 0!important;font-size:clamp(37px,11vw,52px)!important;line-height:1.22!important}
  .hero-description{font-size:14px!important;line-height:2!important}
- .hero-actions{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}
- .hero-actions .btn{width:100%!important;min-width:0!important;min-height:48px!important;padding:8px!important;font-size:13px!important}
- .hero-card{padding:14px!important}.network-route{gap:5px!important}
- .route-node{min-width:0!important;min-height:62px!important;padding:7px 3px!important;font-size:11px!important}
- .section{padding:48px 0 26px!important}
- .section-title{font-size:25px!important}.section-description{font-size:13px!important}
- .product-grid,.category-grid{grid-template-columns:minmax(0,1fr)!important;gap:14px!important}
- .store-product-image{height:190px!important}
- .store-db-content{padding:16px!important}
- .mobile-nav{height:calc(68px + env(safe-area-inset-bottom))!important;padding-bottom:env(safe-area-inset-bottom)!important}
- .mobile-nav button{font-size:11px!important;min-width:0!important}
- .quickbar{bottom:calc(76px + env(safe-area-inset-bottom))!important}
- .ai-fab{bottom:calc(84px + env(safe-area-inset-bottom))!important}
- footer{margin-top:42px!important}
+ .hero-actions{display:grid!important;grid-template-columns:1fr 1fr!important;gap:9px!important}
+ .hero-actions .btn{min-width:0!important;padding:11px 8px!important;font-size:11px!important;white-space:normal!important}
+ .hero-card{padding:15px!important;border-radius:20px!important}
+ .network-route{gap:6px!important}
+ .route-node{min-width:0!important;padding:10px 6px!important;font-size:16px!important}
+ .route-node small{font-size:9px!important}
+ .trust-grid{grid-template-columns:1fr 1fr!important;gap:8px!important}
+ .trust-item{padding:10px!important}
+ .trust-item strong{font-size:12px!important}
+ .trust-item span{font-size:10px!important}
+ .mobile-nav{padding-bottom:env(safe-area-inset-bottom)!important;min-height:66px!important}
+ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))!important}
 }
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
-</style>
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
 
+  </style>
 </head>
 
 <body>
@@ -3015,14 +2823,14 @@ footer .footer-col h4{color:#c8f36a!important}
     <div class="header-inner">
 
       <button class="icon-btn hamburger" onclick="toggleMobileMenu()" aria-label="منو">
-        
+        ☰
       </button>
 
       <a href="#home" class="brand" onclick="showPage('home')">
         <div class="brand-mark">V2</div>
         <div class="brand-text">
           V2<span>GURD</span>
-          <span class="verified"></span>
+          <span class="verified">✓</span>
         </div>
       </a>
 
@@ -3039,17 +2847,17 @@ footer .footer-col h4{color:#c8f36a!important}
 
       <div class="header-actions">
         <button class="icon-btn account-header-btn" onclick="openAccount()" aria-label="حساب کاربری" title="حساب کاربری">
-          
+          👤
           <span class="account-dot" id="accountDot"></span>
         </button>
 
         <button class="icon-btn" onclick="openCart()" aria-label="سبد خرید">
-          
+          🛒
           <span class="cart-count" id="cartCount">۰</span>
         </button>
 
         <a class="telegram-btn" href="https://t.me/Vtwoguard" target="_blank">
-           پشتیبانی
+          ✈️ پشتیبانی
         </a>
       </div>
 
@@ -3126,7 +2934,7 @@ footer .footer-col h4{color:#c8f36a!important}
               </button>
 
               <button class="btn btn-outline" onclick="openCart()">
-                 مشاهده سبد خرید
+                🛒 مشاهده سبد خرید
               </button>
 
               <a class="btn btn-outline" href="status.html">
@@ -3134,11 +2942,11 @@ footer .footer-col h4{color:#c8f36a!important}
               </a>
 
               <a class="btn btn-dark" href="https://t.me/Vtwoguard" target="_blank">
-                 پشتیبانی تلگرام
+                ✈️ پشتیبانی تلگرام
               </a>
 
               <a href="agency-request.html" class="btn btn-gold">
-                 درخواست نمایندگی
+                🤝 درخواست نمایندگی
               </a>
             </div>
           </div>
@@ -3159,21 +2967,21 @@ footer .footer-col h4{color:#c8f36a!important}
 
                 <div class="network-route">
                   <div class="route-node">
-                    
+                    📱
                     <small>دستگاه شما</small>
                   </div>
 
                   <div class="route-arrow">←</div>
 
                   <div class="route-node">
-                    
+                    🛡️
                     <small>V2GURD</small>
                   </div>
 
                   <div class="route-arrow">←</div>
 
                   <div class="route-node">
-                    
+                    🌐
                     <small>مقصد</small>
                   </div>
                 </div>
@@ -3208,7 +3016,7 @@ footer .footer-col h4{color:#c8f36a!important}
           <div class="trust-grid">
 
             <div class="trust-item">
-              <div class="trust-icon"></div>
+              <div class="trust-icon">⚡</div>
               <div>
                 <strong>سرعت بالا</strong>
                 <span>مسیرهای بهینه</span>
@@ -3216,7 +3024,7 @@ footer .footer-col h4{color:#c8f36a!important}
             </div>
 
             <div class="trust-item">
-              <div class="trust-icon"></div>
+              <div class="trust-icon">🛡️</div>
               <div>
                 <strong>امنیت</strong>
                 <span>اتصال محافظت‌شده</span>
@@ -3244,7 +3052,7 @@ footer .footer-col h4{color:#c8f36a!important}
       </div>
 
       <!-- FEATURED -->
-      <section class="section" id="featuredProductSection" style="display:none">
+      <section class="section">
         <div class="container">
 
           <div class="featured">
@@ -3252,7 +3060,7 @@ footer .footer-col h4{color:#c8f36a!important}
             <div>
               <div class="featured-label">پیشنهاد ویژه فروشگاه</div>
 
-              <h2> وایرگارد تک‌کاربره</h2>
+              <h2>🟣 وایرگارد تک‌کاربره</h2>
 
               <p>
                 سرویس تک‌کاربره با IP ثابت، سرعت و پایداری بالا و اعتبار ۳۰ روزه.
@@ -3282,7 +3090,7 @@ footer .footer-col h4{color:#c8f36a!important}
       </section>
 
       <!-- CATEGORIES -->
-      <section class="section" id="catalogCategoriesSection" style="display:none">
+      <section class="section">
         <div class="container">
 
           <div class="section-head">
@@ -3423,7 +3231,7 @@ footer .footer-col h4{color:#c8f36a!important}
           <div class="referral-box">
 
             <div>
-              <h3> معرفی V2GURD به دوستان</h3>
+              <h3>🎁 معرفی V2GURD به دوستان</h3>
               <p>
                 لینک اختصاصی خودت را برای دوستانت ارسال کن.
                 در صورت ثبت سفارش از لینک شما، تخفیف معرفی فعال می‌شود.
@@ -3494,7 +3302,7 @@ footer .footer-col h4{color:#c8f36a!important}
                 سرویس تک‌کاربره
               </div>
 
-              <h1> وایرگارد</h1>
+              <h1>🟣 وایرگارد</h1>
 
               <p>
                 اتصال امن و پایدار برای استفاده شخصی با IP ثابت،
@@ -3563,7 +3371,7 @@ footer .footer-col h4{color:#c8f36a!important}
                 سرویس حجمی
               </div>
 
-              <h1> V2Box</h1>
+              <h1>📦 V2Box</h1>
 
               <p>
                 سرویس‌های اقتصادی، معمولی، CDN، Tunnel و حرفه‌ای با حجم قابل انتخاب.
@@ -3651,7 +3459,7 @@ footer .footer-col h4{color:#c8f36a!important}
                 سرویس چند دستگاه
               </div>
 
-              <h1> JumpJump</h1>
+              <h1>🚀 JumpJump</h1>
 
               <p>
                 مناسب افرادی که نیاز به استفاده همزمان روی چند دستگاه دارند.
@@ -3719,9 +3527,9 @@ footer .footer-col h4{color:#c8f36a!important}
                 height:100%;
                 display:grid;
                 place-items:center;
-                background:linear-gradient(135deg,#e6f0ff,#f8f4ea);
+                background:linear-gradient(135deg,#e8f5f1,#f8f4ea);
                 font-size:70px;
-              "></div>
+              ">🛒</div>
             </div>
           </div>
 
@@ -3773,7 +3581,7 @@ footer .footer-col h4{color:#c8f36a!important}
                 place-items:center;
                 background:#f2f5f4;
                 font-size:65px;
-              "></div>
+              ">📋</div>
             </div>
 
           </div>
@@ -3805,7 +3613,7 @@ footer .footer-col h4{color:#c8f36a!important}
 
           <div class="content-box bot-card">
 
-            <div class="bot-icon"></div>
+            <div class="bot-icon">🤖</div>
 
             <h2>ربات خرید V2GURD</h2>
 
@@ -3855,9 +3663,9 @@ footer .footer-col h4{color:#c8f36a!important}
                 height:100%;
                 display:grid;
                 place-items:center;
-                background:linear-gradient(135deg,#e6f0ff,#f5f7f6);
+                background:linear-gradient(135deg,#e8f5f1,#f5f7f6);
                 font-size:65px;
-              "></div>
+              ">💬</div>
             </div>
 
           </div>
@@ -3919,7 +3727,7 @@ footer .footer-col h4{color:#c8f36a!important}
 
             <div class="brand-text">
               V2<span>GURD</span>
-              <span class="verified"></span>
+              <span class="verified">✓</span>
             </div>
           </div>
 
@@ -3977,7 +3785,7 @@ footer .footer-col h4{color:#c8f36a!important}
   <aside class="cart-drawer" id="cartDrawer">
 
     <div class="cart-header">
-      <h2> سبد خرید</h2>
+      <h2>🛒 سبد خرید</h2>
 
       <button class="cart-close" onclick="closeCart()">
         ×
@@ -4140,7 +3948,7 @@ footer .footer-col h4{color:#c8f36a!important}
         <div class="modal-actions">
 
           <button class="btn btn-primary" onclick="sendReceipt()">
-             ارسال رسید در تلگرام
+            ✈️ ارسال رسید در تلگرام
           </button>
 
           <button class="btn btn-outline" onclick="closeModal('paymentModal')">
@@ -4221,7 +4029,7 @@ footer .footer-col h4{color:#c8f36a!important}
       </div>
       <div class="modal-body">
         <div class="account-card">
-          <div class="account-avatar"></div>
+          <div class="account-avatar">👤</div>
           <div>
             <strong id="accountEmail">—</strong>
             <span id="accountRole">کاربر</span>
@@ -4252,7 +4060,7 @@ footer .footer-col h4{color:#c8f36a!important}
   <!-- QUICK BAR -->
 
   <button class="ai-fab" id="aiFab" onclick="openModal('aiModal')" aria-label="دستیار هوشمند V2GURD">
-    <span class="ai-fab-icon"></span>
+    <span class="ai-fab-icon">🤖</span>
   </button>
 
   <div class="modal-wrap" id="aiModal">
@@ -4264,7 +4072,7 @@ footer .footer-col h4{color:#c8f36a!important}
       <div class="modal-body">
         <div class="ai-chat-window" id="aiChatWindow">
           <div class="ai-msg ai-msg-bot">
-            سلام  من دستیار هوشمند V2GURD هستم. راجع به وایرگارد، V2Box، JumpJump و مشکلات اتصال بپرس.
+            سلام 👋 من دستیار هوشمند V2GURD هستم. راجع به وایرگارد، V2Box، JumpJump و مشکلات اتصال بپرس.
           </div>
         </div>
         <div class="ai-soon-note" id="aiNote">این دستیار به سوالات پرتکرار پاسخ آماده می‌ده؛ برای موارد خاص با تلگرام پشتیبانی صحبت کن.</div>
@@ -4289,7 +4097,7 @@ footer .footer-col h4{color:#c8f36a!important}
     <button onclick="showPage('wireguard')">WireGuard</button>
     <button onclick="showPage('v2box')">V2Box</button>
     <button onclick="showPage('jumpjump')">JumpJump</button>
-    <button class="primary" onclick="openCart()"> سبد خرید</button>
+    <button class="primary" onclick="openCart()">🛒 سبد خرید</button>
   </div>
 
 
@@ -4303,17 +4111,17 @@ footer .footer-col h4{color:#c8f36a!important}
     </button>
 
     <button data-mobile-page="wireguard" onclick="showPage('wireguard')">
-      <span></span>
+      <span>🟣</span>
       فروشگاه
     </button>
 
     <button onclick="openCart()">
-      <span></span>
+      <span>🛒</span>
       سبد خرید
     </button>
 
     <button data-mobile-page="support" onclick="showPage('support')">
-      <span></span>
+      <span>💬</span>
       پشتیبانی
     </button>
 
@@ -4342,21 +4150,21 @@ footer .footer-col h4{color:#c8f36a!important}
     const CATEGORIES = [
       {
         id:"wireguard",
-        icon:"",
+        icon:"🟣",
         title:"WireGuard",
         desc:"تک‌کاربره • IP ثابت • سرعت بالا",
         image:IMAGES.wireguard
       },
       {
         id:"v2box",
-        icon:"",
+        icon:"📦",
         title:"V2Box",
         desc:"CDN • حرفه‌ای • اقتصادی • Tunnel",
         image:IMAGES.v2box
       },
       {
         id:"jumpjump",
-        icon:"",
+        icon:"🚀",
         title:"JumpJump",
         desc:"سرویس چند دستگاه",
         image:IMAGES.jumpjump
@@ -4410,7 +4218,7 @@ footer .footer-col h4{color:#c8f36a!important}
       {
         id:"economicPlan",
         type:"اقتصادی",
-        icon:"",
+        icon:"💠",
         title:"سرور اقتصادی",
         status:"موجود",
         pricePerGB:2000,
@@ -4425,7 +4233,7 @@ footer .footer-col h4{color:#c8f36a!important}
       {
         id:"normalPlan",
         type:"معمولی",
-        icon:"",
+        icon:"⚡",
         title:"سرور معمولی",
         status:"موجود",
         pricePerGB:1500,
@@ -4440,7 +4248,7 @@ footer .footer-col h4{color:#c8f36a!important}
       {
         id:"cdnPlan",
         type:"CDN",
-        icon:"",
+        icon:"🚀",
         title:"CDN",
         status:"ویژه",
         pricePerGB:1500,
@@ -4456,7 +4264,7 @@ footer .footer-col h4{color:#c8f36a!important}
       {
         id:"tunnelPlan",
         type:"Tunnel",
-        icon:"",
+        icon:"🔗",
         title:"Tunnel",
         status:"موجود",
         pricePerGB:2500,
@@ -4471,7 +4279,7 @@ footer .footer-col h4{color:#c8f36a!important}
       {
         id:"proPlan",
         type:"حرفه‌ای",
-        icon:"",
+        icon:"👑",
         title:"سرور حرفه‌ای",
         status:"حرفه‌ای",
         pricePerGB:3000,
@@ -4555,7 +4363,7 @@ footer .footer-col h4{color:#c8f36a!important}
 
     const DOWNLOADS = [
       {
-        icon:"",
+        icon:"🟣",
         title:"WireGuard",
         image:IMAGES.wireguard,
         description:"اپلیکیشن رسمی WireGuard",
@@ -4564,7 +4372,7 @@ footer .footer-col h4{color:#c8f36a!important}
       },
 
       {
-        icon:"",
+        icon:"📦",
         title:"V2Box",
         image:IMAGES.v2box,
         description:"اپلیکیشن V2Box",
@@ -4573,7 +4381,7 @@ footer .footer-col h4{color:#c8f36a!important}
       },
 
       {
-        icon:"",
+        icon:"🚀",
         title:"JumpJump",
         image:IMAGES.jumpjump,
         description:"اپلیکیشن JumpJump",
@@ -4630,7 +4438,7 @@ footer .footer-col h4{color:#c8f36a!important}
       FIXED_PRODUCTS[plan.id] = {
         id:plan.id,
         category:"WireGuard",
-        name:` وایرگارد ${toFa(plan.gb)} گیگ`,
+        name:`🟣 وایرگارد ${toFa(plan.gb)} گیگ`,
         shortName:`وایرگارد ${toFa(plan.gb)} گیگ`,
         price:plan.price,
         type:"wireguard",
@@ -4654,7 +4462,7 @@ footer .footer-col h4{color:#c8f36a!important}
       FIXED_PRODUCTS[plan.id] = {
         id:plan.id,
         category:"JumpJump",
-        name:` JumpJump — ${toFa(plan.devices)} دستگاه`,
+        name:`🚀 JumpJump — ${toFa(plan.devices)} دستگاه`,
         shortName:`JumpJump ${toFa(plan.devices)} دستگاه`,
         price:plan.price,
         type:"jumpjump",
@@ -4793,7 +4601,7 @@ footer .footer-col h4{color:#c8f36a!important}
 
       const product = {
         id,
-        name:` ${plan.type} — ${toFa(gb)} گیگ`,
+        name:`📦 ${plan.type} — ${toFa(gb)} گیگ`,
         price,
         meta:`${toFa(gb)} گیگ • ${toFa(plan.pricePerGB)} تومان/گیگ`,
         category:"V2Box"
@@ -4934,7 +4742,7 @@ footer .footer-col h4{color:#c8f36a!important}
         box.innerHTML = `
           <div class="empty-cart">
             <div>
-              <div class="empty-cart-icon"></div>
+              <div class="empty-cart-icon">🛒</div>
               <strong>سبد خرید خالی است</strong>
               <div style="margin-top:5px;">
                 یک سرویس را به سبد خرید اضافه کنید.
@@ -5359,7 +5167,7 @@ footer .footer-col h4{color:#c8f36a!important}
         ).join("\n");
 
       const message = `
-سلام V2GURD 
+سلام V2GURD 👋
 
 می‌خواهم رسید سفارش خود را ارسال کنم.
 
@@ -5556,8 +5364,47 @@ ${formatPrice(total)}
     ========================================== */
 
     function renderCategories(){
-      const box=document.getElementById("categoryGrid");
-      if(box) box.innerHTML='<div class="store-empty-state"><strong>فروشگاه در حال آماده‌سازی است</strong><span>به‌محض اضافه‌شدن محصولات جدید، دسته‌بندی‌ها اینجا نمایش داده می‌شوند.</span></div>';
+
+      const box =
+        document.getElementById(
+          "categoryGrid"
+        );
+
+      box.innerHTML =
+        CATEGORIES.map(cat => `
+
+          <div
+            class="category-card"
+            onclick="showPage('${cat.id}')">
+
+            <div class="category-image">
+              <img
+                src="${cat.image}"
+                alt="${cat.title}"
+                loading="lazy">
+            </div>
+
+            <div class="category-content">
+
+              <div class="category-icon">
+                ${cat.icon}
+              </div>
+
+              <h3>${cat.title}</h3>
+
+              <p>${cat.desc}</p>
+
+              <div class="category-footer">
+                <span>مشاهده سرویس‌ها</span>
+                <span>←</span>
+              </div>
+
+            </div>
+
+          </div>
+
+        `).join("");
+
     }
 
 
@@ -5565,71 +5412,96 @@ ${formatPrice(total)}
        WIREGUARD
     ========================================== */
 
-    function emptyStoreMessage(){
-      return '<div class="store-empty-state"><strong>محصولی برای نمایش وجود ندارد</strong><span>محصولات جدید پس از ثبت و فعال‌سازی در پنل مدیریت، در این بخش نمایش داده می‌شوند.</span></div>';
-    }
+    function renderWireguard(plans = WIREGUARD_PLANS){
 
-    function escapeStoreText(value){
-      return String(value ?? "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
-    }
+      const box =
+        document.getElementById(
+          "wireguardProducts"
+        );
 
-    function storeProductCard(product){
-      const key=escapeStoreText(product.product_key);
-      const name=escapeStoreText(product.name);
-      const category=escapeStoreText(product.category || "سرویس");
-      const description=escapeStoreText(product.description || "");
-      const volume=escapeStoreText(product.volume || "");
-      const duration=escapeStoreText(product.duration || "");
-      const image=typeof product.image_url==="string" && /^https:\/\//i.test(product.image_url) ? escapeStoreText(product.image_url) : "";
-      const price=Math.max(0,Number(product.price)||0);
-      const discount=Math.min(100,Math.max(0,Number(product.discount_percent)||0));
-      const finalPrice=Math.round(price*(100-discount)/100);
-      const imageHTML=image ? `<img class="store-product-image" src="${image}" alt="${name}" loading="lazy">` : `<div class="store-product-image store-product-placeholder" aria-hidden="true"></div>`;
-      const meta=[volume,duration].filter(Boolean).join(" • ");
-      return `<article class="product-card store-db-product">
-        ${imageHTML}
-        <div class="store-db-content">
-          <div class="product-type">${category}</div>
-          <h3>${name}</h3>
-          ${description ? `<p class="store-db-description">${description}</p>` : ""}
-          ${meta ? `<div class="store-db-meta">${meta}</div>` : ""}
-          <div class="store-db-price">${formatPrice(finalPrice)} <small>تومان</small></div>
-          ${discount ? `<div class="store-db-discount">${toFa(discount)}٪ تخفیف</div>` : ""}
-          <button class="btn btn-primary" type="button" data-product="${escapeStoreText(JSON.stringify({id:product.product_key,name:product.name,price:finalPrice,category:product.category||"سرویس",meta}))}" onclick="addToCart(JSON.parse(this.dataset.product))">افزودن به سبد خرید</button>
-        </div>
-      </article>`;
-    }
+      box.innerHTML =
+        plans.map(plan => {
 
-    async function loadStoreProducts(){
-      const targets={wireguard:document.getElementById("wireguardProducts"),v2box:document.getElementById("v2boxProducts"),jumpjump:document.getElementById("jumpjumpProducts")};
-      Object.values(targets).forEach(box=>{if(box)box.innerHTML=emptyStoreMessage()});
-      if(!supabaseClient) return;
-      try{
-        const {data,error}=await supabaseClient.from("products").select("product_key,name,category,price,active,description,volume,duration,stock,image_url,sort_order,discount_percent").eq("active",true).order("sort_order",{ascending:true}).order("name",{ascending:true});
-        if(error) throw error;
-        const activeKeys=new Set((data||[]).map(product=>String(product.product_key)));
-        cart=cart.filter(item=>activeKeys.has(String(item.id)));
-        saveCart();
-        updateCartUI();
-        const groups={wireguard:[],v2box:[],jumpjump:[]};
-        (data||[]).forEach(product=>{
-          const c=String(product.category||"").toLowerCase();
-          const group=c.includes("jump") ? "jumpjump" : c.includes("v2") ? "v2box" : "wireguard";
-          groups[group].push(product);
-        });
-        Object.entries(groups).forEach(([key,items])=>{
-          const box=targets[key];
-          if(box) box.innerHTML=items.length ? items.map(storeProductCard).join("") : emptyStoreMessage();
-        });
-      }catch(error){
-        console.warn("V2GURD public products could not be loaded:",error);
-        Object.values(targets).forEach(box=>{if(box)box.innerHTML='<div class="store-empty-state"><strong>بارگذاری محصولات ممکن نشد</strong><span>لطفاً کمی بعد دوباره تلاش کنید.</span></div>'});
-      }
-    }
+          const product =
+            FIXED_PRODUCTS[plan.id];
 
-    function renderWireguard(){
-      const box=document.getElementById("wireguardProducts");
-      if(box) box.innerHTML=emptyStoreMessage();
+          return `
+
+            <article class="product-card ${plan.special ? "special" : ""}">
+
+              ${
+                plan.special
+                ? `<div class="product-badge">پیشنهاد ویژه</div>`
+                : ""
+              }
+
+              <div class="product-top">
+
+                <div class="product-icon">
+                  🟣
+                </div>
+
+                <div>
+                  <h3>
+                    وایرگارد ${toFa(plan.gb)} گیگ
+                  </h3>
+
+                  <div class="product-type">
+                    تک‌کاربره • ۳۰ روزه
+                  </div>
+                </div>
+
+              </div>
+
+              <ul class="product-features">
+
+                <li>تک‌کاربره و تک‌سرور</li>
+                <li>IP ثابت</li>
+                <li>سرعت و پایداری بالا</li>
+                <li>اعتبار ۳۰ روزه</li>
+                <li>پشتیبانی سریع</li>
+
+              </ul>
+
+              <div class="product-price-row">
+
+                <div>
+                  <div class="price-label">
+                    قیمت نهایی
+                  </div>
+
+                  <div class="price">
+                    ${formatPrice(plan.price)}
+                    <span class="price-unit">
+                      تومان
+                    </span>
+                  </div>
+                </div>
+
+              </div>
+
+              <div class="product-actions">
+
+                <button
+                  class="btn btn-primary"
+                  onclick="addFixedProduct('${plan.id}')">
+                  افزودن به سبد
+                </button>
+
+                <button
+                  class="btn btn-outline"
+                  onclick="openProductDetail('${plan.id}')">
+                  جزئیات
+                </button>
+
+              </div>
+
+            </article>
+
+          `;
+
+        }).join("");
+
     }
 
 
@@ -5666,8 +5538,110 @@ ${formatPrice(total)}
     ========================================== */
 
     function renderV2Box(){
-      const box=document.getElementById("v2boxProducts");
-      if(box) box.innerHTML=emptyStoreMessage();
+
+      const box =
+        document.getElementById(
+          "v2boxProducts"
+        );
+
+      box.innerHTML =
+        V2BOX_PLANS.map(plan => `
+
+          <article class="product-card ${plan.special ? "special" : ""}">
+
+            ${
+              plan.special
+              ? `<div class="product-badge">${plan.status}</div>`
+              : ""
+            }
+
+            <div class="product-top">
+
+              <div class="product-icon">
+                ${plan.icon}
+              </div>
+
+              <div>
+                <h3>
+                  ${plan.title}
+                </h3>
+
+                <div class="product-type">
+                  ${plan.type} • ${plan.status}
+                </div>
+              </div>
+
+            </div>
+
+            <ul class="product-features">
+
+              ${plan.desc.map(
+                item =>
+                  `<li>${item}</li>`
+              ).join("")}
+
+              <li>
+                مناسب: ${plan.bestFor}
+              </li>
+
+            </ul>
+
+            <div class="volume-box">
+
+              <label>
+                انتخاب حجم
+              </label>
+
+              <select
+                id="volume-${plan.id}"
+                onchange="updateV2BoxPrice('${plan.id}')">
+
+                ${GB_OPTIONS.map(
+                  gb =>
+                    `<option value="${gb}">
+                      ${toFa(gb)} گیگ
+                    </option>`
+                ).join("")}
+
+              </select>
+
+              <div class="volume-total">
+
+                <span>
+                  قیمت هر گیگ:
+                  ${formatPrice(plan.pricePerGB)}
+                </span>
+
+                <strong id="total-${plan.id}">
+                  ${formatPrice(
+                    50 * plan.pricePerGB
+                  )}
+                </strong>
+
+              </div>
+
+            </div>
+
+            <div class="product-actions">
+
+              <button
+                class="btn btn-primary"
+                onclick="addV2BoxProduct('${plan.id}')">
+                افزودن به سبد
+              </button>
+
+              <button
+                class="btn btn-outline"
+                onclick="openV2BoxDetail('${plan.id}')">
+                جزئیات
+              </button>
+
+            </div>
+
+          </article>
+
+        `).join("");
+
     }
 
 
@@ -5705,10 +5679,10 @@ ${formatPrice(total)}
 
     function renderCompare(){
 
-      const body=document.getElementById("compareBody");
-      if(body) body.innerHTML='<tr><td colspan="4" style="text-align:center;padding:24px">محصول جدیدی برای نمایش وجود ندارد.</td></tr>';
-      return;
-      V2BOX_PLANS.map(plan => `
+      document.getElementById(
+        "compareBody"
+      ).innerHTML =
+        V2BOX_PLANS.map(plan => `
 
           <tr>
 
@@ -5744,10 +5718,122 @@ ${formatPrice(total)}
     ========================================== */
 
     function renderJumpJump(){
-      const box=document.getElementById("jumpjumpProducts");
-      if(box) box.innerHTML=emptyStoreMessage();
+
+      const box =
+        document.getElementById(
+          "jumpjumpProducts"
+        );
+
+      box.innerHTML =
+        JUMPJUMP_PLANS.map(plan => {
+
+          const product =
+            FIXED_PRODUCTS[plan.id];
+
+          return `
+
+            <article class="product-card ${plan.special ? "special" : ""}">
+
+              ${
+                plan.special
+                ? `<div class="product-badge">${plan.status}</div>`
+                : ""
+              }
+
+              <div class="product-top">
+
+                <div class="product-icon">
+                  🚀
+                </div>
+
+                <div>
+                  <h3>
+                    JumpJump
+                  </h3>
+
+                  <div class="product-type">
+                    ${toFa(plan.devices)} دستگاه •
+                    ${toFa(plan.months)} ماه
+                  </div>
+                </div>
+
+              </div>
+
+              <ul class="product-features">
+
+                <li>
+                  ${toFa(plan.devices)} دستگاه
+                </li>
+
+                <li>
+                  ${toFa(plan.months)} ماه اعتبار
+                </li>
+
+                <li>
+                  سرویس چند دستگاه
+                </li>
+
+                <li>
+                  پشتیبانی V2GURD
+                </li>
+
+                <li>
+                  مناسب استفاده روزمره
+                </li>
+
+              </ul>
+
+              <div class="product-price-row">
+
+                <div>
+
+                  <div class="price-label">
+                    قیمت
+                  </div>
+
+                  <div class="price">
+                    ${formatPrice(plan.price)}
+                    <span class="price-unit">
+                      تومان
+                    </span>
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="product-actions">
+
+                <button
+                  class="btn ${
+                    plan.special
+                    ? "btn-gold"
+                    : "btn-primary"
+                  }"
+                  onclick="addFixedProduct('${plan.id}')">
+                  افزودن به سبد
+                </button>
+
+                <button
+                  class="btn btn-outline"
+                  onclick="openProductDetail('${plan.id}')">
+                  جزئیات
+                </button>
+
+              </div>
+
+            </article>
+
+          `;
+
+        }).join("");
+
     }
 
+
+    /* ==========================================
+       DOWNLOADS
+    ========================================== */
 
     function renderDownloads(){
 
@@ -5898,10 +5984,10 @@ ${formatPrice(total)}
               <div class="process-icon">
                 ${
                   [
-                    "",
-                    "",
-                    "",
-                    ""
+                    "🛍️",
+                    "🛒",
+                    "💳",
+                    "✈️"
                   ][index]
                 }
               </div>
@@ -6013,7 +6099,7 @@ ${formatPrice(total)}
       ).innerHTML = `
 
         <div class="detail-icon">
-          ${product.type === "wireguard" ? "" : ""}
+          ${product.type === "wireguard" ? "🟣" : "🚀"}
         </div>
 
         <div class="detail-title">
@@ -6037,7 +6123,7 @@ ${formatPrice(total)}
 
           ${product.features.map(
             item =>
-              `<li> ${item}</li>`
+              `<li>✓ ${item}</li>`
           ).join("")}
 
         </ul>
@@ -6106,11 +6192,11 @@ ${formatPrice(total)}
 
           ${plan.desc.map(
             item =>
-              `<li> ${item}</li>`
+              `<li>✓ ${item}</li>`
           ).join("")}
 
           <li>
-             حجم قابل انتخاب از ۵۰ تا ۵۰۰ گیگ
+            ✓ حجم قابل انتخاب از ۵۰ تا ۵۰۰ گیگ
           </li>
 
         </ul>
@@ -6406,7 +6492,7 @@ ${formatPrice(total)}
           .slice(-6);
 
       const message = `
-سلام V2GURD 
+سلام V2GURD 👋
 
 درخواست پشتیبانی جدید
 
@@ -6545,7 +6631,7 @@ ${problem}
           () => {
 
             navigator.serviceWorker
-              .register("sw.js?v=20261224-2", { updateViaCache: "none" })
+              .register("sw.js")
               .catch(
                 () => {}
               );
@@ -6743,7 +6829,7 @@ ${problem}
       if(!currentOrderId){showToast("ابتدا سفارش را ثبت کنید");return;}
       const user=await getCurrentUser();
       if(!user){showToast("حساب کاربری پیدا نشد");return;}
-      const message=`سلام V2GURD 
+      const message=`سلام V2GURD 👋
 
 رسید پرداخت سفارش خود را ارسال می‌کنم.
 
@@ -6773,23 +6859,23 @@ ${formatPrice(cartTotal())}
     const AI_KB = [
       {
         keywords:["سلام","درود","وقت بخیر","سلام خوبی","های","hi","hello"],
-        answer:"سلام  خوش اومدی به V2GURD! می‌تونم دربارهٔ IP ثابت، نصب اپلیکیشن، مراحل خرید، مشکل اتصال یا سرعت کمکت کنم. سوالت چیه؟"
+        answer:"سلام 👋 خوش اومدی به V2GURD! می‌تونم دربارهٔ IP ثابت، نصب اپلیکیشن، مراحل خرید، مشکل اتصال یا سرعت کمکت کنم. سوالت چیه؟"
       },
       {
         keywords:["چطوری","حالت چطوره","خوبی","حال شما"],
-        answer:"خوبم، ممنون  تو چطوری؟ اگه سوالی دربارهٔ سرویس‌های V2GURD داری بپرس تا کمکت کنم."
+        answer:"خوبم، ممنون 😊 تو چطوری؟ اگه سوالی دربارهٔ سرویس‌های V2GURD داری بپرس تا کمکت کنم."
       },
       {
         keywords:["نه ممنون","نه نمیخوام","نچ"],
-        answer:"باشه، مشکلی نیست  اگه بعداً چیزی لازم داشتی همینجام."
+        answer:"باشه، مشکلی نیست 🙏 اگه بعداً چیزی لازم داشتی همینجام."
       },
       {
         keywords:["ممنون","مرسی","تشکر","سپاس"],
-        answer:"خواهش می‌کنم  اگه سوال دیگه‌ای داشتی در خدمتم."
+        answer:"خواهش می‌کنم 🌿 اگه سوال دیگه‌ای داشتی در خدمتم."
       },
       {
         keywords:["خداحافظ","فعلا","بای","میرم"],
-        answer:"خداحافظ  هر وقت سوالی داشتی برگرد همینجا."
+        answer:"خداحافظ 👋 هر وقت سوالی داشتی برگرد همینجا."
       },
       {
         keywords:["اسمت چیه","تو کی هستی","معرفی کن خودتو"],
@@ -6797,39 +6883,39 @@ ${formatPrice(cartTotal())}
       },
       {
         keywords:["اهان","اها","آهان","اوه که اینطور"],
-        answer:" بفرمایید، اگه سوال دیگه‌ای هم داشتی بپرس."
+        answer:"😊 بفرمایید، اگه سوال دیگه‌ای هم داشتی بپرس."
       },
       {
         keywords:["باشه","اوکی","اوک","ok","okay","چشم","حله"],
-        answer:"باشه  هر وقت سوالی داشتی در خدمتم."
+        answer:"باشه 👍 هر وقت سوالی داشتی در خدمتم."
       },
       {
         keywords:["نفهمیدم","متوجه نشدم","نگرفتم","چی گفتی","یعنی چی","تکرار کن","دوباره بگو"],
-        answer:"اشکالی نداره  بگو دقیقاً کدوم قسمت رو متوجه نشدی تا واضح‌تر توضیح بدم، یا با پشتیبانی تلگرام صحبت کن: "+TELEGRAM
+        answer:"اشکالی نداره 🙏 بگو دقیقاً کدوم قسمت رو متوجه نشدی تا واضح‌تر توضیح بدم، یا با پشتیبانی تلگرام صحبت کن: "+TELEGRAM
       },
       {
         keywords:["فهمیدم","متوجه شدم","گرفتم","اوکی فهمیدم"],
-        answer:"خوبه  اگه بازم سوالی بود بپرس."
+        answer:"خوبه 👍 اگه بازم سوالی بود بپرس."
       },
       {
         keywords:["آره","بله","درسته","دقیقا"],
-        answer:"بسیار خب  قدم بعدی رو بگو تا کمکت کنم."
+        answer:"بسیار خب 👍 قدم بعدی رو بگو تا کمکت کنم."
       },
       {
         keywords:["یه لحظه","صبر کن","الان میام","وایسا"],
-        answer:"باشه، هر وقت آماده بودی بپرس "
+        answer:"باشه، هر وقت آماده بودی بپرس 🙌"
       },
       {
         keywords:["واقعا","جدی","جدا"],
-        answer:"بله جدی می‌گم  اگه سوال بیشتری داری بپرس."
+        answer:"بله جدی می‌گم 😊 اگه سوال بیشتری داری بپرس."
       },
       {
         keywords:["عالیه","خوبه که","قشنگه","محشره"],
-        answer:"خوشحالم که خوب بود  اگه کار دیگه‌ای هم بود بگو."
+        answer:"خوشحالم که خوب بود 🙌 اگه کار دیگه‌ای هم بود بگو."
       },
       {
         keywords:["افتضاح","بد شد","ناراحت شدم","خیلی بده"],
-        answer:"متاسفم که این‌طور شده  بگو دقیقاً چه مشکلی پیش اومده تا کمکت کنم، یا با پشتیبانی تلگرام صحبت کن: "+TELEGRAM
+        answer:"متاسفم که این‌طور شده 🙏 بگو دقیقاً چه مشکلی پیش اومده تا کمکت کنم، یا با پشتیبانی تلگرام صحبت کن: "+TELEGRAM
       },
       {
         keywords:["ip","ثابت","آی پی","آیپی"],
@@ -6885,11 +6971,11 @@ ${formatPrice(cartTotal())}
       },
       {
         keywords:["جوک","شوخی","لطیفه","بامزه","بخندون"],
-        answer:" باشه یه شوخی کوچیک: چرا با VPN هیچکس گمت نمی‌کنه؟ چون خودتم نمی‌دونی کجایی  حالا بگو چطور می‌تونم کمکت کنم؟"
+        answer:"😄 باشه یه شوخی کوچیک: چرا با VPN هیچکس گمت نمی‌کنه؟ چون خودتم نمی‌دونی کجایی 😅 حالا بگو چطور می‌تونم کمکت کنم؟"
       }
     ];
 
-    const AI_FALLBACK="این یکی رو مطمئن نیستم بتونم جواب بدم  من فقط دربارهٔ سرویس‌های V2GURD (وایرگارد، V2Box، JumpJump)، خرید، و مشکلات اتصال می‌تونم کمک کنم. برای بقیهٔ موارد با پشتیبانی تلگرام صحبت کن: "+TELEGRAM;
+    const AI_FALLBACK="این یکی رو مطمئن نیستم بتونم جواب بدم 🙏 من فقط دربارهٔ سرویس‌های V2GURD (وایرگارد، V2Box، JumpJump)، خرید، و مشکلات اتصال می‌تونم کمک کنم. برای بقیهٔ موارد با پشتیبانی تلگرام صحبت کن: "+TELEGRAM;
 
     // فحش و الفاظ نامناسب — می‌تونی این لیست رو گسترش بدی
     const AI_BAD_WORDS=["کیری","کسکش","کونی","جنده","لاشی","عوضی","حرومزاده","مادرجنده","گوه"];
@@ -6936,7 +7022,7 @@ ${formatPrice(cartTotal())}
             addToCart(product);
             aiPendingPlans=null;
             aiAwaitingCheckout=true;
-            return (product.shortName||product.name)+" به سبد خریدت اضافه شد  می‌خوای ادامه بدی خرید یا بریم صفحهٔ پرداخت؟";
+            return (product.shortName||product.name)+" به سبد خریدت اضافه شد ✅ می‌خوای ادامه بدی خرید یا بریم صفحهٔ پرداخت؟";
           }
         }
         return "عدد گزینه معتبر نبود، لطفاً فقط شمارهٔ گزینه رو بفرست (مثلاً 1).";
@@ -6948,11 +7034,11 @@ ${formatPrice(cartTotal())}
           aiAwaitingCheckout=false;
           closeModal("aiModal");
           startCheckout();
-          return "باشه، بردمت به صفحهٔ پرداخت ";
+          return "باشه، بردمت به صفحهٔ پرداخت 🧾";
         }
         if(/(^|[^ن])اره|بله|ادامه|بازم|دیگه میخوام/.test(lower)){
           aiAwaitingCheckout=false;
-          return "باشه  بگو کدوم سرویس دیگه‌ای می‌خوای اضافه کنم (وایرگارد یا JumpJump).";
+          return "باشه 👍 بگو کدوم سرویس دیگه‌ای می‌خوای اضافه کنم (وایرگارد یا JumpJump).";
         }
         // اگه واضح نبود، ادامه می‌دیم به تشخیص عادی و این وضعیت رو نگه می‌داریم
       }
@@ -6965,7 +7051,7 @@ ${formatPrice(cartTotal())}
 
       if(buyIntent&&mentionsWireguard)return aiListWireguardPlans();
       if(buyIntent&&mentionsJumpjump)return aiListJumpjumpPlans();
-      if(buyIntent&&mentionsV2box)return "برای V2Box چون حجم و نوع سرور قابل انتخابه، بهتره از بخش V2Box تو خود سایت انتخابش کنی تا دقیق‌تر باشه ";
+      if(buyIntent&&mentionsV2box)return "برای V2Box چون حجم و نوع سرور قابل انتخابه، بهتره از بخش V2Box تو خود سایت انتخابش کنی تا دقیق‌تر باشه 🙏";
 
       return null;
     }
@@ -6996,7 +7082,7 @@ ${formatPrice(cartTotal())}
 
     function aiGenerateReply(text){
       if(aiContainsProfanity(text)){
-        return "لطفاً از الفاظ نامناسب استفاده نکن  برای اینکه دسترسیت به این چت محدود (بلاک) نشه، محترمانه ادامه بدیم. حالا بگو چطور می‌تونم کمکت کنم؟";
+        return "لطفاً از الفاظ نامناسب استفاده نکن 🙏 برای اینکه دسترسیت به این چت محدود (بلاک) نشه، محترمانه ادامه بدیم. حالا بگو چطور می‌تونم کمکت کنم؟";
       }
       const cartReply=aiHandleCartFlow(text);
       if(cartReply!==null)return cartReply;
@@ -7058,7 +7144,6 @@ ${formatPrice(cartTotal())}
       try{
 
         initSupabase();
-        loadStoreProducts();
 
         renderCategories();
         renderWireguard();
@@ -7105,762 +7190,6 @@ ${formatPrice(cartTotal())}
     }
 
   </script>
-
-
-<style id="v3d-style">
-#bg3d{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
-.hero-card,.card,.plan-card,.price-card{transform-style:preserve-3d;transition:transform .15s ease-out,box-shadow .3s}
-.hero-card{animation:floaty 6s ease-in-out infinite}
-@keyframes floaty{0%,100%{translate:0 0}50%{translate:0 -14px}}
-.rv{opacity:0;transform:translateY(38px) rotateX(12deg);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
-.rv.in{opacity:1;transform:none}
-h1 span{background:linear-gradient(90deg,#1d6fe8,#22d3ee,#1d6fe8);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 4s linear infinite}
-@keyframes shine{to{background-position:200% center}}
-.btn,button.btn,.hero-actions a{position:relative;overflow:hidden}
-.btn::after,.hero-actions a::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:sweep 3.5s infinite}
-@keyframes sweep{to{left:140%}}
-#livepill{position:fixed;left:14px;bottom:14px;z-index:50;background:rgba(15,28,51,.88);color:#dff1ff;font:600 12px Vazirmatn,sans-serif;padding:8px 14px;border-radius:99px;display:flex;gap:8px;align-items:center;backdrop-filter:blur(8px);direction:ltr}
-#livepill i{width:8px;height:8px;border-radius:50%;background:#22d3ee;box-shadow:0 0 0 0 #22d3ee;animation:pulse 1.6s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 10px transparent}100%{box-shadow:0 0 0 0 transparent}}
-#cursorGlow{position:fixed;width:280px;height:280px;border-radius:50%;pointer-events:none;z-index:0;background:radial-gradient(circle,rgba(34,211,238,.18),transparent 65%);transform:translate(-50%,-50%);transition:left .12s,top .12s}
-@media(prefers-reduced-motion:reduce){*{animation:none!important}.rv{opacity:1;transform:none}}
-</style>
-<canvas id="bg3d"></canvas><div id="cursorGlow"></div>
-<div id="livepill"><i></i><span id="pingTxt">LIVE · 24 ms</span></div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script>
-(function(){
-try{
-var cv=document.getElementById('bg3d');if(!window.THREE||!cv)return;
-var R=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:false});R.setPixelRatio(Math.min(devicePixelRatio,1.25));
-var S=new THREE.Scene(),C=new THREE.PerspectiveCamera(55,1,.1,200);C.position.z=13;
-var G=new THREE.Group();S.add(G);
-var blue=0x1d6fe8,cyan=0x22d3ee;
-// wireframe globe
-var globe=new THREE.Mesh(new THREE.IcosahedronGeometry(4,1),new THREE.MeshBasicMaterial({color:blue,wireframe:true,transparent:true,opacity:.28}));G.add(globe);
-var core=new THREE.Mesh(new THREE.IcosahedronGeometry(2.2,1),new THREE.MeshBasicMaterial({color:cyan,wireframe:true,transparent:true,opacity:.35}));G.add(core);
-// orbit rings
-var rings=[];for(var i=0;i<3;i++){var r=new THREE.Mesh(new THREE.TorusGeometry(5.5+i*.9,.02,8,120),new THREE.MeshBasicMaterial({color:i%2?cyan:blue,transparent:true,opacity:.5}));r.rotation.x=Math.random()*3;r.rotation.y=Math.random()*3;G.add(r);rings.push(r)}
-// network nodes on sphere + packets travelling on links
-var nodes=[],N=20;for(var i=0;i<N;i++){var v=new THREE.Vector3().randomDirection?new THREE.Vector3().randomDirection():new THREE.Vector3(Math.random()-.5,Math.random()-.5,Math.random()-.5).normalize();v.multiplyScalar(4);nodes.push(v);
-var d=new THREE.Mesh(new THREE.SphereGeometry(.09,10,10),new THREE.MeshBasicMaterial({color:cyan}));d.position.copy(v);G.add(d)}
-var links=[],lm=new THREE.LineBasicMaterial({color:blue,transparent:true,opacity:.25});
-for(var i=0;i<N;i++){var j=(i+1+Math.floor(Math.random()*5))%N;var g=new THREE.BufferGeometry().setFromPoints([nodes[i],nodes[j]]);G.add(new THREE.Line(g,lm));links.push([i,j])}
-var pk=[];for(var k=0;k<8;k++){var m=new THREE.Mesh(new THREE.SphereGeometry(.13,8,8),new THREE.MeshBasicMaterial({color:0xffffff}));G.add(m);pk.push({m:m,l:links[k%links.length],t:Math.random(),s:.004+Math.random()*.006})}
-// floating particles
-var pg=new THREE.BufferGeometry(),pa=new Float32Array(260*3);for(var i=0;i<pa.length;i++)pa[i]=(Math.random()-.5)*60;pg.setAttribute('position',new THREE.BufferAttribute(pa,3));
-var pts=new THREE.Points(pg,new THREE.PointsMaterial({color:blue,size:.08,transparent:true,opacity:.6}));S.add(pts);
-G.position.x=-4;
-function size(){var w=innerWidth,h=innerHeight;R.setSize(w,h,false);C.aspect=w/h;C.updateProjectionMatrix();G.position.x=w>900?-4.5:0;G.scale.setScalar(w>900?1:.75)}
-size();addEventListener('resize',size);
-var mx=0,my=0,sy=0;
-addEventListener('pointermove',function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;var g=document.getElementById('cursorGlow');g.style.transform='translate('+(e.clientX-140)+'px,'+(e.clientY-140)+'px)'});
-addEventListener('scroll',function(){sy=scrollY/Math.max(1,document.body.scrollHeight-innerHeight)},{passive:true});
-var t0=0;
-var last=0;function loop(t){requestAnimationFrame(loop);if(document.hidden||t-last<30)return;last=t;
-G.rotation.y+=.0025;G.rotation.x=my*.5+sy*1.2;G.rotation.z=mx*.3;core.rotation.y-=.008;
-rings.forEach(function(r,i){r.rotation.z+=.003*(i+1)});
-pts.rotation.y+=.0004;C.position.x+=(mx*3-C.position.x)*.04;C.position.y+=(-my*2-C.position.y)*.04;C.lookAt(0,0,0);
-pk.forEach(function(p){p.t+=p.s;if(p.t>1){p.t=0;p.l=links[Math.floor(Math.random()*links.length)]}p.m.position.lerpVectors(nodes[p.l[0]],nodes[p.l[1]],p.t)});
-globe.scale.setScalar(1+Math.sin(t*.001)*.02);
-R.render(S,C)}
-loop(0);
-}catch(e){console.warn('3D bg off',e)}
-// 3D tilt on cards
-var sel='.hero-card,.card,.plan-card,.price-card,.feature-card,.step-card';
-document.addEventListener('pointermove',function(e){var c=e.target.closest&&e.target.closest(sel);if(!c||matchMedia('(hover:none)').matches)return;var b=c.getBoundingClientRect(),x=(e.clientX-b.left)/b.width-.5,y=(e.clientY-b.top)/b.height-.5;c.style.transform='perspective(900px) rotateY('+(x*-10)+'deg) rotateX('+(y*10)+'deg) translateZ(8px)'});
-document.addEventListener('pointerout',function(e){var c=e.target.closest&&e.target.closest(sel);if(c)c.style.transform=''});
-// scroll reveal
-if('IntersectionObserver' in window){var io=new IntersectionObserver(function(a){a.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
-document.querySelectorAll('.section,.section .card,.section>.container>div>div').forEach(function(el){el.classList.add('rv');io.observe(el)})}
-// live ping ticker
-var pt=document.getElementById('pingTxt');setInterval(function(){pt.textContent='LIVE \u00b7 '+(18+Math.floor(Math.random()*16))+' ms'},1800);
-})();
-</script>
-
-<style id="btn3d-style">
-.btn,.telegram-btn{--rx:0deg;--ry:0deg;--ty:0px;--edge:#1450b8;--sh:rgba(20,80,184,.28);
- border:0!important;border-radius:10px!important;font-weight:700!important;font-size:14px!important;
- padding:10px 18px!important;min-height:0!important;line-height:1.4;display:inline-flex;align-items:center;justify-content:center;gap:6px;cursor:pointer;
- transform:perspective(600px) rotateX(var(--rx)) rotateY(var(--ry)) translateY(var(--ty));
- transition:transform .12s ease-out,box-shadow .12s ease-out,filter .2s;
- box-shadow:0 3px 0 var(--edge),0 6px 12px var(--sh),inset 0 1px 0 rgba(255,255,255,.3)!important}
-.btn:hover,.telegram-btn:hover{--ty:-2px;filter:brightness(1.06);box-shadow:0 5px 0 var(--edge),0 10px 16px var(--sh),inset 0 1px 0 rgba(255,255,255,.35)!important}
-.btn:active,.telegram-btn:active{--ty:3px;box-shadow:0 0 0 var(--edge),0 2px 4px var(--sh)!important}
-.btn-primary,.telegram-btn{background:linear-gradient(180deg,#3b8bf5,#1d6fe8)!important;color:#fff!important}
-.btn-gold{--edge:#9f1239;--sh:rgba(190,18,60,.3);background:linear-gradient(180deg,#f43f5e,#e11d48)!important;color:#fff!important}
-.btn-dark{--edge:#050b18;--sh:rgba(5,11,24,.3);background:linear-gradient(180deg,#1f3157,#0f1c33)!important;color:#fff!important}
-.btn-outline{--edge:#c2d4f2;--sh:rgba(29,111,232,.12);background:#fff!important;color:#1450b8!important;border:1px solid #c7d7f0!important}
-.btn-purple{--edge:#3f2790;background:linear-gradient(180deg,#7f5be0,#6946c6)!important;color:#fff!important}
-.btn-danger{--edge:#8a2323;background:linear-gradient(180deg,#d95c5c,#c74848)!important;color:#fff!important}
-.icon-btn{border:0!important;box-shadow:0 3px 0 #c2d4f2,0 5px 10px rgba(29,111,232,.15)!important;transition:transform .12s,box-shadow .12s}
-.icon-btn:hover{transform:translateY(-2px)}.icon-btn:active{transform:translateY(2px);box-shadow:0 0 0 #c2d4f2!important}
-.hero-actions{display:flex!important;flex-wrap:wrap;gap:12px!important;margin-top:22px}
-.hero-actions .btn{width:auto;flex:0 0 auto}
-.hero-actions .btn-primary{order:1}.hero-actions .btn-gold{order:2}.hero-actions .btn-outline,.hero-actions .btn-dark{order:3}
-.header-actions{flex-direction:row-reverse}
-@media(max-width:600px){.hero-actions .btn{flex:1 1 44%}}
-@media(prefers-reduced-motion:reduce){.btn{transition:none}}
-</style>
-<script>
-document.addEventListener('pointermove',function(e){var b=e.target.closest&&e.target.closest('.btn');if(!b||matchMedia('(hover:none)').matches)return;var r=b.getBoundingClientRect();b.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*14+'deg');b.style.setProperty('--rx',((e.clientY-r.top)/r.height-.5)*-14+'deg')});
-document.addEventListener('pointerout',function(e){var b=e.target.closest&&e.target.closest('.btn');if(b){b.style.removeProperty('--rx');b.style.removeProperty('--ry')}});
-</script>
-
-<style id="netcard-style">
-.hero-card{background:linear-gradient(160deg,#0a1836,#0f2c66 60%,#0b3a7a)!important;border:1px solid rgba(96,165,250,.35)!important;color:#e8f1ff;
- box-shadow:0 30px 70px rgba(15,60,150,.45),0 0 0 1px rgba(34,211,238,.12),0 0 60px rgba(34,211,238,.18)!important;animation:floaty 6s ease-in-out infinite}
-@keyframes cardGlow{50%{box-shadow:0 30px 70px rgba(15,60,150,.5),0 0 0 1px rgba(34,211,238,.4),0 0 90px rgba(34,211,238,.35)}}
-.hero-card::before{width:320px!important;height:320px!important;background:radial-gradient(circle,rgba(34,211,238,.35),transparent 65%)!important;top:-140px!important;left:-100px!important;animation:drift 9s ease-in-out infinite alternate}
-@keyframes drift{to{transform:translate(260px,180px)}}
-.hero-card::after{content:"";position:absolute;left:0;right:0;height:70px;top:-70px;background:linear-gradient(180deg,transparent,rgba(34,211,238,.16),transparent);animation:scan 4.5s linear infinite;pointer-events:none;z-index:2}
-@keyframes scan{to{top:110%}}
-.hero-card-title{color:#fff!important;text-shadow:0 0 16px rgba(34,211,238,.6)}
-.live-badge{background:rgba(34,211,238,.12)!important;border-color:rgba(34,211,238,.5)!important;color:#7fe7ff!important;display:inline-flex;align-items:center;gap:6px}
-.live-badge::before{content:"";width:7px;height:7px;border-radius:50%;background:#22d3ee;animation:pulse 1.4s infinite}
-.network-card{background:rgba(255,255,255,.05)!important;border:1px solid rgba(147,197,253,.22)!important;backdrop-filter:blur(6px)}
-.network-title{color:#9bb8e6!important}
-.route-node{background:rgba(255,255,255,.07)!important;border:1px solid rgba(96,165,250,.35)!important;color:#fff;animation:nodeIn .7s both,nodePulse 3s ease-in-out infinite;position:relative}
-.network-route .route-node:nth-child(1){animation-delay:.1s,.1s}.network-route .route-node:nth-child(3){animation-delay:.3s,1s}.network-route .route-node:nth-child(5){animation-delay:.5s,2s}
-@keyframes nodeIn{from{opacity:0;transform:translateY(16px) scale(.85)}}
-@keyframes nodePulse{50%{box-shadow:0 0 22px rgba(34,211,238,.55);border-color:#22d3ee}}
-.route-node small{color:#9bb8e6!important}
-.route-arrow{color:#22d3ee!important;animation:flow 1.2s ease-in-out infinite;text-shadow:0 0 10px #22d3ee}
-.network-route .route-arrow:nth-child(4){animation-delay:.4s}
-@keyframes flow{0%{opacity:.15;transform:translateX(7px)}50%{opacity:1}100%{opacity:.15;transform:translateX(-7px)}}
-.stat{background:rgba(255,255,255,.07)!important;border:1px solid rgba(96,165,250,.28)!important;position:relative;overflow:hidden;transition:transform .2s,border-color .2s}
-.stat:hover{transform:translateY(-3px);border-color:#22d3ee!important}
-.stat strong{color:#7fe7ff;text-shadow:0 0 12px rgba(34,211,238,.6);font-variant-numeric:tabular-nums}
-.stat span{color:#9bb8e6!important}
-.stat::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:100%;background:linear-gradient(90deg,transparent,#22d3ee,transparent);animation:bar 2.4s ease-in-out infinite}
-.stat:nth-child(2)::after{animation-delay:.6s}.stat:nth-child(3)::after{animation-delay:1.2s}
-@keyframes bar{0%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
-#pingGraph{display:block;width:100%;height:64px;margin:0 0 14px;border-radius:10px;background:rgba(3,10,30,.35);border:1px solid rgba(147,197,253,.18)}
-#pingGraph .ln{fill:none;stroke:#22d3ee;stroke-width:2;filter:drop-shadow(0 0 4px #22d3ee)}
-#pingGraph .ar{fill:url(#pgGrad)}
-.orbit{position:absolute;right:-50px;bottom:-50px;width:170px;height:170px;border-radius:50%;border:1px dashed rgba(34,211,238,.4);animation:spin 14s linear infinite;pointer-events:none}
-.orbit::after{content:"";position:absolute;top:-5px;left:50%;width:10px;height:10px;border-radius:50%;background:#22d3ee;box-shadow:0 0 14px #22d3ee}
-@keyframes spin{to{transform:rotate(360deg)}}
-</style>
-<script>
-(function(){
-try{
-var nc=document.querySelector('.hero-card .network-card'),st=document.querySelector('.network-stats');
-if(!nc||!st)return;
-var ns='http://www.w3.org/2000/svg',W=300,H=64,N=30,data=[];for(var i=0;i<N;i++)data.push(26);
-var svg=document.createElementNS(ns,'svg');svg.id='pingGraph';svg.setAttribute('viewBox','0 0 '+W+' '+H);svg.setAttribute('preserveAspectRatio','none');
-svg.innerHTML='<defs><linearGradient id="pgGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity=".45"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient></defs><path class="ar"/><path class="ln"/>';
-nc.insertBefore(svg,st);
-var ar=svg.querySelector('.ar'),ln=svg.querySelector('.ln');
-var o=document.createElement('div');o.className='orbit';document.querySelector('.hero-card').appendChild(o);
-function draw(){var pts=data.map(function(v,i){return [i*W/(N-1),H-8-(v-10)/40*(H-16)]});
-var d='M'+pts.map(function(p){return p[0].toFixed(1)+','+p[1].toFixed(1)}).join(' L');ln.setAttribute('d',d);ar.setAttribute('d',d+' L'+W+','+H+' L0,'+H+' Z')}
-setInterval(function(){var el=document.getElementById('heroPing'),n=el?parseInt((el.textContent||'').replace(/[^\d]/g,'')):NaN;
-var last=data[data.length-1];var v=isNaN(n)?Math.max(14,Math.min(48,last+(Math.random()-.5)*10)):Math.max(10,Math.min(50,n+(Math.random()-.5)*4));
-data.push(v);data.shift();draw()},900);draw();
-}catch(e){console.warn(e)}
-})();
-</script>
-
-<style id="products-style">
-@property --ang{syntax:"<angle>";inherits:false;initial-value:0deg}
-@keyframes ang{to{--ang:360deg}}
-.product-card{--rx:0deg;--ry:0deg;--ty:0px;--mx:50%;--my:50%;overflow:hidden;background:linear-gradient(180deg,#fff,#f3f8ff)!important;border:1px solid #d3e2f8!important;
- transform:perspective(900px) rotateX(var(--rx)) rotateY(var(--ry)) translateY(var(--ty));transition:transform .15s ease-out,box-shadow .3s,border-color .3s!important;
- animation:cardIn .7s cubic-bezier(.2,.8,.2,1) both;will-change:transform}
-.product-grid .product-card:nth-child(1){animation-delay:.05s}.product-grid .product-card:nth-child(2){animation-delay:.15s}.product-grid .product-card:nth-child(3){animation-delay:.25s}
-.product-grid .product-card:nth-child(4){animation-delay:.35s}.product-grid .product-card:nth-child(5){animation-delay:.45s}.product-grid .product-card:nth-child(n+6){animation-delay:.55s}
-@keyframes cardIn{from{opacity:0;transform:perspective(900px) translateY(50px) rotateX(-18deg) scale(.94)}}
-.product-card:hover{--ty:-8px;border-color:#5aa2ff!important;box-shadow:0 26px 50px rgba(29,111,232,.28),0 0 0 1px rgba(34,211,238,.25)!important}
-.product-card::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(260px circle at var(--mx) var(--my),rgba(34,211,238,.28),transparent 60%)}
-.product-card:hover::before{opacity:1}
-.product-card::after{content:"";position:absolute;inset:0;border-radius:20px;padding:2px;pointer-events:none;opacity:0;transition:opacity .3s;
- background:conic-gradient(from var(--ang),transparent 0 62%,#22d3ee,#1d6fe8,transparent);
- -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);animation:ang 3s linear infinite}
-.product-card:hover::after{opacity:1}
-.product-card.special{border-color:#ffb3c2!important;background:linear-gradient(180deg,#fff,#fff2f5)!important;box-shadow:0 10px 30px rgba(225,29,72,.18)!important}
-.product-card.special::after{opacity:1;background:conic-gradient(from var(--ang),transparent 0 55%,#ff5c7c,#e11d48,#fbbf24,transparent)}
-.product-card.special:hover{box-shadow:0 26px 50px rgba(225,29,72,.32)!important;border-color:#ff5c7c!important}
-.product-card>*:not(.product-badge){position:relative;z-index:1}.product-badge{z-index:2}
-.product-badge{background:linear-gradient(90deg,#f43f5e,#e11d48)!important;color:#fff!important;border:0!important;box-shadow:0 4px 14px rgba(225,29,72,.5);animation:badgePulse 1.8s ease-in-out infinite;overflow:hidden}
-.product-badge::after{content:"";position:absolute;top:0;left:-70%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.7),transparent);transform:skewX(-20deg);animation:sweep 2.6s infinite}
-@keyframes badgePulse{50%{transform:scale(1.09)}}
-.product-icon{background:linear-gradient(145deg,#3b8bf5,#1d6fe8)!important;color:#fff!important;box-shadow:0 8px 18px rgba(29,111,232,.45),inset 0 1px 0 rgba(255,255,255,.4);animation:iconFloat 3.2s ease-in-out infinite;transition:transform .4s}
-.product-card.special .product-icon{background:linear-gradient(145deg,#ff5c7c,#e11d48)!important;box-shadow:0 8px 18px rgba(225,29,72,.45),inset 0 1px 0 rgba(255,255,255,.4)}
-.product-card:hover .product-icon{transform:rotate(-10deg) scale(1.15)}
-@keyframes iconFloat{50%{translate:0 -5px}}
-.product-top h3{transition:letter-spacing .3s,color .3s}.product-card:hover .product-top h3{color:#1450b8}
-.product-features li{opacity:0;transform:translateX(14px);animation:liIn .5s both;transition:transform .25s}
-.product-features li:nth-child(1){animation-delay:.5s}.product-features li:nth-child(2){animation-delay:.6s}.product-features li:nth-child(3){animation-delay:.7s}.product-features li:nth-child(4){animation-delay:.8s}.product-features li:nth-child(n+5){animation-delay:.9s}
-@keyframes liIn{to{opacity:1;transform:none}}
-.product-card:hover .product-features li{transform:translateX(-4px)}
-.product-features li::before{color:#22d3ee!important;text-shadow:0 0 8px rgba(34,211,238,.7);display:inline-block;animation:tick 2.4s ease-in-out infinite}
-@keyframes tick{50%{transform:scale(1.35)}}
-.price{background:linear-gradient(90deg,#1d6fe8,#22d3ee,#1d6fe8);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 3.5s linear infinite}
-.product-card.special .price{background-image:linear-gradient(90deg,#e11d48,#fb923c,#e11d48);background-size:200% auto;-webkit-background-clip:text;background-clip:text}
-.price .price-unit{-webkit-text-fill-color:#5d6e8c}
-/* featured block */
-.featured{background:linear-gradient(120deg,#0a1836,#123a85,#0a1836,#0e4a9c)!important;background-size:250% 250%;animation:bgshift 9s ease infinite;--rx:0deg;--ry:0deg;transform:perspective(1200px) rotateX(var(--rx)) rotateY(var(--ry));transition:transform .15s ease-out;box-shadow:0 24px 60px rgba(15,60,150,.4)}
-@keyframes bgshift{50%{background-position:100% 100%}}
-.featured::before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;right:-60px;top:-110px;background:radial-gradient(circle,rgba(34,211,238,.45),transparent 65%);animation:drift2 7s ease-in-out infinite alternate;pointer-events:none}
-@keyframes drift2{to{transform:translate(-120px,80px) scale(1.3)}}
-.featured::after{border-color:rgba(34,211,238,.35)!important;animation:spin 18s linear infinite}
-.featured>*{position:relative;z-index:1}
-.featured-label{color:#7fe7ff!important;text-shadow:0 0 12px rgba(34,211,238,.7)}
-.featured-list span{background:rgba(255,255,255,.08);border:1px solid rgba(96,165,250,.35);border-radius:20px;padding:4px 10px;display:inline-block;animation:chipFloat 3.6s ease-in-out infinite}
-.featured-list span:nth-child(2){animation-delay:.5s}.featured-list span:nth-child(3){animation-delay:1s}.featured-list span:nth-child(4){animation-delay:1.5s}
-@keyframes chipFloat{50%{transform:translateY(-4px);box-shadow:0 6px 14px rgba(34,211,238,.3)}}
-.featured-price strong{background:linear-gradient(90deg,#fff,#7fe7ff,#fff);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 3s linear infinite;filter:drop-shadow(0 0 10px rgba(34,211,238,.5))}
-@media(hover:none){.product-card:hover{--ty:0px}}
-@media(prefers-reduced-motion:reduce){.product-card,.product-features li{animation:none;opacity:1;transform:none}}
-</style>
-<script>
-(function(){
-var mob=function(){return matchMedia('(hover:none)').matches};
-document.addEventListener('pointermove',function(e){if(mob())return;var c=e.target.closest&&e.target.closest('.product-card,.featured');if(!c)return;
-var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height,k=c.classList.contains('featured')?3:9;
-c.style.setProperty('--mx',(x*100)+'%');c.style.setProperty('--my',(y*100)+'%');c.style.setProperty('--ry',((x-.5)*k)+'deg');c.style.setProperty('--rx',((y-.5)*-k)+'deg')});
-document.addEventListener('pointerout',function(e){var c=e.target.closest&&e.target.closest('.product-card,.featured');if(c&&!c.contains(e.relatedTarget)){c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg')}});
-})();
-</script>
-
-<style id="perf-style">
-#cursorGlow{left:0!important;top:0!important;transition:none!important;will-change:transform}
-#livepill{backdrop-filter:none!important}
-.network-card{backdrop-filter:none!important}
-#pingGraph .ln{filter:none!important}
-.hero-card::after{top:0!important;animation:scan2 4.5s linear infinite!important}
-@keyframes scan2{from{transform:translateY(-80px)}to{transform:translateY(520px)}}
-.btn::after,.hero-actions a::after{left:0!important}
-@keyframes sweep{from{transform:skewX(-20deg) translateX(-160%)}to{transform:skewX(-20deg) translateX(420%)}}
-.product-features li::before{animation:none!important}
-.price{animation:none!important}
-.product-card:hover .price,.product-card.special .price{animation:shine 3.5s linear infinite!important}
-.featured{animation:none!important}
-.featured-price strong{animation:none!important;filter:none!important}
-@keyframes chipFloat{50%{transform:translateY(-4px)}}
-.product-card,.btn,.telegram-btn{will-change:auto!important}
-</style>
-<style id="cat-style">
-.category-card{--rx:0deg;--ry:0deg;--ty:0px;--mx:50%;--my:50%;position:relative;border:1px solid #d3e2f8!important;background:linear-gradient(180deg,#fff,#f1f7ff)!important;
- transform:perspective(900px) rotateX(var(--rx)) rotateY(var(--ry)) translateY(var(--ty));transition:transform .15s ease-out,box-shadow .3s,border-color .3s!important;animation:cardIn .8s cubic-bezier(.2,.8,.2,1) both}
-.category-grid .category-card:nth-child(1){animation-delay:.1s}.category-grid .category-card:nth-child(2){animation-delay:.25s}.category-grid .category-card:nth-child(3){animation-delay:.4s}
-.category-card:hover{--ty:-10px;border-color:#5aa2ff!important;box-shadow:0 28px 55px rgba(29,111,232,.3)!important}
-.category-card::before{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(280px circle at var(--mx) var(--my),rgba(34,211,238,.25),transparent 60%)}
-.category-card:hover::before{opacity:1}
-.category-card::after{content:"";position:absolute;inset:0;border-radius:20px;padding:2px;z-index:4;pointer-events:none;opacity:0;transition:opacity .3s;background:conic-gradient(from var(--ang),transparent 0 62%,#22d3ee,#1d6fe8,transparent);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);animation:ang 3s linear infinite}
-.category-card:hover::after{opacity:1}
-.category-image{box-shadow:inset 0 -70px 60px -40px rgba(15,60,150,.4)}
-.category-image img{animation:kenburns 14s ease-in-out infinite alternate}
-@keyframes kenburns{to{transform:scale(1.13) translate(-2%,-2%)}}
-.category-image::after{background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.5) 50%,transparent 65%)!important;transform:translateX(-120%);animation:imgShine 5s ease-in-out infinite}
-.category-card:nth-child(2) .category-image::after{animation-delay:1.2s}.category-card:nth-child(3) .category-image::after{animation-delay:2.4s}
-@keyframes imgShine{0%,60%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
-.category-icon{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:13px;background:linear-gradient(145deg,#3b8bf5,#1d6fe8);box-shadow:0 8px 18px rgba(29,111,232,.4),inset 0 1px 0 rgba(255,255,255,.4);animation:iconFloat 3.2s ease-in-out infinite;transition:transform .4s}
-.category-card:hover .category-icon{transform:rotate(-12deg) scale(1.18)}
-.category-content h3{transition:color .3s}.category-card:hover .category-content h3{color:#1450b8}
-.category-footer{position:relative;padding-top:12px}
-.category-footer::before{content:"";position:absolute;top:0;right:0;height:2px;width:30%;border-radius:2px;background:linear-gradient(90deg,#22d3ee,#1d6fe8);transition:width .5s cubic-bezier(.2,.8,.2,1)}
-.category-card:hover .category-footer::before{width:100%}
-.category-footer{transition:letter-spacing .3s}.category-card:hover .category-footer{letter-spacing:.4px}
-@media(hover:none){.category-card:hover{--ty:0px}}
-@media(prefers-reduced-motion:reduce){.category-card{animation:none}.category-image img{animation:none}}
-</style>
-<style id="ai-auth-style">
-/* AI */
-.ai-fab{background:linear-gradient(145deg,#3b8bf5,#1d6fe8 60%,#22d3ee)!important;border:0!important;box-shadow:0 10px 28px rgba(29,111,232,.55)!important;animation:iconFloat 3s ease-in-out infinite}
-.ai-fab::before,.ai-fab::after{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid rgba(34,211,238,.7);animation:ring 2.4s ease-out infinite;pointer-events:none}
-.ai-fab::after{animation-delay:1.2s}
-@keyframes ring{from{transform:scale(1);opacity:.8}to{transform:scale(1.7);opacity:0}}
-.ai-fab-icon{display:inline-block;animation:wiggle 4s ease-in-out infinite}
-@keyframes wiggle{0%,80%,100%{transform:rotate(0)}85%{transform:rotate(-14deg)}90%{transform:rotate(12deg)}95%{transform:rotate(-8deg)}}
-.ai-orb{display:flex;align-items:center;gap:12px;margin-bottom:12px;padding:10px 14px;border-radius:14px;background:linear-gradient(120deg,#0a1836,#123a85);color:#cfe6ff;font-size:11px;font-weight:700}
-.ai-orb i{width:34px;height:34px;border-radius:50%;flex:none;background:conic-gradient(from 0deg,#22d3ee,#1d6fe8,#8a68ec,#22d3ee);animation:spin 3s linear infinite;box-shadow:0 0 18px rgba(34,211,238,.7);position:relative}
-.ai-orb i::after{content:"";position:absolute;inset:6px;border-radius:50%;background:#0a1836}
-.ai-orb .bars{margin-inline-start:auto;display:flex;gap:3px;align-items:center;height:22px}
-.ai-orb .bars b{width:3px;height:100%;border-radius:2px;background:#22d3ee;transform-origin:center;animation:wave 1s ease-in-out infinite}
-.ai-orb .bars b:nth-child(2){animation-delay:.15s}.ai-orb .bars b:nth-child(3){animation-delay:.3s}.ai-orb .bars b:nth-child(4){animation-delay:.45s}.ai-orb .bars b:nth-child(5){animation-delay:.6s}
-@keyframes wave{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}
-.ai-chat-window{background:linear-gradient(180deg,#f3f8ff,#e8f1ff)!important;border:1px solid #cfe0f7!important}
-.ai-msg{animation:msgIn .45s cubic-bezier(.2,.8,.2,1) both}
-@keyframes msgIn{from{opacity:0;transform:translateY(14px) scale(.96)}}
-.ai-msg-bot{background:#fff!important;border:1px solid #cfe0f7!important;box-shadow:0 4px 12px rgba(29,111,232,.1)}
-.ai-msg-user{background:linear-gradient(145deg,#3b8bf5,#1d6fe8)!important;color:#fff!important}
-.ai-chip{background:#fff!important;border:1px solid #c7d7f0!important;color:#1450b8!important;border-radius:20px!important;transition:transform .2s,box-shadow .2s,background .2s;animation:chipIn .5s both}
-.ai-chip:nth-child(1){animation-delay:.2s}.ai-chip:nth-child(2){animation-delay:.3s}.ai-chip:nth-child(3){animation-delay:.4s}.ai-chip:nth-child(4){animation-delay:.5s}
-@keyframes chipIn{from{opacity:0;transform:scale(.7)}}
-.ai-chip:hover{transform:translateY(-3px) scale(1.05);box-shadow:0 8px 16px rgba(29,111,232,.25);background:linear-gradient(145deg,#3b8bf5,#1d6fe8)!important;color:#fff!important}
-.ai-input-row input{border:1.5px solid #c7d7f0!important;transition:border-color .2s,box-shadow .2s}
-.ai-input-row input:focus{outline:0;border-color:#22d3ee!important;box-shadow:0 0 0 4px rgba(34,211,238,.2)}
-/* modals */
-.modal-wrap.show .modal{animation:modalIn .5s cubic-bezier(.2,.8,.2,1)}
-@keyframes modalIn{from{opacity:0;transform:perspective(900px) translateY(40px) rotateX(-14deg) scale(.94)}}
-.modal{border:1px solid rgba(96,165,250,.35)!important;box-shadow:0 30px 80px rgba(15,60,150,.4)!important;position:relative}
-.modal::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;border-radius:4px 4px 0 0;background:linear-gradient(90deg,#1d6fe8,#22d3ee,#8a68ec,#1d6fe8);background-size:200% 100%;animation:shine 3s linear infinite;z-index:2}
-/* auth */
-.auth-hero{display:grid;place-items:center;margin:2px 0 14px;height:84px;position:relative}
-.auth-hero .core{width:56px;height:56px;border-radius:18px;display:grid;place-items:center;font-size:26px;background:linear-gradient(145deg,#3b8bf5,#1d6fe8);box-shadow:0 10px 24px rgba(29,111,232,.5),inset 0 1px 0 rgba(255,255,255,.4);animation:iconFloat 3s ease-in-out infinite;position:relative;z-index:1}
-.auth-hero .rg{position:absolute;width:84px;height:84px;border-radius:50%;border:1px dashed rgba(29,111,232,.5);animation:spin 10s linear infinite}
-.auth-hero .rg::after{content:"";position:absolute;top:-4px;left:50%;width:8px;height:8px;border-radius:50%;background:#22d3ee;box-shadow:0 0 12px #22d3ee}
-.auth-hero .rg.r2{width:106px;height:106px;animation-duration:16s;animation-direction:reverse;opacity:.6}
-.auth-tab{transition:all .25s!important}
-.auth-tab.active{background:linear-gradient(180deg,#3b8bf5,#1d6fe8)!important;color:#fff!important;box-shadow:0 3px 0 #1450b8,0 6px 12px rgba(29,111,232,.3)!important}
-.form-grid.swap .field{animation:fieldIn .5s cubic-bezier(.2,.8,.2,1) both}
-.form-grid.swap .field:nth-child(2){animation-delay:.08s}.form-grid.swap .field:nth-child(3){animation-delay:.16s}
-@keyframes fieldIn{from{opacity:0;transform:translateX(24px)}}
-.field input{transition:border-color .2s,box-shadow .2s,transform .2s}
-.field input:focus{outline:0;border-color:#22d3ee!important;box-shadow:0 0 0 4px rgba(34,211,238,.2);transform:translateY(-1px)}
-#signupNote{display:none;margin-top:12px;padding:12px 14px;border-radius:14px;background:linear-gradient(135deg,#eaf3ff,#e0fbff);border:1px solid #9fd0ff;font-size:11px;line-height:2;color:#0f2a5c;position:relative;overflow:hidden}
-#signupNote.show{display:block;animation:fieldIn .5s both}
-#signupNote strong{display:flex;align-items:center;gap:8px;font-size:12px;margin-bottom:4px;color:#1450b8}
-#signupNote strong i{font-style:normal;display:inline-block;animation:wiggle 3s infinite}
-#signupNote ol{margin:0;padding:0 18px 0 0}
-#signupNote li{animation:fieldIn .5s both}#signupNote li:nth-child(1){animation-delay:.15s}#signupNote li:nth-child(2){animation-delay:.3s}#signupNote li:nth-child(3){animation-delay:.45s}#signupNote li:nth-child(4){animation-delay:.6s}
-#signupNote::after{content:"";position:absolute;top:0;left:0;height:100%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.7),transparent);transform:translateX(-120%) skewX(-20deg);animation:sweep 4s infinite}
-</style>
-<script>
-(function(){
-// tilt for category cards
-document.addEventListener('pointermove',function(e){if(matchMedia('(hover:none)').matches)return;var c=e.target.closest&&e.target.closest('.category-card');if(!c)return;
-var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
-c.style.setProperty('--mx',x*100+'%');c.style.setProperty('--my',y*100+'%');c.style.setProperty('--ry',(x-.5)*9+'deg');c.style.setProperty('--rx',(y-.5)*-9+'deg')});
-document.addEventListener('pointerout',function(e){var c=e.target.closest&&e.target.closest('.category-card');if(c&&!c.contains(e.relatedTarget)){c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg')}});
-// AI orb
-var aw=document.getElementById('aiChatWindow');
-if(aw&&!document.querySelector('.ai-orb')){var o=document.createElement('div');o.className='ai-orb';o.innerHTML='<i></i><span>\u062f\u0633\u062a\u06cc\u0627\u0631 \u0647\u0648\u0634\u0645\u0646\u062f V2GURD \u2022 \u0622\u0646\u0644\u0627\u06cc\u0646</span><div class="bars"><b></b><b></b><b></b><b></b><b></b></div>';aw.parentNode.insertBefore(o,aw)}
-// auth hero + signup note
-var tabs=document.querySelector('#authModal .auth-tabs'),hint=document.getElementById('authHint'),fg=document.querySelector('#authModal .form-grid');
-if(tabs&&hint&&fg){
-var h=document.createElement('div');h.className='auth-hero';h.innerHTML='<span class="rg r2"></span><span class="rg"></span><div class="core">\ud83d\udd12</div>';tabs.parentNode.insertBefore(h,tabs);
-var n=document.createElement('div');n.id='signupNote';
-n.innerHTML='<strong><i>\u2709\ufe0f</i>\u0628\u0639\u062f \u0627\u0632 \u062b\u0628\u062a\u200c\u0646\u0627\u0645 \u0686\u0647 \u06a9\u0627\u0631 \u06a9\u0646\u06cc\u0645\u061f</strong><ol><li>\u0628\u0639\u062f \u0627\u0632 \u062b\u0628\u062a\u200c\u0646\u0627\u0645\u060c \u06cc\u06a9 \u067e\u06cc\u0627\u0645 \u062f\u0631 \u0627\u06cc\u0645\u06cc\u0644 \u0634\u0645\u0627 \u0645\u06cc\u200c\u0622\u06cc\u062f \u06a9\u0647 \u062d\u0627\u0648\u06cc \u06cc\u06a9 \u0644\u06cc\u0646\u06a9 \u062a\u0627\u06cc\u06cc\u062f \u0627\u0633\u062a.</li><li>\u0631\u0648\u06cc \u0622\u0646 \u0644\u06cc\u0646\u06a9 \u0628\u0632\u0646\u06cc\u062f\u061b \u06cc\u06a9 \u0635\u0641\u062d\u0647\u0654 \u0633\u06cc\u0627\u0647 \u0628\u0627\u0632 \u0645\u06cc\u200c\u0634\u0648\u062f.</li><li>\u0627\u06af\u0631 \u0627\u06cc\u0646 \u0635\u0641\u062d\u0647 \u0628\u0627\u0632 \u0634\u062f\u060c \u06cc\u0639\u0646\u06cc \u0627\u06cc\u0645\u06cc\u0644 \u0634\u0645\u0627 \u062a\u0627\u06cc\u06cc\u062f \u0634\u062f\u0647 \u0627\u0633\u062a.</li><li>\u062d\u0627\u0644\u0627 \u062f\u0648\u0628\u0627\u0631\u0647 \u0628\u0647 \u0633\u0627\u06cc\u062a \u0628\u0631\u06af\u0631\u062f\u06cc\u062f \u0648 \u0648\u0631\u0648\u062f \u0631\u0627 \u0627\u0646\u062c\u0627\u0645 \u062f\u0647\u06cc\u062f.</li></ol>';
-hint.parentNode.insertBefore(n,hint.nextSibling);
-var st=document.getElementById('signupTab');
-function upd(){var su=st.classList.contains('active');n.classList.remove('show');fg.classList.remove('swap');void n.offsetWidth;if(su)n.classList.add('show');fg.classList.add('swap')}
-new MutationObserver(upd).observe(st,{attributes:true,attributeFilter:['class']});upd();
-}
-})();
-</script>
-
-<style id="cart-support-style">
-#bg3d{filter:blur(1.2px);transform:translateZ(0)}
-/* ---- cart ---- */
-.cart-drawer{background:linear-gradient(180deg,#f6faff,#eaf2ff)!important;border-left:1px solid rgba(96,165,250,.4);box-shadow:-20px 0 60px rgba(15,60,150,.3)!important;overflow:hidden}
-.cart-drawer::before{content:"";position:absolute;width:300px;height:300px;border-radius:50%;left:-120px;bottom:-120px;background:radial-gradient(circle,rgba(34,211,238,.25),transparent 65%);pointer-events:none;animation:drift2 8s ease-in-out infinite alternate}
-.cart-header{background:linear-gradient(120deg,#0a1836,#123a85)!important;color:#fff!important;position:relative;border-bottom:0!important}
-.cart-header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#1d6fe8,#22d3ee,#8a68ec,#1d6fe8);background-size:200% 100%;animation:shine 3s linear infinite}
-.cart-header h2{color:#fff!important;text-shadow:0 0 14px rgba(34,211,238,.6)}
-.cart-close{background:rgba(255,255,255,.12)!important;color:#fff!important;border:1px solid rgba(255,255,255,.3)!important;border-radius:50%!important;transition:transform .35s,background .2s}
-.cart-close:hover{transform:rotate(90deg) scale(1.1);background:#e11d48!important}
-.cart-item{background:#fff!important;border:1px solid #cfe0f7!important;border-radius:14px!important;box-shadow:0 4px 14px rgba(29,111,232,.1);animation:cartIn .5s cubic-bezier(.2,.8,.2,1) both;transition:transform .2s,box-shadow .2s,border-color .2s;position:relative;overflow:hidden}
-.cart-item:nth-child(1){animation-delay:.05s}.cart-item:nth-child(2){animation-delay:.12s}.cart-item:nth-child(3){animation-delay:.19s}.cart-item:nth-child(n+4){animation-delay:.25s}
-@keyframes cartIn{from{opacity:0;transform:translateX(40px) scale(.96)}}
-.cart-item::before{content:"";position:absolute;top:0;bottom:0;right:0;width:4px;background:linear-gradient(180deg,#22d3ee,#1d6fe8)}
-.cart-item:hover{transform:translateX(-4px) translateY(-2px);border-color:#5aa2ff!important;box-shadow:0 10px 24px rgba(29,111,232,.22)}
-.cart-item-price{background:linear-gradient(90deg,#1d6fe8,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:900}
-.qty-btn{border:0!important;border-radius:9px!important;background:linear-gradient(180deg,#3b8bf5,#1d6fe8)!important;color:#fff!important;box-shadow:0 2px 0 #1450b8;transition:transform .1s,box-shadow .1s}
-.qty-btn:hover{transform:translateY(-1px)}.qty-btn:active{transform:translateY(2px);box-shadow:none}
-.qty{font-weight:900;color:#1450b8}
-.remove-btn{transition:transform .2s,color .2s,background .2s!important}.remove-btn:hover{transform:scale(1.12) rotate(-6deg);background:#ffe9ee!important;color:#e11d48!important}
-.cart-footer{background:rgba(255,255,255,.75)!important;border-top:1px solid #cfe0f7!important;position:relative}
-.coupon input{border:1.5px solid #c7d7f0!important;border-radius:10px!important;transition:border-color .2s,box-shadow .2s}
-.coupon input:focus{outline:0;border-color:#22d3ee!important;box-shadow:0 0 0 4px rgba(34,211,238,.2)}
-.coupon button{border:0!important;border-radius:10px!important;background:linear-gradient(180deg,#f43f5e,#e11d48)!important;color:#fff!important;font-weight:800;box-shadow:0 3px 0 #9f1239;transition:transform .1s,box-shadow .1s}
-.coupon button:hover{transform:translateY(-2px)}.coupon button:active{transform:translateY(3px);box-shadow:none}
-.total-row{background:linear-gradient(120deg,#0a1836,#123a85);color:#cfe6ff;border-radius:12px;padding:10px 14px!important;position:relative;overflow:hidden}
-.total-row::after{content:"";position:absolute;top:0;left:0;height:100%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.25),transparent);transform:translateX(-120%) skewX(-20deg);animation:sweep 3.5s infinite}
-.total-price{color:#7fe7ff!important;text-shadow:0 0 12px rgba(34,211,238,.7);font-variant-numeric:tabular-nums}
-.cart-footer>.btn-primary{animation:ctaPulse 2.2s ease-in-out infinite}
-@keyframes ctaPulse{50%{transform:scale(1.025)}}
-.cart-count{animation:pop 2.5s ease-in-out infinite;background:linear-gradient(145deg,#f43f5e,#e11d48)!important;color:#fff!important}
-@keyframes pop{0%,85%,100%{transform:scale(1)}92%{transform:scale(1.3)}}
-/* ---- support ---- */
-#page-support .inner-hero-box{background:linear-gradient(135deg,#0a1836,#123a85 65%,#0b4a9c)!important;color:#fff;position:relative;overflow:hidden}
-#page-support .inner-hero-box::before{content:"";position:absolute;width:320px;height:320px;border-radius:50%;left:-80px;top:-120px;background:radial-gradient(circle,rgba(34,211,238,.4),transparent 65%);animation:drift2 8s ease-in-out infinite alternate;pointer-events:none}
-#page-support .inner-hero-content h1,#page-support .inner-hero-content p{color:#fff!important}
-#page-support .inner-hero-content p{opacity:.85}
-#page-support .inner-hero-image>div{background:transparent!important;animation:iconFloat 3.2s ease-in-out infinite;filter:drop-shadow(0 10px 20px rgba(34,211,238,.5))}
-#page-support .content-box{position:relative;background:linear-gradient(180deg,#fff,#f3f8ff)!important;border:1px solid #cfe0f7!important;border-radius:24px;box-shadow:0 20px 50px rgba(29,111,232,.18)!important;overflow:hidden}
-#page-support .content-box::after{content:"";position:absolute;inset:0;border-radius:24px;padding:2px;pointer-events:none;background:conic-gradient(from var(--ang),transparent 0 65%,#22d3ee,#1d6fe8,transparent);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);animation:ang 5s linear infinite}
-#page-support .content-box>*{position:relative;z-index:1}
-#page-support.active .field{animation:fieldIn .6s cubic-bezier(.2,.8,.2,1) both}
-#page-support.active .field:nth-child(2){animation-delay:.12s}
-#page-support.active .form-grid>.btn{animation:fieldIn .6s both;animation-delay:.25s}
-#page-support .field input,#page-support .field textarea{border:1.5px solid #c7d7f0!important;border-radius:12px!important;transition:border-color .2s,box-shadow .2s,transform .2s}
-#page-support .field input:focus,#page-support .field textarea:focus{outline:0;border-color:#22d3ee!important;box-shadow:0 0 0 4px rgba(34,211,238,.2);transform:translateY(-2px)}
-.sup-live{display:inline-flex;align-items:center;gap:8px;margin-bottom:14px;padding:7px 14px;border-radius:30px;background:#e6fbff;border:1px solid #9be7f5;color:#0e6a85;font-size:11px;font-weight:800}
-.sup-live i{width:8px;height:8px;border-radius:50%;background:#22d3ee;animation:pulse 1.4s infinite}
-.sup-live b{font-variant-numeric:tabular-nums}
-@media(prefers-reduced-motion:reduce){.cart-item,.cart-footer>.btn-primary{animation:none}}
-</style>
-<script>
-(function(){
-var fg=document.querySelector('#page-support .form-grid');
-if(fg&&!document.querySelector('.sup-live')){var d=document.createElement('div');d.className='sup-live';d.innerHTML='<i></i><span>پشتیبانی ۲۴ ساعته V2GURD آنلاین است</span>';fg.parentNode.insertBefore(d,fg)}
-})();
-</script>
-<!-- ===== V2GURD: بخش سفارش طراحی سایت ===== -->
-
-<style id="wd-style">
-.wd-grid{display:grid;grid-template-columns:1.35fr .85fr;gap:18px;align-items:start}
-.wd-card{background:#fff;border:1px solid var(--border);border-radius:20px;padding:20px;box-shadow:var(--shadow-sm);margin-bottom:14px}
-.wd-card h3{font-size:13px;margin-bottom:4px}
-.wd-card .wd-sub{font-size:10px;color:var(--muted);margin-bottom:12px}
-.wd-opts{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
-.wd-opt{border:1.5px solid var(--border);border-radius:12px;padding:11px;cursor:pointer;display:flex;gap:9px;align-items:flex-start;background:#fff;transition:.2s}
-.wd-opt:hover{border-color:var(--primary)}
-.wd-opt.on{border-color:var(--primary);background:var(--primary-soft)}
-.wd-opt input{margin-top:4px;accent-color:var(--primary);flex-shrink:0}
-.wd-opt b{font-size:11px;display:block;line-height:1.6}
-.wd-opt small{font-size:9px;color:var(--muted);display:block;line-height:1.7}
-.wd-opt em{font-style:normal;font-size:9px;color:var(--primary);font-weight:800}
-.wd-sum{position:sticky;top:90px;background:linear-gradient(135deg,#0a1836,#123a85);color:#fff;border-radius:22px;padding:22px;box-shadow:var(--shadow-lg)}
-.wd-sum h3{font-size:14px;margin-bottom:12px}
-.wd-line{display:flex;justify-content:space-between;gap:8px;font-size:10px;padding:6px 0;border-bottom:1px dashed rgba(255,255,255,.15);color:#cfe0ff}
-.wd-line span:last-child{white-space:nowrap;font-weight:800;color:#fff}
-.wd-total{margin:14px 0;padding:14px;border-radius:14px;background:rgba(255,255,255,.08);text-align:center}
-.wd-total small{display:block;font-size:10px;color:#9bb8e6}
-.wd-total strong{display:block;font-size:26px;color:#7fe7ff;margin-top:2px}
-.wd-note{font-size:9px;color:#9bb8e6;line-height:1.9;margin-bottom:12px}
-.wd-sum .btn{width:100%}
-.wd-range{font-size:9px;color:#9bb8e6;text-align:center;margin-top:8px}
-.wd-pay{display:none}
-.wd-pay.show{display:block}
-@media(max-width:900px){.wd-grid{grid-template-columns:1fr}.wd-sum{position:static}.wd-opts{grid-template-columns:1fr}}
-</style>
-
-<script>
-(function(){
-/* ============ تنظیمات قیمت (هر عددی رو می‌تونی عوض کنی) ============ */
-var WD_MIN = 1000000;       // حداقل قیمت
-var WD_MAX = 10000000;      // حداکثر قیمت
-var WD_FAST = 0.15;         // هزینه تحویل فوری (۱۵٪)
-var WD_DEPOSIT = 50;        // درصد پیش‌پرداخت
-
-var TYPES = [
-  {id:"landing",  t:"صفحه معرفی (Landing)",        d:"یک صفحه حرفه‌ای برای معرفی کسب‌وکار", p:1000000},
-  {id:"portfolio",t:"نمونه‌کار / شخصی",             d:"رزومه و گالری کارها",                p:1500000},
-  {id:"company",  t:"سایت شرکتی",                   d:"چندصفحه‌ای با درباره ما و تماس",     p:1800000},
-  {id:"shop",     t:"فروشگاه اینترنتی",             d:"محصولات، سبد خرید و فاکتور",         p:3000000},
-  {id:"vpn",      t:"فروشگاه فیلترشکن / VPN",       d:"مثل V2GURD؛ پلن، حجم، سبد، پرداخت", p:3500000}
-];
-var PAGES = [
-  {id:"p3",  t:"تا ۳ صفحه",     p:0},
-  {id:"p6",  t:"۴ تا ۶ صفحه",   p:500000},
-  {id:"p10", t:"۷ تا ۱۰ صفحه",  p:1000000},
-  {id:"p10p",t:"بیش از ۱۰ صفحه",p:1800000}
-];
-var DESIGNS = [
-  {id:"tpl",  t:"قالب آماده",        d:"سریع و اقتصادی، رنگ و لوگوی شما", p:0},
-  {id:"semi", t:"نیمه‌اختصاصی",      d:"شخصی‌سازی چیدمان و استایل",       p:500000},
-  {id:"full", t:"کاملاً اختصاصی",    d:"طراحی از صفر + انیمیشن",           p:1200000}
-];
-var FEATURES = [
-  {id:"cart",  t:"سبد خرید و فاکتور",         p:800000},
-  {id:"auth",  t:"ورود/ثبت‌نام و پنل کاربر",   p:1200000},
-  {id:"admin", t:"پنل مدیریت سفارش‌ها",        p:1500000},
-  {id:"bot",   t:"ربات تلگرام فروش",           p:1500000},
-  {id:"ai",    t:"دستیار هوشمند پاسخ‌گو",      p:500000},
-  {id:"3d",    t:"انیمیشن و افکت سه‌بعدی",     p:700000},
-  {id:"lang",  t:"چندزبانه",                   p:400000},
-  {id:"seo",   t:"سئو پایه و سرعت بالا",       p:300000},
-  {id:"pwa",   t:"نسخه PWA (نصب روی موبایل)",  p:500000},
-  {id:"app",   t:"اپلیکیشن اندروید",           p:3000000}
-];
-var SPEEDS = [
-  {id:"normal", t:"عادی (۷ تا ۱۴ روز)", f:0},
-  {id:"fast",   t:"فوری (۲ تا ۴ روز)",  f:WD_FAST}
-];
-
-/* ============ ابزارها ============ */
-var fa = function(v){return (typeof toFa==="function")?toFa(v):String(v)};
-var money = function(v){return (typeof formatPrice==="function")?formatPrice(v):String(v)};
-var $ = function(id){return document.getElementById(id)};
-var find = function(arr,id){return arr.filter(function(x){return x.id===id})[0]};
-var state = {type:"landing",pages:"p3",design:"tpl",speed:"normal",features:[]};
-var orderId = null, lastCalc = null;
-
-function radioGroup(name,items,showPrice){
-  return '<div class="wd-opts">'+items.map(function(i){
-    return '<label class="wd-opt" data-name="'+name+'"><input type="radio" name="wd_'+name+'" value="'+i.id+'">'+
-      '<div><b>'+i.t+'</b>'+(i.d?'<small>'+i.d+'</small>':'')+
-      (showPrice&&i.p!==undefined?'<em>'+(i.p? (name==="type"?'از ':'+')+money(i.p)+' تومان':'بدون هزینه')+'</em>':'')+
-      (i.f!==undefined?'<em>'+(i.f?'+'+fa(Math.round(i.f*100))+'٪':'بدون هزینه')+'</em>':'')+
-      '</div></label>';
-  }).join('')+'</div>';
-}
-
-/* ============ ساخت صفحه ============ */
-var html =
-'<section class="page" id="page-webdesign">'+
- '<div class="inner-hero"><div class="container"><div class="inner-hero-box">'+
-  '<div class="inner-hero-content">'+
-   '<div class="eyebrow"><span class="eyebrow-dot"></span>خدمات طراحی سایت</div>'+
-   '<h1> سفارش طراحی سایت</h1>'+
-   '<p>نوع سایت و امکانات موردنیازت رو انتخاب کن؛ قیمت لحظه‌ای محاسبه می‌شه. محدوده قیمت از '+money(WD_MIN)+' تا '+money(WD_MAX)+' تومان بر اساس نیاز پروژه است.</p>'+
-  '</div>'+
-  '<div class="inner-hero-image"><div style="width:100%;height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#e6f0ff,#f8f4ea);font-size:70px;"></div></div>'+
- '</div></div></div>'+
- '<section class="section"><div class="container"><div class="wd-grid">'+
-  '<div>'+
-   '<div class="wd-card"><h3>۱) نوع سایت</h3><div class="wd-sub">قیمت پایه بر اساس نوع سایت</div>'+radioGroup("type",TYPES,true)+'</div>'+
-   '<div class="wd-card"><h3>۲) تعداد صفحات</h3><div class="wd-sub">صفحات اصلی و داخلی</div>'+radioGroup("pages",PAGES,true)+'</div>'+
-   '<div class="wd-card"><h3>۳) سطح طراحی</h3><div class="wd-sub">ظاهر و شخصی‌سازی</div>'+radioGroup("design",DESIGNS,true)+'</div>'+
-   '<div class="wd-card"><h3>۴) امکانات</h3><div class="wd-sub">هر تعداد که لازم داری انتخاب کن</div><div class="wd-opts">'+
-     FEATURES.map(function(f){return '<label class="wd-opt"><input type="checkbox" name="wd_feat" value="'+f.id+'"><div><b>'+f.t+'</b><em>+'+money(f.p)+' تومان</em></div></label>'}).join('')+
-   '</div></div>'+
-   '<div class="wd-card"><h3>۵) زمان تحویل</h3><div class="wd-sub">تحویل فوری هزینه اضافه دارد</div>'+radioGroup("speed",SPEEDS,true)+'</div>'+
-   '<div class="wd-card"><h3>۶) اطلاعات پروژه</h3><div class="wd-sub">برای هماهنگی در تلگرام</div><div class="form-grid">'+
-     '<div class="field"><label for="wdName">نام شما *</label><input id="wdName" placeholder="نام و نام خانوادگی"></div>'+
-     '<div class="field"><label for="wdContact">آیدی تلگرام یا شماره تماس *</label><input id="wdContact" dir="ltr" placeholder="@username"></div>'+
-     '<div class="field"><label for="wdBrand">نام برند / سایت</label><input id="wdBrand" placeholder="مثلاً V2GURD"></div>'+
-     '<div class="field"><label for="wdColor">رنگ‌ها و سبک موردعلاقه</label><input id="wdColor" placeholder="مثلاً آبی و سفید، مینیمال"></div>'+
-     '<div class="field"><label for="wdDesc">توضیحات پروژه</label><textarea id="wdDesc" placeholder="سایت مرجع، ایده‌ها و هر چیزی که لازم است بدانیم..."></textarea></div>'+
-   '</div></div>'+
-  '</div>'+
-  '<aside class="wd-sum"><h3> خلاصه سفارش</h3><div id="wdLines"></div>'+
-   '<div class="wd-total"><small>قیمت تخمینی نهایی</small><strong id="wdTotal">—</strong></div>'+
-   '<div class="wd-note">قیمت نهایی پس از هماهنگی در تلگرام تأیید می‌شود. پرداخت به‌صورت <b>'+fa(WD_DEPOSIT)+'٪ پیش‌پرداخت</b> و باقی‌مانده هنگام تحویل است.</div>'+
-   '<button class="btn btn-primary" onclick="wdSubmit()">ثبت سفارش و پرداخت</button>'+
-   '<div class="wd-range">محدوده قیمت: '+money(WD_MIN)+' تا '+money(WD_MAX)+' تومان</div>'+
-  '</aside>'+
- '</div></div></section>'+
-'</section>';
-
-var modal =
-'<div class="modal-wrap" id="wdModal"><div class="modal">'+
- '<div class="modal-header"><h2 id="wdModalTitle">فاکتور طراحی سایت</h2><button class="modal-close" onclick="closeModal(\'wdModal\')">×</button></div>'+
- '<div class="modal-body">'+
-  '<div id="wdInvoice"></div>'+
-  '<div class="wd-pay" id="wdPay">'+
-   '<div class="payment-card" style="margin-top:14px"><small>شماره کارت جهت پرداخت پیش‌پرداخت</small>'+
-   '<div class="card-number" id="wdCard"></div><strong>نامی — بانک بلو</strong><br>'+
-   '<button class="copy-card" onclick="copyText(CARD_NUMBER)">کپی شماره کارت</button></div>'+
-   '<p style="font-size:10px;color:var(--muted);text-align:center;">بعد از واریز، دکمهٔ زیر را بزنید تا جزئیات پروژه در تلگرام آماده شود و رسید را همان‌جا بفرستید.</p>'+
-  '</div>'+
-  '<div class="modal-actions">'+
-   '<button class="btn btn-primary" id="wdMainBtn" onclick="wdNext()">ادامه به پرداخت</button>'+
-   '<button class="btn btn-outline" onclick="closeModal(\'wdModal\')">بستن</button>'+
-  '</div>'+
- '</div></div></div>';
-
-/* ============ محاسبه ============ */
-function calc(){
-  var ty=find(TYPES,state.type), pg=find(PAGES,state.pages), ds=find(DESIGNS,state.design), sp=find(SPEEDS,state.speed);
-  var feats=state.features.map(function(id){return find(FEATURES,id)});
-  var sub=ty.p+pg.p+ds.p+feats.reduce(function(s,f){return s+f.p},0);
-  var rush=Math.round(sub*sp.f);
-  var raw=sub+rush;
-  var total=Math.min(WD_MAX,Math.max(WD_MIN,Math.round(raw/10000)*10000));
-  return {ty:ty,pg:pg,ds:ds,sp:sp,feats:feats,rush:rush,raw:raw,total:total,deposit:Math.round(total*WD_DEPOSIT/100/10000)*10000,capped:raw>WD_MAX};
-}
-function refresh(){
-  var c=calc(); lastCalc=c;
-  var rows=[['نوع سایت',c.ty.t,c.ty.p],['صفحات',c.pg.t,c.pg.p],['طراحی',c.ds.t,c.ds.p]];
-  var h=rows.map(function(r){return '<div class="wd-line"><span>'+r[1]+'</span><span>'+(r[2]?money(r[2]):'—')+'</span></div>'}).join('');
-  h+=c.feats.map(function(f){return '<div class="wd-line"><span>'+f.t+'</span><span>'+money(f.p)+'</span></div>'}).join('');
-  if(c.rush)h+='<div class="wd-line"><span>هزینه تحویل فوری</span><span>'+money(c.rush)+'</span></div>';
-  if(c.capped)h+='<div class="wd-line"><span>سقف قیمت اعمال شد</span><span></span></div>';
-  $('wdLines').innerHTML=h;
-  $('wdTotal').textContent=money(c.total)+' تومان';
-  document.querySelectorAll('#page-webdesign .wd-opt').forEach(function(l){var i=l.querySelector('input');l.classList.toggle('on',i.checked)});
-}
-
-/* ============ مراحل سفارش ============ */
-window.wdSubmit=function(){
-  var name=$('wdName').value.trim(), contact=$('wdContact').value.trim();
-  if(!name){showToast('لطفاً نام خود را وارد کنید');$('wdName').focus();return}
-  if(!contact){showToast('آیدی تلگرام یا شماره تماس را وارد کنید');$('wdContact').focus();return}
-  var c=calc(); lastCalc=c;
-  var d=new Date();
-  orderId='WD-'+d.getFullYear()+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0')+'-'+Math.floor(1000+Math.random()*9000);
-  var el=document.createElement('div');
-  var items=[['نوع سایت',c.ty.t],['صفحات',c.pg.t],['طراحی',c.ds.t],['امکانات',c.feats.length?c.feats.map(function(f){return f.t}).join('، '):'—'],['زمان تحویل',c.sp.t]];
-  var h='<div class="invoice"><div class="invoice-head"><div><strong>V2GURD</strong><span style="display:block;">فاکتور طراحی سایت</span></div><span>'+orderId+'</span></div>';
-  items.forEach(function(r){h+='<div class="invoice-item"><span>'+r[0]+'</span><span style="white-space:normal;text-align:left;">'+r[1]+'</span></div>'});
-  h+='<div class="invoice-item" style="margin-top:8px"><span>قیمت کل</span><span>'+money(c.total)+' تومان</span></div>'+
-     '<div class="invoice-total"><span>پیش‌پرداخت ('+fa(WD_DEPOSIT)+'٪)</span><span style="color:var(--primary)">'+money(c.deposit)+' تومان</span></div></div>';
-  $('wdInvoice').innerHTML=h;
-  $('wdCard').textContent=CARD_NUMBER;
-  $('wdPay').classList.remove('show');
-  $('wdMainBtn').textContent='ادامه به پرداخت';
-  $('wdMainBtn').dataset.step='1';
-  $('wdModalTitle').textContent='فاکتور طراحی سایت';
-  openModal('wdModal');
-};
-
-window.wdNext=function(){
-  var b=$('wdMainBtn');
-  if(b.dataset.step==='1'){
-    $('wdPay').classList.add('show');
-    $('wdModalTitle').textContent='پرداخت پیش‌پرداخت';
-    b.textContent=' ارسال جزئیات و رسید در تلگرام';
-    b.dataset.step='2';
-    return;
-  }
-  var c=lastCalc;
-  var msg=
-'سلام V2GURD \n\nسفارش طراحی سایت دارم.\n\n'+
-'شماره سفارش:\n'+orderId+'\n\n'+
-'نام: '+$('wdName').value.trim()+'\n'+
-'تماس: '+$('wdContact').value.trim()+'\n'+
-'برند/سایت: '+($('wdBrand').value.trim()||'—')+'\n\n'+
-'نوع سایت: '+c.ty.t+'\n'+
-'تعداد صفحات: '+c.pg.t+'\n'+
-'سطح طراحی: '+c.ds.t+'\n'+
-'امکانات: '+(c.feats.length?c.feats.map(function(f){return f.t}).join('، '):'—')+'\n'+
-'زمان تحویل: '+c.sp.t+'\n'+
-'رنگ/سبک: '+($('wdColor').value.trim()||'—')+'\n\n'+
-'توضیحات:\n'+($('wdDesc').value.trim()||'—')+'\n\n'+
-'قیمت کل: '+money(c.total)+' تومان\n'+
-'پیش‌پرداخت ('+fa(WD_DEPOSIT)+'٪): '+money(c.deposit)+' تومان\n\n'+
-'رسید پرداخت را در ادامه ارسال می‌کنم.';
-  window.open(TELEGRAM+'?text='+encodeURIComponent(msg),'_blank');
-  closeModal('wdModal');
-  showToast('سفارش ثبت شد؛ رسید را در تلگرام بفرستید');
-};
-
-/* ============ نصب روی سایت ============ */
-var main=document.querySelector('main');
-if(main){main.insertAdjacentHTML('beforeend',html)}
-document.body.insertAdjacentHTML('beforeend',modal);
-
-var nav=$('desktopNav');
-if(nav){var a=document.createElement('a');a.href='#webdesign';a.dataset.page='webdesign';a.textContent='طراحی سایت';a.onclick=function(){showPage('webdesign')};var sup=nav.querySelector('[data-page="rules"]');nav.insertBefore(a,sup||null)}
-var mm=$('mobileMenu');
-if(mm){var m=document.createElement('a');m.href='#webdesign';m.textContent=' طراحی سایت';m.onclick=function(){showPage('webdesign');closeMobileMenu()};mm.insertBefore(m,mm.children[4]||null)}
-var fc=document.querySelectorAll('.footer-col')[0];
-if(fc){var f=document.createElement('a');f.href='#webdesign';f.textContent='طراحی سایت';f.onclick=function(){showPage('webdesign')};fc.appendChild(f)}
-
-/* رویدادها */
-var pageEl=$('page-webdesign');
-pageEl.addEventListener('change',function(e){
-  var t=e.target; if(!t.name)return;
-  if(t.name==='wd_feat'){
-    state.features=Array.prototype.map.call(pageEl.querySelectorAll('input[name="wd_feat"]:checked'),function(i){return i.value});
-  }else if(t.name.indexOf('wd_')===0){
-    state[t.name.slice(3)]=t.value;
-  }
-  refresh();
-});
-['type','pages','design','speed'].forEach(function(n){
-  var i=pageEl.querySelector('input[name="wd_'+n+'"][value="'+state[n]+'"]');if(i)i.checked=true;
-});
-refresh();
-
-/* اگر کاربر مستقیم با #webdesign وارد شد */
-if(location.hash==='#webdesign'){setTimeout(function(){showPage('webdesign',false)},60)}
-})();
-</script>
-
-
-
-<style id="v2gurd-editorial-redesign">
-:root{
-  --primary:#b9ef54!important;
-  --primary-dark:#94c936!important;
-  --primary-soft:#edf8d9!important;
-  --gold:#b9ef54!important;
-  --gold-soft:#f0f8df!important;
-  --ink:#171a18!important;
-  --muted:#6d746d!important;
-  --muted-2:#92998f!important;
-  --bg:#f2f1eb!important;
-  --surface:#fffefa!important;
-  --surface-2:#f7f7f1!important;
-  --border:#e3e5dc!important;
-  --border-strong:#cfd4c6!important;
-  --success:#4e8d36!important;
-  --danger:#c64e45!important;
-  --purple:#626b8f!important;
-  --shadow-sm:0 5px 18px rgba(22,28,20,.05)!important;
-  --shadow:0 14px 40px rgba(22,28,20,.08)!important;
-  --shadow-lg:0 25px 70px rgba(0,0,0,.16)!important;
-  --radius-sm:8px!important;
-  --radius:14px!important;
-  --radius-lg:20px!important;
-  --radius-xl:26px!important;
-}
-html{background:#f2f1eb!important}
-body{background:#f2f1eb!important;color:#171a18!important;font-family:"Vazirmatn",Tahoma,sans-serif!important}
-.topbar{background:#171a18!important;color:#dfe4d8!important;min-height:34px!important}
-.topbar strong{color:#c7f276!important}
-header{background:rgba(249,249,243,.94)!important;border-bottom:1px solid #dfe2d8!important;backdrop-filter:blur(18px)!important}
-.brand-mark{background:#b9ef54!important;color:#171a18!important;border-radius:9px!important;box-shadow:none!important}
-.brand-text span{color:#739d2f!important}
-.verified{background:#b9ef54!important;color:#171a18!important}
-nav a{color:#51594f!important;border-radius:7px!important}
-nav a:hover,nav a.active{background:#eaf4d9!important;color:#28351d!important}
-.icon-btn{background:#fffefa!important;border-color:#dfe2d8!important;border-radius:9px!important}
-.cart-count{background:#171a18!important;color:#c7f276!important;border-color:#f8f8f2!important}
-.telegram-btn{background:#171a18!important;border-radius:8px!important;color:#f5f6ef!important}
-.telegram-btn:hover{background:#3a4433!important}
-.hero{padding:66px 0 58px!important;background:#171a18!important;color:#f8f9f3!important;position:relative!important;overflow:hidden!important}
-.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,22,18,.98) 0%,rgba(18,22,18,.91) 46%,rgba(18,22,18,.28) 100%),url('https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1900&q=85') center/cover no-repeat;opacity:1;pointer-events:none}
-.hero-grid{position:relative;z-index:1;grid-template-columns:1fr .95fr!important;gap:55px!important}
-.hero .eyebrow{background:rgba(185,239,84,.13)!important;color:#c7f276!important;border:1px solid rgba(185,239,84,.24)!important;border-radius:5px!important}
-.eyebrow-dot{background:#c7f276!important}
-.hero h1{color:#fff!important;font-size:clamp(36px,5vw,62px)!important;letter-spacing:-1.6px!important;line-height:1.35!important}
-.hero h1 span{color:#c7f276!important}
-.hero-description{color:#c3c9bd!important;max-width:570px!important}
-.hero .btn-primary,.btn-primary{background:#b9ef54!important;color:#171a18!important;border-color:#b9ef54!important;box-shadow:none!important;border-radius:8px!important}
-.hero .btn-primary:hover,.btn-primary:hover{background:#d0f58c!important}
-.hero .btn-outline{background:rgba(255,255,255,.06)!important;color:#f8f9f3!important;border-color:rgba(255,255,255,.25)!important;border-radius:8px!important}
-.hero .btn-dark{background:#f5f6ef!important;color:#171a18!important;border-radius:8px!important}
-.hero .btn-gold{background:transparent!important;border:1px solid #b9ef54!important;color:#d0f58c!important;border-radius:8px!important}
-.hero-visual{min-height:350px!important;display:flex!important;align-items:center!important}
-.hero-card{width:100%!important;background:rgba(249,250,244,.94)!important;border:1px solid rgba(255,255,255,.22)!important;border-radius:18px!important;padding:22px!important;box-shadow:0 25px 65px rgba(0,0,0,.28)!important;backdrop-filter:blur(12px)!important;color:#171a18!important}
-.hero-card:before{background:rgba(185,239,84,.16)!important}
-.network-card{background:#f3f5ed!important;border-color:#e0e5d7!important}
-.route-node,.stat{background:#fffefa!important;border-color:#e1e5da!important;border-radius:9px!important}
-.route-arrow{color:#739d2f!important}
-.live-badge{background:#eef8df!important;color:#4f7629!important;border-color:#dcebc7!important}
-.trust-strip{background:#e8ebdf!important;padding:20px 0 34px!important}
-.trust-item{border-color:#d4dacb!important}
-.trust-icon{background:#d9e8c1!important;color:#344524!important;border-radius:8px!important}
-.section{padding-top:56px!important;padding-bottom:24px!important}
-.section-kicker{color:#6e922f!important;letter-spacing:.04em!important}
-.section-title{color:#171a18!important;letter-spacing:-.7px!important}
-.section-description{color:#737b70!important}
-.card,.product-card,.category-card,.feature-card,.guide-card,.info-card,.faq-item,.support-card{border:1px solid #e1e4da!important;border-radius:14px!important;box-shadow:0 8px 26px rgba(26,32,22,.045)!important;background:#fffefa!important}
-.btn,.telegram-btn,.icon-btn{transition:transform .2s ease,background .2s ease,border-color .2s ease!important}
-.btn{border-radius:8px!important}
-.btn-outline{background:#fffefa!important;border-color:#d6dccf!important;color:#242a22!important}
-.btn-outline:hover{border-color:#91b84c!important;color:#496b23!important}
-.btn-dark{background:#171a18!important;color:#fff!important}
-.btn-gold{background:#b9ef54!important;color:#171a18!important}
-footer{background:#171a18!important;color:#f4f6ed!important;border-top:0!important;margin-top:65px!important}
-footer .footer-brand p,footer .footer-col a,footer .footer-bottom{color:#aeb6a7!important}
-footer .footer-col h4{color:#d1f58f!important}
-footer .footer-col a:hover{color:#d1f58f!important}
-#mobileMenu{background:#f8f8f2!important;border-color:#dfe2d8!important}
-#mobileMenu a{color:#252b23!important;border-color:#e1e5da!important}
-#intro{background:#171a18!important;color:#fff!important}
-.intro-logo{color:#f8f9f3!important}
-.intro-logo span{color:#c7f276!important}
-.intro-line{background:#b9ef54!important}
-.intro-sub{color:#aeb6a7!important}
-/* Use photographic surfaces rather than sticker-like decorative icons. */
-.trust-icon{font-size:0!important;position:relative!important}
-.trust-icon:after{content:"";display:block;width:11px;height:11px;border:2px solid currentColor;border-radius:3px;transform:rotate(45deg)}
-@media(max-width:900px){
- .hero{padding:48px 0 42px!important}
- .hero-grid{grid-template-columns:1fr!important;gap:28px!important}
- .hero:before{background:linear-gradient(180deg,rgba(18,22,18,.97) 0%,rgba(18,22,18,.90) 55%,rgba(18,22,18,.66) 100%),url('https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1100&q=80') center/cover no-repeat!important}
- .hero-visual{min-height:0!important}
- .hero-card{max-width:620px!important;margin:auto!important}
-}
-@media(max-width:600px){
- .hero h1{font-size:36px!important;line-height:1.45!important}
- .hero-description{font-size:13px!important}
- .hero-actions{gap:8px!important}
- .hero-actions .btn{flex:1 1 46%!important;min-width:0!important;padding:0 10px!important}
- .network-route{gap:4px!important}
- .route-node{min-height:55px!important;font-size:10px!important}
- .hero-card{padding:15px!important}
- .section{padding-top:38px!important}
-}
-</style>
 
 </body>
 </html>
