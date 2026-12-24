@@ -2836,9 +2836,6 @@ footer p,footer span,footer small,.footer p,.footer span{color:rgba(255,255,255,
 
       <nav id="desktopNav">
         <a href="#home" data-page="home" onclick="showPage('home')">خانه</a>
-        <a href="#wireguard" data-page="wireguard" onclick="showPage('wireguard')">WireGuard</a>
-        <a href="#v2box" data-page="v2box" onclick="showPage('v2box')">V2Box</a>
-        <a href="#jumpjump" data-page="jumpjump" onclick="showPage('jumpjump')">JumpJump</a>
         <a href="#guide" data-page="guide" onclick="showPage('guide')">راهنما</a>
         <a href="agency-request.html">درخواست نمایندگی</a>
         <a href="#rules" data-page="rules" onclick="showPage('rules')">قوانین</a>
@@ -3051,64 +3048,6 @@ footer p,footer span,footer small,.footer p,.footer span{color:rgba(255,255,255,
         </div>
       </div>
 
-      <!-- FEATURED -->
-      <section class="section">
-        <div class="container">
-
-          <div class="featured">
-
-            <div>
-              <div class="featured-label">پیشنهاد ویژه فروشگاه</div>
-
-              <h2>🟣 وایرگارد تک‌کاربره</h2>
-
-              <p>
-                سرویس تک‌کاربره با IP ثابت، سرعت و پایداری بالا و اعتبار ۳۰ روزه.
-                مناسب استفاده شخصی و اتصال روزمره.
-              </p>
-
-              <div class="featured-list">
-                <span>تک‌کاربره</span>
-                <span>تک‌سرور</span>
-                <span>IP ثابت</span>
-                <span>۳۰ روز اعتبار</span>
-                <span>پشتیبانی سریع</span>
-              </div>
-            </div>
-
-            <div class="featured-price">
-              <small>شروع قیمت از</small>
-              <strong>۱۴۹,۰۰۰ تومان</strong>
-              <button class="btn btn-primary" onclick="addFixedProduct('wg10')">
-                افزودن به سبد
-              </button>
-            </div>
-
-          </div>
-
-        </div>
-      </section>
-
-      <!-- CATEGORIES -->
-      <section class="section">
-        <div class="container">
-
-          <div class="section-head">
-            <div>
-              <div class="section-kicker">دسته‌بندی سرویس‌ها</div>
-              <h2 class="section-title">سرویس مناسب خودت را انتخاب کن</h2>
-            </div>
-
-            <p class="section-description">
-              سرویس‌ها بر اساس نوع اتصال و کاربرد تفکیک شده‌اند تا انتخاب ساده‌تر باشد.
-            </p>
-          </div>
-
-          <div class="category-grid" id="categoryGrid"></div>
-
-        </div>
-      </section>
-
       <!-- WHY -->
       <section class="section">
         <div class="container">
@@ -3278,218 +3217,6 @@ footer p,footer span,footer small,.footer p,.footer span{color:rgba(255,255,255,
           </div>
 
           <div class="faq-list" id="faqList"></div>
-
-        </div>
-      </section>
-
-    </section>
-
-
-    <!-- =========================
-         WIREGUARD
-    ========================== -->
-
-    <section class="page" id="page-wireguard">
-
-      <div class="inner-hero">
-        <div class="container">
-
-          <div class="inner-hero-box">
-
-            <div class="inner-hero-content">
-              <div class="eyebrow">
-                <span class="eyebrow-dot"></span>
-                سرویس تک‌کاربره
-              </div>
-
-              <h1>🟣 وایرگارد</h1>
-
-              <p>
-                اتصال امن و پایدار برای استفاده شخصی با IP ثابت،
-                سرعت مناسب و اعتبار ۳۰ روزه.
-              </p>
-
-              <div style="margin-top:17px;display:flex;gap:8px;flex-wrap:wrap;">
-                <a href="https://apps.apple.com/us/app/wireguard/id1441195209" target="_blank" class="btn btn-outline">
-                  دانلود iOS
-                </a>
-
-                <a href="https://play.google.com/store/apps/details?id=com.wireguard.android" target="_blank" class="btn btn-outline">
-                  دانلود Android
-                </a>
-              </div>
-            </div>
-
-            <div class="inner-hero-image">
-              <img src="https://play-lh.googleusercontent.com/ggElzO1YS8fsVg5Y-lcsIV0slvKhKYiwHazffdKoAX-mLngJpiqoLXJ44gG2W05AypfyM6opCLcZQs4TU1Fd" alt="WireGuard">
-            </div>
-
-          </div>
-
-        </div>
-      </div>
-
-      <section class="section">
-        <div class="container">
-
-          <div class="store-toolbar">
-            <div class="toolbar-note">
-              همه پلن‌ها ۳۰ روز اعتبار دارند.
-            </div>
-
-            <div class="toolbar-actions">
-              <select id="wgSort" onchange="sortWireguard(this.value)">
-                <option value="default">مرتب‌سازی</option>
-                <option value="low">ارزان‌ترین</option>
-                <option value="high">گران‌ترین</option>
-              </select>
-            </div>
-          </div>
-
-          <div class="product-grid" id="wireguardProducts"></div>
-
-        </div>
-      </section>
-
-    </section>
-
-
-    <!-- =========================
-         V2BOX
-    ========================== -->
-
-    <section class="page" id="page-v2box">
-
-      <div class="inner-hero">
-        <div class="container">
-
-          <div class="inner-hero-box">
-
-            <div class="inner-hero-content">
-              <div class="eyebrow">
-                <span class="eyebrow-dot"></span>
-                سرویس حجمی
-              </div>
-
-              <h1>📦 V2Box</h1>
-
-              <p>
-                سرویس‌های اقتصادی، معمولی، CDN، Tunnel و حرفه‌ای با حجم قابل انتخاب.
-                قیمت نهایی بر اساس حجم انتخابی محاسبه می‌شود.
-              </p>
-
-              <div style="margin-top:17px;display:flex;gap:8px;flex-wrap:wrap;">
-                <a href="https://apps.apple.com/app/id6446814690" target="_blank" class="btn btn-outline">
-                  دانلود iOS
-                </a>
-
-                <a href="https://play.google.com/store/apps/details?id=dev.hexasoftware.v2box" target="_blank" class="btn btn-outline">
-                  دانلود Android
-                </a>
-              </div>
-            </div>
-
-            <div class="inner-hero-image">
-              <img src="https://play-lh.googleusercontent.com/qQpPZLi7FtvauCecbDnEbFe8JScW1fOP-EuIkUorFDsFFTa3luf3w48PKXjnaBf3kb4QNFJYBTtWxhZctGy1xyA" alt="V2Box">
-            </div>
-
-          </div>
-
-        </div>
-      </div>
-
-      <section class="section">
-        <div class="container">
-
-          <div class="store-toolbar">
-            <div class="toolbar-note">
-              حجم موردنظر را داخل هر محصول انتخاب کنید.
-            </div>
-          </div>
-
-          <div class="product-grid" id="v2boxProducts"></div>
-
-        </div>
-      </section>
-
-      <section class="section">
-        <div class="container">
-
-          <div class="section-head">
-            <div>
-              <div class="section-kicker">مقایسه سرویس‌ها</div>
-              <h2 class="section-title">کدام V2Box برای شما مناسب است؟</h2>
-            </div>
-          </div>
-
-          <div class="comparison">
-            <table>
-              <thead>
-                <tr>
-                  <th>سرویس</th>
-                  <th>قیمت هر گیگ</th>
-                  <th>مناسب برای</th>
-                  <th>وضعیت</th>
-                </tr>
-              </thead>
-              <tbody id="compareBody"></tbody>
-            </table>
-          </div>
-
-        </div>
-      </section>
-
-    </section>
-
-
-    <!-- =========================
-         JUMPJUMP
-    ========================== -->
-
-    <section class="page" id="page-jumpjump">
-
-      <div class="inner-hero">
-        <div class="container">
-
-          <div class="inner-hero-box">
-
-            <div class="inner-hero-content">
-              <div class="eyebrow">
-                <span class="eyebrow-dot"></span>
-                سرویس چند دستگاه
-              </div>
-
-              <h1>🚀 JumpJump</h1>
-
-              <p>
-                مناسب افرادی که نیاز به استفاده همزمان روی چند دستگاه دارند.
-                پلن‌های یک‌ماهه، شش‌ماهه و دوازده‌ماهه در دسترس هستند.
-              </p>
-
-              <div style="margin-top:17px;display:flex;gap:8px;flex-wrap:wrap;">
-                <a href="https://apps.apple.com/app/id6451097052" target="_blank" class="btn btn-outline">
-                  دانلود iOS
-                </a>
-
-                <a href="https://play.google.com/store/apps/details?id=app.jumpjumpvpn.jumpjumpvpn" target="_blank" class="btn btn-outline">
-                  دانلود Android
-                </a>
-              </div>
-            </div>
-
-            <div class="inner-hero-image">
-              <img src="https://play-lh.googleusercontent.com/bTiMcJCnGw0QTnhHxwHffOUYvha9BUz5FhK7JAogvO8P-J_qKiJaqnyDSO1WswuqSMFxHDlu9tE0nwicfYLqWA" alt="JumpJump">
-            </div>
-
-          </div>
-
-        </div>
-      </div>
-
-      <section class="section">
-        <div class="container">
-
-          <div class="product-grid" id="jumpjumpProducts"></div>
 
         </div>
       </section>
@@ -4093,13 +3820,6 @@ footer p,footer span,footer small,.footer p,.footer span{color:rgba(255,255,255,
     </div>
   </div>
 
-  <div class="quickbar" id="quickbar">
-    <button onclick="showPage('wireguard')">WireGuard</button>
-    <button onclick="showPage('v2box')">V2Box</button>
-    <button onclick="showPage('jumpjump')">JumpJump</button>
-    <button class="primary" onclick="openCart()">🛒 سبد خرید</button>
-  </div>
-
 
   <!-- MOBILE NAV -->
 
@@ -4108,11 +3828,6 @@ footer p,footer span,footer small,.footer p,.footer span{color:rgba(255,255,255,
     <button data-mobile-page="home" onclick="showPage('home')">
       <span>⌂</span>
       خانه
-    </button>
-
-    <button data-mobile-page="wireguard" onclick="showPage('wireguard')">
-      <span>🟣</span>
-      فروشگاه
     </button>
 
     <button onclick="openCart()">
@@ -6316,9 +6031,6 @@ ${formatPrice(total)}
 
       const validPages = [
         "home",
-        "wireguard",
-        "v2box",
-        "jumpjump",
         "guide",
         "rules",
         "bot",
@@ -6413,6 +6125,8 @@ ${formatPrice(total)}
         document.getElementById(
           "quickbar"
         );
+
+      if(!quickbar) return;
 
       if(
         page &&
@@ -7140,26 +6854,31 @@ ${formatPrice(cartTotal())}
 
 
     function hideLegacyCatalog(){
-      // Remove every hard-coded legacy offer from the public storefront.
-      const selectors = [
-        '.featured',
-        '#categoryGrid',
-        '#wireguardProducts',
-        '#v2boxProducts',
-        '#jumpjumpProducts',
-        '.comparison'
+      // Remove the previous hard-coded catalog completely from the public UI.
+      const legacyPages = ["page-wireguard", "page-v2box", "page-jumpjump"];
+      legacyPages.forEach(id => document.getElementById(id)?.remove());
+
+      const legacySections = [
+        ".featured",
+        "#categoryGrid",
+        "#wireguardProducts",
+        "#v2boxProducts",
+        "#jumpjumpProducts",
+        ".comparison",
+        "#compareBody"
       ];
-      selectors.forEach(selector => {
+      legacySections.forEach(selector => {
         document.querySelectorAll(selector).forEach(node => {
-          const section = node.closest('section.section') || node.closest('.section') || node;
+          const section = node.closest("section.section") || node.closest(".section") || node;
           section.remove();
         });
       });
-      // The old comparison heading may remain in its own section.
-      document.querySelectorAll('#compareBody').forEach(node => {
-        const section = node.closest('section.section') || node.closest('.section');
-        if(section) section.remove();
-      });
+
+      // Remove any stale links/buttons left by cached or older markup.
+      document.querySelectorAll(
+        '#desktopNav [data-page="wireguard"], #desktopNav [data-page="v2box"], #desktopNav [data-page="jumpjump"], .mobile-nav [data-mobile-page="wireguard"], .mobile-nav [data-mobile-page="v2box"], .mobile-nav [data-mobile-page="jumpjump"]'
+      ).forEach(node => node.remove());
+      document.getElementById("quickbar")?.remove();
     }
 
     function init(){
@@ -7168,11 +6887,6 @@ ${formatPrice(cartTotal())}
 
         initSupabase();
 
-        renderCategories();
-        renderWireguard();
-        renderV2Box();
-        renderJumpJump();
-        renderCompare();
         renderSteps();
         renderRules();
         renderChips();
