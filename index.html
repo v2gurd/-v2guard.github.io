@@ -6091,6 +6091,7 @@ ${formatPrice(total)}
 
       const validPages = [
         "home",
+        "v2box",
         "guide",
         "rules",
         "bot",
@@ -6941,6 +6942,65 @@ ${formatPrice(cartTotal())}
       document.getElementById("quickbar")?.remove();
     }
 
+    function ensureV2BoxStorefront(){
+      // The legacy catalog is intentionally removed; create a clean public V2Box page.
+      const main = document.querySelector("main");
+      if(!main) return;
+
+      let page = document.getElementById("page-v2box");
+      if(!page){
+        page = document.createElement("section");
+        page.className = "page";
+        page.id = "page-v2box";
+        page.innerHTML = `
+          <div class="container" style="padding-top:48px;padding-bottom:70px;">
+            <div class="section-head" style="text-align:center;margin-bottom:28px;">
+              <div class="eyebrow"><span class="eyebrow-dot"></span> سرویس اختصاصی V2Box</div>
+              <h2>بسته‌های V2Box</h2>
+              <p>پلن موردنظرت را انتخاب و به سبد خرید اضافه کن.</p>
+            </div>
+            <div id="v2boxPublicProducts" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),420px));justify-content:center;gap:22px;"></div>
+          </div>`;
+        main.appendChild(page);
+      }
+
+      const nav = document.getElementById("desktopNav");
+      if(nav && !nav.querySelector('[data-page="v2box"]')){
+        const link = document.createElement("a");
+        link.href = "#v2box";
+        link.dataset.page = "v2box";
+        link.textContent = "V2Box";
+        link.addEventListener("click", () => showPage("v2box"));
+        nav.insertBefore(link, nav.children[1] || null);
+      }
+
+      const host = document.getElementById("v2boxPublicProducts");
+      if(!host) return;
+      host.innerHTML = `
+        <article class="product-card special" style="width:100%;">
+          <div class="product-badge">پیشنهاد ویژه</div>
+          <div class="product-top">
+            <div class="product-icon" aria-hidden="true">V2</div>
+            <div>
+              <h3>V2Box — بسته ۳۰۰ گیگ</h3>
+              <div class="product-type">۳۰۰ گیگابایت • اعتبار ۳ ماهه</div>
+            </div>
+          </div>
+          <ul class="product-features">
+            <li>حجم ثابت ۳۰۰ گیگابایت</li>
+            <li>اعتبار سه‌ماهه</li>
+            <li>مخصوص اپلیکیشن V2Box</li>
+          </ul>
+          <div class="volume-total" style="margin:18px 0;">
+            <strong style="font-size:25px;color:var(--primary);">${formatPrice(700000)} تومان</strong>
+          </div>
+          <div class="product-actions">
+            <button class="btn btn-primary" type="button" onclick="addV2BoxFixedOffer()">افزودن به سبد خرید</button>
+            <button class="btn btn-outline" type="button" onclick="openV2BoxFixedOfferDetail()">جزئیات</button>
+          </div>
+        </article>`;
+    }
+
     function init(){
 
       try{
@@ -6953,6 +7013,7 @@ ${formatPrice(cartTotal())}
         renderDownloads();
         renderFaq();
         hideLegacyCatalog();
+        ensureV2BoxStorefront();
         loadCart();
         initReferral();
         initRoute();
