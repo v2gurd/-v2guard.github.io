@@ -3843,7 +3843,7 @@ footer p,footer span,footer small,.footer p,.footer span{color:rgba(255,255,255,
   </div>
 
 
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" onerror="this.onerror=null;this.src='https://unpkg.com/@supabase/supabase-js@2'"></script>
   <script>
 
     /* ==========================================
@@ -6384,7 +6384,7 @@ ${problem}
     let checkoutNeedsLogin = false;
 
     function initSupabase(){
-      if(typeof window.supabase==="undefined" || SUPABASE_URL==="YOUR_SUPABASE_URL" || SUPABASE_ANON_KEY==="YOUR_SUPABASE_ANON_KEY") return false;
+      if(!window.supabase || typeof window.supabase.createClient!=="function" || SUPABASE_URL==="YOUR_SUPABASE_URL" || SUPABASE_ANON_KEY==="YOUR_SUPABASE_ANON_KEY") return false;
       supabaseClient=window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY);
       supabaseClient.auth.onAuthStateChange((_event,session)=>updateAuthUI(session));
       supabaseClient.auth.getSession().then(({data})=>updateAuthUI(data.session));
