@@ -2831,6 +2831,33 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
   .route-node{font-size:11px!important}
 }
 </style>
+
+<style id="v2gurd-final-contrast-and-store-guard">
+/* Accessible button contrast across all sections and modal states */
+.btn, .quickbar button, .mobile-nav button, .coupon button, .qty-btn, .remove-btn, .auth-tab, .icon-btn, .telegram-btn {
+  -webkit-text-fill-color: currentColor;
+  text-shadow: none !important;
+}
+.btn-primary, .btn-gold, .btn-purple, .btn-danger, .telegram-btn, .quickbar button.primary, .coupon button, .qty-btn {
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+}
+.hero .btn-primary, .hero .btn-gold, .hero .btn-dark {
+  color: #171a18 !important; -webkit-text-fill-color: #171a18 !important;
+}
+.btn-outline, .auth-tab, .mobile-nav button, .quickbar button:not(.primary) {
+  color: #242a22 !important; -webkit-text-fill-color: #242a22 !important;
+}
+.btn-dark { color:#fff !important; -webkit-text-fill-color:#fff !important; }
+.btn-danger { color:#fff !important; -webkit-text-fill-color:#fff !important; }
+button:disabled, .btn:disabled { opacity:.62; }
+/* Never show hard-coded legacy plans; only database-backed active products are allowed. */
+#wireguardProducts .product-card:not(.store-db-product),
+#v2boxProducts .product-card:not(.store-db-product),
+#jumpjumpProducts .product-card:not(.store-db-product) { display:none !important; }
+#featuredProductSection { display:none !important; }
+</style>
+
 </head>
 
 <body>
@@ -6394,7 +6421,7 @@ ${problem}
           () => {
 
             navigator.serviceWorker
-              .register("sw.js")
+              .register("sw.js?v=20261224-2", { updateViaCache: "none" })
               .catch(
                 () => {}
               );
