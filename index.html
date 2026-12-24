@@ -5355,8 +5355,68 @@ ${formatPrice(total)}
 
           </article>
 
-        `).join("");
+        `).join("") + `
 
+          <article class="product-card special">
+            <div class="product-badge">پیشنهاد ویژه</div>
+            <div class="product-top">
+              <div class="product-icon" aria-hidden="true">V2</div>
+              <div>
+                <h3>V2Box — بسته ۳۰۰ گیگ</h3>
+                <div class="product-type">۳۰۰ گیگابایت • اعتبار ۳ ماهه</div>
+              </div>
+            </div>
+            <ul class="product-features">
+              <li>حجم ثابت ۳۰۰ گیگابایت</li>
+              <li>اعتبار سه‌ماهه</li>
+              <li>مخصوص اپلیکیشن V2Box</li>
+              <li>قیمت نهایی و بدون محاسبه حجمی</li>
+            </ul>
+            <div class="product-price-row">
+              <strong>${formatPrice(700000)}</strong>
+              <span>تومان</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-primary" onclick="addV2BoxFixedOffer()">افزودن به سبد</button>
+              <button class="btn btn-outline" onclick="openV2BoxFixedOfferDetail()">جزئیات</button>
+            </div>
+          </article>
+
+        `;
+
+    }
+
+
+    function addV2BoxFixedOffer(){
+      addToCart({
+        id:"v2box_300gb_3months",
+        name:"V2Box — ۳۰۰ گیگ سه‌ماهه",
+        price:700000,
+        meta:"۳۰۰ گیگابایت • اعتبار ۳ ماهه",
+        category:"V2Box"
+      });
+    }
+
+
+    function openV2BoxFixedOfferDetail(){
+      document.getElementById("productDetailContent").innerHTML = `
+        <div class="detail-icon">V2</div>
+        <div class="detail-title">V2Box — بسته ۳۰۰ گیگ</div>
+        <div style="color:var(--primary);font-size:16px;font-weight:900;margin-bottom:10px;">
+          ${formatPrice(700000)} تومان
+        </div>
+        <div class="detail-description">بسته ۳۰۰ گیگابایتی با اعتبار سه‌ماهه برای اپلیکیشن V2Box.</div>
+        <ul class="detail-list">
+          <li>✓ حجم: ۳۰۰ گیگابایت</li>
+          <li>✓ مدت اعتبار: ۳ ماه</li>
+          <li>✓ قیمت نهایی: ۷۰۰٬۰۰۰ تومان</li>
+        </ul>
+        <div class="modal-actions">
+          <button class="btn btn-primary" onclick="addV2BoxFixedOffer();closeModal('productModal')">افزودن به سبد</button>
+          <button class="btn btn-outline" onclick="closeModal('productModal')">بستن</button>
+        </div>
+      `;
+      openModal("productModal");
     }
 
 
