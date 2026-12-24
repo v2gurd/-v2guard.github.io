@@ -990,7 +990,7 @@
     }
 
     .product-features li::before{
-      content:"✓";
+      content:"";
       color:var(--success);
       font-weight:900;
     }
@@ -1606,7 +1606,7 @@
     }
 
     .rules-list li::before{
-      content:"✓";
+      content:"";
       color:var(--primary);
       font-weight:900;
       margin-left:7px;
@@ -2672,6 +2672,23 @@
     .account-status.rejected{background:#fff2f2;color:var(--danger)}
     .subscription-value{margin-top:8px;padding:8px;border-radius:8px;background:var(--surface-2);border:1px dashed var(--border-strong);direction:ltr;text-align:left;font-size:9px;overflow:auto;white-space:nowrap}
     .account-empty{padding:14px;border:1px dashed var(--border-strong);border-radius:11px;color:var(--muted);text-align:center;font-size:9px}
+
+    /* TEMPORARILY HIDE ALL OLD STORE PRODUCTS UNTIL NEW PRODUCTS ARE ADDED */
+    #wireguardProducts:empty::after,
+    #v2boxProducts:empty::after,
+    #jumpjumpProducts:empty::after {
+      content: "در حال آماده‌سازی محصولات جدید هستیم. به‌زودی برمی‌گردیم.";
+      display: block;
+      width: 100%;
+      padding: 28px 18px;
+      text-align: center;
+      color: #64748b;
+      background: #f8fafc;
+      border: 1px dashed #cbd5e1;
+      border-radius: 16px;
+      font-weight: 700;
+      grid-column: 1 / -1;
+    }
 </style>
 <style>
 <!-- V2GURD CLEAN TRUST-FIRST THEME -->
@@ -2785,14 +2802,14 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
     <div class="header-inner">
 
       <button class="icon-btn hamburger" onclick="toggleMobileMenu()" aria-label="منو">
-        ☰
+        
       </button>
 
       <a href="#home" class="brand" onclick="showPage('home')">
         <div class="brand-mark">V2</div>
         <div class="brand-text">
           V2<span>GURD</span>
-          <span class="verified">✓</span>
+          <span class="verified"></span>
         </div>
       </a>
 
@@ -2809,17 +2826,17 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
 
       <div class="header-actions">
         <button class="icon-btn account-header-btn" onclick="openAccount()" aria-label="حساب کاربری" title="حساب کاربری">
-          👤
+          
           <span class="account-dot" id="accountDot"></span>
         </button>
 
         <button class="icon-btn" onclick="openCart()" aria-label="سبد خرید">
-          🛒
+          
           <span class="cart-count" id="cartCount">۰</span>
         </button>
 
         <a class="telegram-btn" href="https://t.me/Vtwoguard" target="_blank">
-          ✈️ پشتیبانی
+           پشتیبانی
         </a>
       </div>
 
@@ -2896,7 +2913,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
               </button>
 
               <button class="btn btn-outline" onclick="openCart()">
-                🛒 مشاهده سبد خرید
+                 مشاهده سبد خرید
               </button>
 
               <a class="btn btn-outline" href="status.html">
@@ -2904,11 +2921,11 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
               </a>
 
               <a class="btn btn-dark" href="https://t.me/Vtwoguard" target="_blank">
-                ✈️ پشتیبانی تلگرام
+                 پشتیبانی تلگرام
               </a>
 
               <a href="agency-request.html" class="btn btn-gold">
-                🤝 درخواست نمایندگی
+                 درخواست نمایندگی
               </a>
             </div>
           </div>
@@ -2929,21 +2946,21 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
 
                 <div class="network-route">
                   <div class="route-node">
-                    📱
+                    
                     <small>دستگاه شما</small>
                   </div>
 
                   <div class="route-arrow">←</div>
 
                   <div class="route-node">
-                    🛡️
+                    
                     <small>V2GURD</small>
                   </div>
 
                   <div class="route-arrow">←</div>
 
                   <div class="route-node">
-                    🌐
+                    
                     <small>مقصد</small>
                   </div>
                 </div>
@@ -2978,7 +2995,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
           <div class="trust-grid">
 
             <div class="trust-item">
-              <div class="trust-icon">⚡</div>
+              <div class="trust-icon"></div>
               <div>
                 <strong>سرعت بالا</strong>
                 <span>مسیرهای بهینه</span>
@@ -2986,7 +3003,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
             </div>
 
             <div class="trust-item">
-              <div class="trust-icon">🛡️</div>
+              <div class="trust-icon"></div>
               <div>
                 <strong>امنیت</strong>
                 <span>اتصال محافظت‌شده</span>
@@ -3014,7 +3031,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
       </div>
 
       <!-- FEATURED -->
-      <section class="section">
+      <section class="section" id="featuredProductSection" style="display:none">
         <div class="container">
 
           <div class="featured">
@@ -3022,7 +3039,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
             <div>
               <div class="featured-label">پیشنهاد ویژه فروشگاه</div>
 
-              <h2>🟣 وایرگارد تک‌کاربره</h2>
+              <h2> وایرگارد تک‌کاربره</h2>
 
               <p>
                 سرویس تک‌کاربره با IP ثابت، سرعت و پایداری بالا و اعتبار ۳۰ روزه.
@@ -3052,7 +3069,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
       </section>
 
       <!-- CATEGORIES -->
-      <section class="section">
+      <section class="section" id="catalogCategoriesSection" style="display:none">
         <div class="container">
 
           <div class="section-head">
@@ -3193,7 +3210,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
           <div class="referral-box">
 
             <div>
-              <h3>🎁 معرفی V2GURD به دوستان</h3>
+              <h3> معرفی V2GURD به دوستان</h3>
               <p>
                 لینک اختصاصی خودت را برای دوستانت ارسال کن.
                 در صورت ثبت سفارش از لینک شما، تخفیف معرفی فعال می‌شود.
@@ -3264,7 +3281,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
                 سرویس تک‌کاربره
               </div>
 
-              <h1>🟣 وایرگارد</h1>
+              <h1> وایرگارد</h1>
 
               <p>
                 اتصال امن و پایدار برای استفاده شخصی با IP ثابت،
@@ -3333,7 +3350,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
                 سرویس حجمی
               </div>
 
-              <h1>📦 V2Box</h1>
+              <h1> V2Box</h1>
 
               <p>
                 سرویس‌های اقتصادی، معمولی، CDN، Tunnel و حرفه‌ای با حجم قابل انتخاب.
@@ -3421,7 +3438,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
                 سرویس چند دستگاه
               </div>
 
-              <h1>🚀 JumpJump</h1>
+              <h1> JumpJump</h1>
 
               <p>
                 مناسب افرادی که نیاز به استفاده همزمان روی چند دستگاه دارند.
@@ -3491,7 +3508,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
                 place-items:center;
                 background:linear-gradient(135deg,#e6f0ff,#f8f4ea);
                 font-size:70px;
-              ">🛒</div>
+              "></div>
             </div>
           </div>
 
@@ -3543,7 +3560,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
                 place-items:center;
                 background:#f2f5f4;
                 font-size:65px;
-              ">📋</div>
+              "></div>
             </div>
 
           </div>
@@ -3575,7 +3592,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
 
           <div class="content-box bot-card">
 
-            <div class="bot-icon">🤖</div>
+            <div class="bot-icon"></div>
 
             <h2>ربات خرید V2GURD</h2>
 
@@ -3627,7 +3644,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
                 place-items:center;
                 background:linear-gradient(135deg,#e6f0ff,#f5f7f6);
                 font-size:65px;
-              ">💬</div>
+              "></div>
             </div>
 
           </div>
@@ -3689,7 +3706,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
 
             <div class="brand-text">
               V2<span>GURD</span>
-              <span class="verified">✓</span>
+              <span class="verified"></span>
             </div>
           </div>
 
@@ -3747,7 +3764,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
   <aside class="cart-drawer" id="cartDrawer">
 
     <div class="cart-header">
-      <h2>🛒 سبد خرید</h2>
+      <h2> سبد خرید</h2>
 
       <button class="cart-close" onclick="closeCart()">
         ×
@@ -3910,7 +3927,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
         <div class="modal-actions">
 
           <button class="btn btn-primary" onclick="sendReceipt()">
-            ✈️ ارسال رسید در تلگرام
+             ارسال رسید در تلگرام
           </button>
 
           <button class="btn btn-outline" onclick="closeModal('paymentModal')">
@@ -3991,7 +4008,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
       </div>
       <div class="modal-body">
         <div class="account-card">
-          <div class="account-avatar">👤</div>
+          <div class="account-avatar"></div>
           <div>
             <strong id="accountEmail">—</strong>
             <span id="accountRole">کاربر</span>
@@ -4022,7 +4039,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
   <!-- QUICK BAR -->
 
   <button class="ai-fab" id="aiFab" onclick="openModal('aiModal')" aria-label="دستیار هوشمند V2GURD">
-    <span class="ai-fab-icon">🤖</span>
+    <span class="ai-fab-icon"></span>
   </button>
 
   <div class="modal-wrap" id="aiModal">
@@ -4034,7 +4051,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
       <div class="modal-body">
         <div class="ai-chat-window" id="aiChatWindow">
           <div class="ai-msg ai-msg-bot">
-            سلام 👋 من دستیار هوشمند V2GURD هستم. راجع به وایرگارد، V2Box، JumpJump و مشکلات اتصال بپرس.
+            سلام  من دستیار هوشمند V2GURD هستم. راجع به وایرگارد، V2Box، JumpJump و مشکلات اتصال بپرس.
           </div>
         </div>
         <div class="ai-soon-note" id="aiNote">این دستیار به سوالات پرتکرار پاسخ آماده می‌ده؛ برای موارد خاص با تلگرام پشتیبانی صحبت کن.</div>
@@ -4059,7 +4076,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
     <button onclick="showPage('wireguard')">WireGuard</button>
     <button onclick="showPage('v2box')">V2Box</button>
     <button onclick="showPage('jumpjump')">JumpJump</button>
-    <button class="primary" onclick="openCart()">🛒 سبد خرید</button>
+    <button class="primary" onclick="openCart()"> سبد خرید</button>
   </div>
 
 
@@ -4073,17 +4090,17 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
     </button>
 
     <button data-mobile-page="wireguard" onclick="showPage('wireguard')">
-      <span>🟣</span>
+      <span></span>
       فروشگاه
     </button>
 
     <button onclick="openCart()">
-      <span>🛒</span>
+      <span></span>
       سبد خرید
     </button>
 
     <button data-mobile-page="support" onclick="showPage('support')">
-      <span>💬</span>
+      <span></span>
       پشتیبانی
     </button>
 
@@ -4112,21 +4129,21 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
     const CATEGORIES = [
       {
         id:"wireguard",
-        icon:"🟣",
+        icon:"",
         title:"WireGuard",
         desc:"تک‌کاربره • IP ثابت • سرعت بالا",
         image:IMAGES.wireguard
       },
       {
         id:"v2box",
-        icon:"📦",
+        icon:"",
         title:"V2Box",
         desc:"CDN • حرفه‌ای • اقتصادی • Tunnel",
         image:IMAGES.v2box
       },
       {
         id:"jumpjump",
-        icon:"🚀",
+        icon:"",
         title:"JumpJump",
         desc:"سرویس چند دستگاه",
         image:IMAGES.jumpjump
@@ -4180,7 +4197,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
       {
         id:"economicPlan",
         type:"اقتصادی",
-        icon:"💠",
+        icon:"",
         title:"سرور اقتصادی",
         status:"موجود",
         pricePerGB:2000,
@@ -4195,7 +4212,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
       {
         id:"normalPlan",
         type:"معمولی",
-        icon:"⚡",
+        icon:"",
         title:"سرور معمولی",
         status:"موجود",
         pricePerGB:1500,
@@ -4210,7 +4227,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
       {
         id:"cdnPlan",
         type:"CDN",
-        icon:"🚀",
+        icon:"",
         title:"CDN",
         status:"ویژه",
         pricePerGB:1500,
@@ -4226,7 +4243,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
       {
         id:"tunnelPlan",
         type:"Tunnel",
-        icon:"🔗",
+        icon:"",
         title:"Tunnel",
         status:"موجود",
         pricePerGB:2500,
@@ -4241,7 +4258,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
       {
         id:"proPlan",
         type:"حرفه‌ای",
-        icon:"👑",
+        icon:"",
         title:"سرور حرفه‌ای",
         status:"حرفه‌ای",
         pricePerGB:3000,
@@ -4325,7 +4342,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
 
     const DOWNLOADS = [
       {
-        icon:"🟣",
+        icon:"",
         title:"WireGuard",
         image:IMAGES.wireguard,
         description:"اپلیکیشن رسمی WireGuard",
@@ -4334,7 +4351,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
       },
 
       {
-        icon:"📦",
+        icon:"",
         title:"V2Box",
         image:IMAGES.v2box,
         description:"اپلیکیشن V2Box",
@@ -4343,7 +4360,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
       },
 
       {
-        icon:"🚀",
+        icon:"",
         title:"JumpJump",
         image:IMAGES.jumpjump,
         description:"اپلیکیشن JumpJump",
@@ -4400,7 +4417,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
       FIXED_PRODUCTS[plan.id] = {
         id:plan.id,
         category:"WireGuard",
-        name:`🟣 وایرگارد ${toFa(plan.gb)} گیگ`,
+        name:` وایرگارد ${toFa(plan.gb)} گیگ`,
         shortName:`وایرگارد ${toFa(plan.gb)} گیگ`,
         price:plan.price,
         type:"wireguard",
@@ -4424,7 +4441,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
       FIXED_PRODUCTS[plan.id] = {
         id:plan.id,
         category:"JumpJump",
-        name:`🚀 JumpJump — ${toFa(plan.devices)} دستگاه`,
+        name:` JumpJump — ${toFa(plan.devices)} دستگاه`,
         shortName:`JumpJump ${toFa(plan.devices)} دستگاه`,
         price:plan.price,
         type:"jumpjump",
@@ -4563,7 +4580,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
 
       const product = {
         id,
-        name:`📦 ${plan.type} — ${toFa(gb)} گیگ`,
+        name:` ${plan.type} — ${toFa(gb)} گیگ`,
         price,
         meta:`${toFa(gb)} گیگ • ${toFa(plan.pricePerGB)} تومان/گیگ`,
         category:"V2Box"
@@ -4704,7 +4721,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
         box.innerHTML = `
           <div class="empty-cart">
             <div>
-              <div class="empty-cart-icon">🛒</div>
+              <div class="empty-cart-icon"></div>
               <strong>سبد خرید خالی است</strong>
               <div style="margin-top:5px;">
                 یک سرویس را به سبد خرید اضافه کنید.
@@ -5129,7 +5146,7 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
         ).join("\n");
 
       const message = `
-سلام V2GURD 👋
+سلام V2GURD 
 
 می‌خواهم رسید سفارش خود را ارسال کنم.
 
@@ -5400,7 +5417,7 @@ ${formatPrice(total)}
               <div class="product-top">
 
                 <div class="product-icon">
-                  🟣
+                  
                 </div>
 
                 <div>
@@ -5643,8 +5660,9 @@ ${formatPrice(total)}
 
       document.getElementById(
         "compareBody"
-      ).innerHTML =
-        V2BOX_PLANS.map(plan => `
+      ).innerHTML = '<tr><td colspan="4" style="text-align:center;padding:24px">محصول جدیدی برای نمایش وجود ندارد.</td></tr>';
+      return;
+      V2BOX_PLANS.map(plan => `
 
           <tr>
 
@@ -5705,7 +5723,7 @@ ${formatPrice(total)}
               <div class="product-top">
 
                 <div class="product-icon">
-                  🚀
+                  
                 </div>
 
                 <div>
@@ -5946,10 +5964,10 @@ ${formatPrice(total)}
               <div class="process-icon">
                 ${
                   [
-                    "🛍️",
-                    "🛒",
-                    "💳",
-                    "✈️"
+                    "",
+                    "",
+                    "",
+                    ""
                   ][index]
                 }
               </div>
@@ -6061,7 +6079,7 @@ ${formatPrice(total)}
       ).innerHTML = `
 
         <div class="detail-icon">
-          ${product.type === "wireguard" ? "🟣" : "🚀"}
+          ${product.type === "wireguard" ? "" : ""}
         </div>
 
         <div class="detail-title">
@@ -6085,7 +6103,7 @@ ${formatPrice(total)}
 
           ${product.features.map(
             item =>
-              `<li>✓ ${item}</li>`
+              `<li> ${item}</li>`
           ).join("")}
 
         </ul>
@@ -6154,11 +6172,11 @@ ${formatPrice(total)}
 
           ${plan.desc.map(
             item =>
-              `<li>✓ ${item}</li>`
+              `<li> ${item}</li>`
           ).join("")}
 
           <li>
-            ✓ حجم قابل انتخاب از ۵۰ تا ۵۰۰ گیگ
+             حجم قابل انتخاب از ۵۰ تا ۵۰۰ گیگ
           </li>
 
         </ul>
@@ -6454,7 +6472,7 @@ ${formatPrice(total)}
           .slice(-6);
 
       const message = `
-سلام V2GURD 👋
+سلام V2GURD 
 
 درخواست پشتیبانی جدید
 
@@ -6791,7 +6809,7 @@ ${problem}
       if(!currentOrderId){showToast("ابتدا سفارش را ثبت کنید");return;}
       const user=await getCurrentUser();
       if(!user){showToast("حساب کاربری پیدا نشد");return;}
-      const message=`سلام V2GURD 👋
+      const message=`سلام V2GURD 
 
 رسید پرداخت سفارش خود را ارسال می‌کنم.
 
@@ -6821,23 +6839,23 @@ ${formatPrice(cartTotal())}
     const AI_KB = [
       {
         keywords:["سلام","درود","وقت بخیر","سلام خوبی","های","hi","hello"],
-        answer:"سلام 👋 خوش اومدی به V2GURD! می‌تونم دربارهٔ IP ثابت، نصب اپلیکیشن، مراحل خرید، مشکل اتصال یا سرعت کمکت کنم. سوالت چیه؟"
+        answer:"سلام  خوش اومدی به V2GURD! می‌تونم دربارهٔ IP ثابت، نصب اپلیکیشن، مراحل خرید، مشکل اتصال یا سرعت کمکت کنم. سوالت چیه؟"
       },
       {
         keywords:["چطوری","حالت چطوره","خوبی","حال شما"],
-        answer:"خوبم، ممنون 😊 تو چطوری؟ اگه سوالی دربارهٔ سرویس‌های V2GURD داری بپرس تا کمکت کنم."
+        answer:"خوبم، ممنون  تو چطوری؟ اگه سوالی دربارهٔ سرویس‌های V2GURD داری بپرس تا کمکت کنم."
       },
       {
         keywords:["نه ممنون","نه نمیخوام","نچ"],
-        answer:"باشه، مشکلی نیست 🙏 اگه بعداً چیزی لازم داشتی همینجام."
+        answer:"باشه، مشکلی نیست  اگه بعداً چیزی لازم داشتی همینجام."
       },
       {
         keywords:["ممنون","مرسی","تشکر","سپاس"],
-        answer:"خواهش می‌کنم 🌿 اگه سوال دیگه‌ای داشتی در خدمتم."
+        answer:"خواهش می‌کنم  اگه سوال دیگه‌ای داشتی در خدمتم."
       },
       {
         keywords:["خداحافظ","فعلا","بای","میرم"],
-        answer:"خداحافظ 👋 هر وقت سوالی داشتی برگرد همینجا."
+        answer:"خداحافظ  هر وقت سوالی داشتی برگرد همینجا."
       },
       {
         keywords:["اسمت چیه","تو کی هستی","معرفی کن خودتو"],
@@ -6845,39 +6863,39 @@ ${formatPrice(cartTotal())}
       },
       {
         keywords:["اهان","اها","آهان","اوه که اینطور"],
-        answer:"😊 بفرمایید، اگه سوال دیگه‌ای هم داشتی بپرس."
+        answer:" بفرمایید، اگه سوال دیگه‌ای هم داشتی بپرس."
       },
       {
         keywords:["باشه","اوکی","اوک","ok","okay","چشم","حله"],
-        answer:"باشه 👍 هر وقت سوالی داشتی در خدمتم."
+        answer:"باشه  هر وقت سوالی داشتی در خدمتم."
       },
       {
         keywords:["نفهمیدم","متوجه نشدم","نگرفتم","چی گفتی","یعنی چی","تکرار کن","دوباره بگو"],
-        answer:"اشکالی نداره 🙏 بگو دقیقاً کدوم قسمت رو متوجه نشدی تا واضح‌تر توضیح بدم، یا با پشتیبانی تلگرام صحبت کن: "+TELEGRAM
+        answer:"اشکالی نداره  بگو دقیقاً کدوم قسمت رو متوجه نشدی تا واضح‌تر توضیح بدم، یا با پشتیبانی تلگرام صحبت کن: "+TELEGRAM
       },
       {
         keywords:["فهمیدم","متوجه شدم","گرفتم","اوکی فهمیدم"],
-        answer:"خوبه 👍 اگه بازم سوالی بود بپرس."
+        answer:"خوبه  اگه بازم سوالی بود بپرس."
       },
       {
         keywords:["آره","بله","درسته","دقیقا"],
-        answer:"بسیار خب 👍 قدم بعدی رو بگو تا کمکت کنم."
+        answer:"بسیار خب  قدم بعدی رو بگو تا کمکت کنم."
       },
       {
         keywords:["یه لحظه","صبر کن","الان میام","وایسا"],
-        answer:"باشه، هر وقت آماده بودی بپرس 🙌"
+        answer:"باشه، هر وقت آماده بودی بپرس "
       },
       {
         keywords:["واقعا","جدی","جدا"],
-        answer:"بله جدی می‌گم 😊 اگه سوال بیشتری داری بپرس."
+        answer:"بله جدی می‌گم  اگه سوال بیشتری داری بپرس."
       },
       {
         keywords:["عالیه","خوبه که","قشنگه","محشره"],
-        answer:"خوشحالم که خوب بود 🙌 اگه کار دیگه‌ای هم بود بگو."
+        answer:"خوشحالم که خوب بود  اگه کار دیگه‌ای هم بود بگو."
       },
       {
         keywords:["افتضاح","بد شد","ناراحت شدم","خیلی بده"],
-        answer:"متاسفم که این‌طور شده 🙏 بگو دقیقاً چه مشکلی پیش اومده تا کمکت کنم، یا با پشتیبانی تلگرام صحبت کن: "+TELEGRAM
+        answer:"متاسفم که این‌طور شده  بگو دقیقاً چه مشکلی پیش اومده تا کمکت کنم، یا با پشتیبانی تلگرام صحبت کن: "+TELEGRAM
       },
       {
         keywords:["ip","ثابت","آی پی","آیپی"],
@@ -6933,11 +6951,11 @@ ${formatPrice(cartTotal())}
       },
       {
         keywords:["جوک","شوخی","لطیفه","بامزه","بخندون"],
-        answer:"😄 باشه یه شوخی کوچیک: چرا با VPN هیچکس گمت نمی‌کنه؟ چون خودتم نمی‌دونی کجایی 😅 حالا بگو چطور می‌تونم کمکت کنم؟"
+        answer:" باشه یه شوخی کوچیک: چرا با VPN هیچکس گمت نمی‌کنه؟ چون خودتم نمی‌دونی کجایی  حالا بگو چطور می‌تونم کمکت کنم؟"
       }
     ];
 
-    const AI_FALLBACK="این یکی رو مطمئن نیستم بتونم جواب بدم 🙏 من فقط دربارهٔ سرویس‌های V2GURD (وایرگارد، V2Box، JumpJump)، خرید، و مشکلات اتصال می‌تونم کمک کنم. برای بقیهٔ موارد با پشتیبانی تلگرام صحبت کن: "+TELEGRAM;
+    const AI_FALLBACK="این یکی رو مطمئن نیستم بتونم جواب بدم  من فقط دربارهٔ سرویس‌های V2GURD (وایرگارد، V2Box، JumpJump)، خرید، و مشکلات اتصال می‌تونم کمک کنم. برای بقیهٔ موارد با پشتیبانی تلگرام صحبت کن: "+TELEGRAM;
 
     // فحش و الفاظ نامناسب — می‌تونی این لیست رو گسترش بدی
     const AI_BAD_WORDS=["کیری","کسکش","کونی","جنده","لاشی","عوضی","حرومزاده","مادرجنده","گوه"];
@@ -6984,7 +7002,7 @@ ${formatPrice(cartTotal())}
             addToCart(product);
             aiPendingPlans=null;
             aiAwaitingCheckout=true;
-            return (product.shortName||product.name)+" به سبد خریدت اضافه شد ✅ می‌خوای ادامه بدی خرید یا بریم صفحهٔ پرداخت؟";
+            return (product.shortName||product.name)+" به سبد خریدت اضافه شد  می‌خوای ادامه بدی خرید یا بریم صفحهٔ پرداخت؟";
           }
         }
         return "عدد گزینه معتبر نبود، لطفاً فقط شمارهٔ گزینه رو بفرست (مثلاً 1).";
@@ -6996,11 +7014,11 @@ ${formatPrice(cartTotal())}
           aiAwaitingCheckout=false;
           closeModal("aiModal");
           startCheckout();
-          return "باشه، بردمت به صفحهٔ پرداخت 🧾";
+          return "باشه، بردمت به صفحهٔ پرداخت ";
         }
         if(/(^|[^ن])اره|بله|ادامه|بازم|دیگه میخوام/.test(lower)){
           aiAwaitingCheckout=false;
-          return "باشه 👍 بگو کدوم سرویس دیگه‌ای می‌خوای اضافه کنم (وایرگارد یا JumpJump).";
+          return "باشه  بگو کدوم سرویس دیگه‌ای می‌خوای اضافه کنم (وایرگارد یا JumpJump).";
         }
         // اگه واضح نبود، ادامه می‌دیم به تشخیص عادی و این وضعیت رو نگه می‌داریم
       }
@@ -7013,7 +7031,7 @@ ${formatPrice(cartTotal())}
 
       if(buyIntent&&mentionsWireguard)return aiListWireguardPlans();
       if(buyIntent&&mentionsJumpjump)return aiListJumpjumpPlans();
-      if(buyIntent&&mentionsV2box)return "برای V2Box چون حجم و نوع سرور قابل انتخابه، بهتره از بخش V2Box تو خود سایت انتخابش کنی تا دقیق‌تر باشه 🙏";
+      if(buyIntent&&mentionsV2box)return "برای V2Box چون حجم و نوع سرور قابل انتخابه، بهتره از بخش V2Box تو خود سایت انتخابش کنی تا دقیق‌تر باشه ";
 
       return null;
     }
@@ -7044,7 +7062,7 @@ ${formatPrice(cartTotal())}
 
     function aiGenerateReply(text){
       if(aiContainsProfanity(text)){
-        return "لطفاً از الفاظ نامناسب استفاده نکن 🙏 برای اینکه دسترسیت به این چت محدود (بلاک) نشه، محترمانه ادامه بدیم. حالا بگو چطور می‌تونم کمکت کنم؟";
+        return "لطفاً از الفاظ نامناسب استفاده نکن  برای اینکه دسترسیت به این چت محدود (بلاک) نشه، محترمانه ادامه بدیم. حالا بگو چطور می‌تونم کمکت کنم؟";
       }
       const cartReply=aiHandleCartFlow(text);
       if(cartReply!==null)return cartReply;
@@ -7643,10 +7661,10 @@ var html =
  '<div class="inner-hero"><div class="container"><div class="inner-hero-box">'+
   '<div class="inner-hero-content">'+
    '<div class="eyebrow"><span class="eyebrow-dot"></span>خدمات طراحی سایت</div>'+
-   '<h1>🎨 سفارش طراحی سایت</h1>'+
+   '<h1> سفارش طراحی سایت</h1>'+
    '<p>نوع سایت و امکانات موردنیازت رو انتخاب کن؛ قیمت لحظه‌ای محاسبه می‌شه. محدوده قیمت از '+money(WD_MIN)+' تا '+money(WD_MAX)+' تومان بر اساس نیاز پروژه است.</p>'+
   '</div>'+
-  '<div class="inner-hero-image"><div style="width:100%;height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#e6f0ff,#f8f4ea);font-size:70px;">🖥️</div></div>'+
+  '<div class="inner-hero-image"><div style="width:100%;height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#e6f0ff,#f8f4ea);font-size:70px;"></div></div>'+
  '</div></div></div>'+
  '<section class="section"><div class="container"><div class="wd-grid">'+
   '<div>'+
@@ -7665,7 +7683,7 @@ var html =
      '<div class="field"><label for="wdDesc">توضیحات پروژه</label><textarea id="wdDesc" placeholder="سایت مرجع، ایده‌ها و هر چیزی که لازم است بدانیم..."></textarea></div>'+
    '</div></div>'+
   '</div>'+
-  '<aside class="wd-sum"><h3>🧾 خلاصه سفارش</h3><div id="wdLines"></div>'+
+  '<aside class="wd-sum"><h3> خلاصه سفارش</h3><div id="wdLines"></div>'+
    '<div class="wd-total"><small>قیمت تخمینی نهایی</small><strong id="wdTotal">—</strong></div>'+
    '<div class="wd-note">قیمت نهایی پس از هماهنگی در تلگرام تأیید می‌شود. پرداخت به‌صورت <b>'+fa(WD_DEPOSIT)+'٪ پیش‌پرداخت</b> و باقی‌مانده هنگام تحویل است.</div>'+
    '<button class="btn btn-primary" onclick="wdSubmit()">ثبت سفارش و پرداخت</button>'+
@@ -7707,7 +7725,7 @@ function refresh(){
   var h=rows.map(function(r){return '<div class="wd-line"><span>'+r[1]+'</span><span>'+(r[2]?money(r[2]):'—')+'</span></div>'}).join('');
   h+=c.feats.map(function(f){return '<div class="wd-line"><span>'+f.t+'</span><span>'+money(f.p)+'</span></div>'}).join('');
   if(c.rush)h+='<div class="wd-line"><span>هزینه تحویل فوری</span><span>'+money(c.rush)+'</span></div>';
-  if(c.capped)h+='<div class="wd-line"><span>سقف قیمت اعمال شد</span><span>✓</span></div>';
+  if(c.capped)h+='<div class="wd-line"><span>سقف قیمت اعمال شد</span><span></span></div>';
   $('wdLines').innerHTML=h;
   $('wdTotal').textContent=money(c.total)+' تومان';
   document.querySelectorAll('#page-webdesign .wd-opt').forEach(function(l){var i=l.querySelector('input');l.classList.toggle('on',i.checked)});
@@ -7741,13 +7759,13 @@ window.wdNext=function(){
   if(b.dataset.step==='1'){
     $('wdPay').classList.add('show');
     $('wdModalTitle').textContent='پرداخت پیش‌پرداخت';
-    b.textContent='✈️ ارسال جزئیات و رسید در تلگرام';
+    b.textContent=' ارسال جزئیات و رسید در تلگرام';
     b.dataset.step='2';
     return;
   }
   var c=lastCalc;
   var msg=
-'سلام V2GURD 👋\n\nسفارش طراحی سایت دارم.\n\n'+
+'سلام V2GURD \n\nسفارش طراحی سایت دارم.\n\n'+
 'شماره سفارش:\n'+orderId+'\n\n'+
 'نام: '+$('wdName').value.trim()+'\n'+
 'تماس: '+$('wdContact').value.trim()+'\n'+
@@ -7775,7 +7793,7 @@ document.body.insertAdjacentHTML('beforeend',modal);
 var nav=$('desktopNav');
 if(nav){var a=document.createElement('a');a.href='#webdesign';a.dataset.page='webdesign';a.textContent='طراحی سایت';a.onclick=function(){showPage('webdesign')};var sup=nav.querySelector('[data-page="rules"]');nav.insertBefore(a,sup||null)}
 var mm=$('mobileMenu');
-if(mm){var m=document.createElement('a');m.href='#webdesign';m.textContent='🎨 طراحی سایت';m.onclick=function(){showPage('webdesign');closeMobileMenu()};mm.insertBefore(m,mm.children[4]||null)}
+if(mm){var m=document.createElement('a');m.href='#webdesign';m.textContent=' طراحی سایت';m.onclick=function(){showPage('webdesign');closeMobileMenu()};mm.insertBefore(m,mm.children[4]||null)}
 var fc=document.querySelectorAll('.footer-col')[0];
 if(fc){var f=document.createElement('a');f.href='#webdesign';f.textContent='طراحی سایت';f.onclick=function(){showPage('webdesign')};fc.appendChild(f)}
 
@@ -7799,6 +7817,115 @@ refresh();
 if(location.hash==='#webdesign'){setTimeout(function(){showPage('webdesign',false)},60)}
 })();
 </script>
+
+
+
+<style id="v2gurd-editorial-redesign">
+:root{
+  --primary:#b9ef54!important;
+  --primary-dark:#94c936!important;
+  --primary-soft:#edf8d9!important;
+  --gold:#b9ef54!important;
+  --gold-soft:#f0f8df!important;
+  --ink:#171a18!important;
+  --muted:#6d746d!important;
+  --muted-2:#92998f!important;
+  --bg:#f2f1eb!important;
+  --surface:#fffefa!important;
+  --surface-2:#f7f7f1!important;
+  --border:#e3e5dc!important;
+  --border-strong:#cfd4c6!important;
+  --success:#4e8d36!important;
+  --danger:#c64e45!important;
+  --purple:#626b8f!important;
+  --shadow-sm:0 5px 18px rgba(22,28,20,.05)!important;
+  --shadow:0 14px 40px rgba(22,28,20,.08)!important;
+  --shadow-lg:0 25px 70px rgba(0,0,0,.16)!important;
+  --radius-sm:8px!important;
+  --radius:14px!important;
+  --radius-lg:20px!important;
+  --radius-xl:26px!important;
+}
+html{background:#f2f1eb!important}
+body{background:#f2f1eb!important;color:#171a18!important;font-family:"Vazirmatn",Tahoma,sans-serif!important}
+.topbar{background:#171a18!important;color:#dfe4d8!important;min-height:34px!important}
+.topbar strong{color:#c7f276!important}
+header{background:rgba(249,249,243,.94)!important;border-bottom:1px solid #dfe2d8!important;backdrop-filter:blur(18px)!important}
+.brand-mark{background:#b9ef54!important;color:#171a18!important;border-radius:9px!important;box-shadow:none!important}
+.brand-text span{color:#739d2f!important}
+.verified{background:#b9ef54!important;color:#171a18!important}
+nav a{color:#51594f!important;border-radius:7px!important}
+nav a:hover,nav a.active{background:#eaf4d9!important;color:#28351d!important}
+.icon-btn{background:#fffefa!important;border-color:#dfe2d8!important;border-radius:9px!important}
+.cart-count{background:#171a18!important;color:#c7f276!important;border-color:#f8f8f2!important}
+.telegram-btn{background:#171a18!important;border-radius:8px!important;color:#f5f6ef!important}
+.telegram-btn:hover{background:#3a4433!important}
+.hero{padding:66px 0 58px!important;background:#171a18!important;color:#f8f9f3!important;position:relative!important;overflow:hidden!important}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,22,18,.98) 0%,rgba(18,22,18,.91) 46%,rgba(18,22,18,.28) 100%),url('https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1900&q=85') center/cover no-repeat;opacity:1;pointer-events:none}
+.hero-grid{position:relative;z-index:1;grid-template-columns:1fr .95fr!important;gap:55px!important}
+.hero .eyebrow{background:rgba(185,239,84,.13)!important;color:#c7f276!important;border:1px solid rgba(185,239,84,.24)!important;border-radius:5px!important}
+.eyebrow-dot{background:#c7f276!important}
+.hero h1{color:#fff!important;font-size:clamp(36px,5vw,62px)!important;letter-spacing:-1.6px!important;line-height:1.35!important}
+.hero h1 span{color:#c7f276!important}
+.hero-description{color:#c3c9bd!important;max-width:570px!important}
+.hero .btn-primary,.btn-primary{background:#b9ef54!important;color:#171a18!important;border-color:#b9ef54!important;box-shadow:none!important;border-radius:8px!important}
+.hero .btn-primary:hover,.btn-primary:hover{background:#d0f58c!important}
+.hero .btn-outline{background:rgba(255,255,255,.06)!important;color:#f8f9f3!important;border-color:rgba(255,255,255,.25)!important;border-radius:8px!important}
+.hero .btn-dark{background:#f5f6ef!important;color:#171a18!important;border-radius:8px!important}
+.hero .btn-gold{background:transparent!important;border:1px solid #b9ef54!important;color:#d0f58c!important;border-radius:8px!important}
+.hero-visual{min-height:350px!important;display:flex!important;align-items:center!important}
+.hero-card{width:100%!important;background:rgba(249,250,244,.94)!important;border:1px solid rgba(255,255,255,.22)!important;border-radius:18px!important;padding:22px!important;box-shadow:0 25px 65px rgba(0,0,0,.28)!important;backdrop-filter:blur(12px)!important;color:#171a18!important}
+.hero-card:before{background:rgba(185,239,84,.16)!important}
+.network-card{background:#f3f5ed!important;border-color:#e0e5d7!important}
+.route-node,.stat{background:#fffefa!important;border-color:#e1e5da!important;border-radius:9px!important}
+.route-arrow{color:#739d2f!important}
+.live-badge{background:#eef8df!important;color:#4f7629!important;border-color:#dcebc7!important}
+.trust-strip{background:#e8ebdf!important;padding:20px 0 34px!important}
+.trust-item{border-color:#d4dacb!important}
+.trust-icon{background:#d9e8c1!important;color:#344524!important;border-radius:8px!important}
+.section{padding-top:56px!important;padding-bottom:24px!important}
+.section-kicker{color:#6e922f!important;letter-spacing:.04em!important}
+.section-title{color:#171a18!important;letter-spacing:-.7px!important}
+.section-description{color:#737b70!important}
+.card,.product-card,.category-card,.feature-card,.guide-card,.info-card,.faq-item,.support-card{border:1px solid #e1e4da!important;border-radius:14px!important;box-shadow:0 8px 26px rgba(26,32,22,.045)!important;background:#fffefa!important}
+.btn,.telegram-btn,.icon-btn{transition:transform .2s ease,background .2s ease,border-color .2s ease!important}
+.btn{border-radius:8px!important}
+.btn-outline{background:#fffefa!important;border-color:#d6dccf!important;color:#242a22!important}
+.btn-outline:hover{border-color:#91b84c!important;color:#496b23!important}
+.btn-dark{background:#171a18!important;color:#fff!important}
+.btn-gold{background:#b9ef54!important;color:#171a18!important}
+footer{background:#171a18!important;color:#f4f6ed!important;border-top:0!important;margin-top:65px!important}
+footer .footer-brand p,footer .footer-col a,footer .footer-bottom{color:#aeb6a7!important}
+footer .footer-col h4{color:#d1f58f!important}
+footer .footer-col a:hover{color:#d1f58f!important}
+#mobileMenu{background:#f8f8f2!important;border-color:#dfe2d8!important}
+#mobileMenu a{color:#252b23!important;border-color:#e1e5da!important}
+#intro{background:#171a18!important;color:#fff!important}
+.intro-logo{color:#f8f9f3!important}
+.intro-logo span{color:#c7f276!important}
+.intro-line{background:#b9ef54!important}
+.intro-sub{color:#aeb6a7!important}
+/* Use photographic surfaces rather than sticker-like decorative icons. */
+.trust-icon{font-size:0!important;position:relative!important}
+.trust-icon:after{content:"";display:block;width:11px;height:11px;border:2px solid currentColor;border-radius:3px;transform:rotate(45deg)}
+@media(max-width:900px){
+ .hero{padding:48px 0 42px!important}
+ .hero-grid{grid-template-columns:1fr!important;gap:28px!important}
+ .hero:before{background:linear-gradient(180deg,rgba(18,22,18,.97) 0%,rgba(18,22,18,.90) 55%,rgba(18,22,18,.66) 100%),url('https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1100&q=80') center/cover no-repeat!important}
+ .hero-visual{min-height:0!important}
+ .hero-card{max-width:620px!important;margin:auto!important}
+}
+@media(max-width:600px){
+ .hero h1{font-size:36px!important;line-height:1.45!important}
+ .hero-description{font-size:13px!important}
+ .hero-actions{gap:8px!important}
+ .hero-actions .btn{flex:1 1 46%!important;min-width:0!important;padding:0 10px!important}
+ .network-route{gap:4px!important}
+ .route-node{min-height:55px!important;font-size:10px!important}
+ .hero-card{padding:15px!important}
+ .section{padding-top:38px!important}
+}
+</style>
 
 </body>
 </html>
