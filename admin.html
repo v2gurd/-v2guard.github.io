@@ -771,6 +771,7 @@ async function loadAll(){
       .from("products")
       .select(`
         id,
+        product_key,
         name,
         category,
         price,
@@ -1645,7 +1646,7 @@ function editProduct(id){
   document.getElementById(
     "productId"
   ).value =
-    product.id;
+    product.product_key || product.id;
 
 
   document.getElementById(
@@ -1728,141 +1729,52 @@ function editProduct(id){
 
 async function saveProduct(){
 
-  const id =
-    document.getElementById(
-      "oldProductId"
-    ).value ||
-    document.getElementById(
-      "productId"
-    ).value.trim();
+  const oldId = document.getElementById("oldProductId").value;
+  const productKey = document.getElementById("productId").value.trim();
+  const name = document.getElementById("productName").value.trim();
+  const errorBox = document.getElementById("productError");
+  errorBox.innerHTML = "";
 
-
-  const name =
-    document.getElementById(
-      "productName"
-    ).value.trim();
-
-
-  if(!id || !name){
-
-    document.getElementById(
-      "productError"
-    ).innerHTML =
-      `<div class="error">
-        شناسه و نام محصول الزامی است.
-      </div>`;
-
+  if(!productKey || !name){
+    errorBox.innerHTML = `<div class="error">شناسه و نام محصول الزامی است.</div>`;
     return;
-
   }
-
 
   const data = {
-
-    id,
-
+    product_key: productKey,
     name,
-
-    category:
-      document.getElementById(
-        "productCategory"
-      ).value.trim() ||
-      "سرویس",
-
-    price:
-      Number(
-        document.getElementById(
-          "productPrice"
-        ).value || 0
-      ),
-
-    discount_percent:
-      Number(
-        document.getElementById(
-          "productDiscount"
-        ).value || 0
-      ),
-
-    volume:
-      document.getElementById(
-        "productVolume"
-      ).value.trim() ||
-      null,
-
-    duration:
-      document.getElementById(
-        "productDuration"
-      ).value.trim() ||
-      null,
-
-    stock:
-      Number(
-        document.getElementById(
-          "productStock"
-        ).value || 0
-      ),
-
-    sort_order:
-      Number(
-        document.getElementById(
-          "productSort"
-        ).value || 0
-      ),
-
-    image_url:
-      document.getElementById(
-        "productImage"
-      ).value.trim() ||
-      null,
-
-    description:
-      document.getElementById(
-        "productDescription"
-      ).value.trim() ||
-      null,
-
-    parent_id:
-      document.getElementById(
-        "parentProduct"
-      ).value ||
-      null,
-
-    active:
-      document.getElementById(
-        "productActive"
-      ).checked
-
+    category: document.getElementById("productCategory").value.trim() || "سرویس",
+    price: Number(document.getElementById("productPrice").value || 0),
+    discount_percent: Number(document.getElementById("productDiscount").value || 0),
+    volume: document.getElementById("productVolume").value.trim() || null,
+    duration: document.getElementById("productDuration").value.trim() || null,
+    stock: Number(document.getElementById("productStock").value || 0),
+    sort_order: Number(document.getElementById("productSort").value || 0),
+    image_url: document.getElementById("productImage").value.trim() || null,
+    description: document.getElementById("productDescription").value.trim() || null,
+    parent_id: document.getElementById("parentProduct").value || null,
+    active: document.getElementById("productActive").checked
   };
 
-
-  const result =
-    await supabaseClient
-      .from("products")
-      .upsert(data);
-
-
-  if(result.error){
-
-    document.getElementById(
-      "productError"
-    ).innerHTML =
-      errorHTML(result.error);
-
-    return;
-
+  let result;
+  if(oldId){
+    // Update by the database UUID; product_key remains the store-facing identifier.
+    result = await supabaseClient.from("products").update(data).eq("id", oldId);
+  } else {
+    // Let PostgreSQL generate the UUID. product_key is required by the schema.
+    result = await supabaseClient.from("products").insert(data);
   }
 
+  if(result.error){
+    errorBox.innerHTML = errorHTML(result.error);
+    return;
+  }
 
-  closeModal(
-    "productModal"
-  );
-
-
+  closeModal("productModal");
   await loadAll();
-
   renderProducts();
-
 }
+
 
 
 async function deleteProduct(id){
@@ -1886,7 +1798,7 @@ async function deleteProduct(id){
 
 
   if(!confirm(
-    "این محصول حذف شود؟"
+    "این محصول از فروشگاه غیرفعال شود؟ سوابق سفارش‌ها حفظ می‌شوند."
   ))
     return;
 
@@ -1894,7 +1806,7 @@ async function deleteProduct(id){
   const result =
     await supabaseClient
       .from("products")
-      .delete()
+      .update({ active: false })
       .eq("id",id);
 
 
