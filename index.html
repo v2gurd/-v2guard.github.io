@@ -7139,6 +7139,29 @@ ${formatPrice(cartTotal())}
     }
 
 
+    function hideLegacyCatalog(){
+      // Remove every hard-coded legacy offer from the public storefront.
+      const selectors = [
+        '.featured',
+        '#categoryGrid',
+        '#wireguardProducts',
+        '#v2boxProducts',
+        '#jumpjumpProducts',
+        '.comparison'
+      ];
+      selectors.forEach(selector => {
+        document.querySelectorAll(selector).forEach(node => {
+          const section = node.closest('section.section') || node.closest('.section') || node;
+          section.remove();
+        });
+      });
+      // The old comparison heading may remain in its own section.
+      document.querySelectorAll('#compareBody').forEach(node => {
+        const section = node.closest('section.section') || node.closest('.section');
+        if(section) section.remove();
+      });
+    }
+
     function init(){
 
       try{
@@ -7155,6 +7178,7 @@ ${formatPrice(cartTotal())}
         renderChips();
         renderDownloads();
         renderFaq();
+        hideLegacyCatalog();
         loadCart();
         initReferral();
         initRoute();
