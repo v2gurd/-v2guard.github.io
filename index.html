@@ -2,7 +2,7 @@
 <html lang="fa" dir="rtl">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
   <title>V2GURD | فروشگاه اینترنت امن و پایدار</title>
   <meta name="description" content="V2GURD ارائه‌دهنده سرویس‌های اینترنت امن، سریع و پایدار شامل WireGuard، V2Box و JumpJump با پشتیبانی ۲۴ ساعته.">
@@ -2769,6 +2769,68 @@ nav a:hover,nav a.active{background:#eff6ff!important;color:#1d4ed8!important}
 @media(max-width:900px){.hero{padding:32px 0 22px!important}.hero-grid{gap:24px!important}.hero h1{letter-spacing:-.7px!important}}
 
 </style>
+<style id="v2gurd-mobile-catalog-fix">
+
+.store-db-product{display:flex!important;flex-direction:column!important;gap:0!important;overflow:hidden!important;padding:0!important}
+.store-product-image{display:block;width:100%;height:180px;object-fit:cover;background:#e8eadf}
+.store-product-placeholder{background:linear-gradient(135deg,#242a22,#47533d)}
+.store-db-content{display:flex;flex-direction:column;align-items:flex-start;gap:9px;padding:18px;flex:1}
+.store-db-content h3{font-size:18px;line-height:1.6;margin:0;color:#171a18}
+.store-db-description{font-size:13px;line-height:1.9;color:#6d746d;margin:0}
+.store-db-meta{font-size:12px;color:#6d746d}
+.store-db-price{font-size:20px;font-weight:900;color:#4f7629;margin-top:auto}
+.store-db-price small{font-size:11px;font-weight:600}
+.store-db-discount{font-size:11px;color:#a33f35}
+.store-db-content .btn{width:100%;margin-top:7px}
+@media(max-width:700px){.store-product-image{height:160px}.store-db-content{padding:15px}.store-db-content h3{font-size:17px}.store-db-description{font-size:14px}}
+
+/* V2GURD mobile repair + genuinely empty legacy catalogue */
+#featuredProductSection,#catalogCategoriesSection{display:none!important}
+.store-empty-state{grid-column:1/-1;width:100%;min-height:150px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:9px;padding:28px 20px;margin:8px 0;background:#20251f;border:1px solid rgba(185,239,84,.28);border-radius:16px;text-align:center;color:#f5f6ef}
+.store-empty-state strong{font-size:17px;font-weight:800;color:#c7f276}
+.store-empty-state span{max-width:440px;font-size:14px;line-height:2;color:#c5cbbf}
+@media(max-width:700px){
+  html{width:100%;overflow-x:hidden}
+  body{width:100%;overflow-x:hidden;padding-bottom:calc(82px + env(safe-area-inset-bottom))!important}
+  .container{width:calc(100% - 32px)!important;max-width:100%!important}
+  header{height:64px!important;min-height:64px!important}
+  .header-inner{width:calc(100% - 28px)!important;min-width:0!important;gap:8px!important}
+  .brand-text{font-size:18px!important;white-space:nowrap}
+  .hero{padding:42px 0 34px!important}
+  .hero-grid{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:24px!important}
+  .hero h1{font-size:clamp(29px,8vw,36px)!important;line-height:1.55!important;letter-spacing:-.7px!important;overflow-wrap:anywhere}
+  .hero-description{font-size:15px!important;line-height:2.05!important;max-width:none!important}
+  .hero-actions{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+  .hero-actions .btn{width:100%!important;min-width:0!important;min-height:48px!important;padding:8px 9px!important;font-size:14px!important;white-space:normal!important;line-height:1.5!important}
+  .hero-visual{width:100%!important;min-width:0!important;min-height:0!important;margin:0!important}
+  .hero-card{width:100%!important;max-width:none!important;padding:16px!important;margin:0!important;border-radius:16px!important}
+  .hero-card-title{font-size:15px!important}
+  .network-card{padding:13px!important;min-width:0!important}
+  .network-route{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:7px!important}
+  .route-node{min-width:0!important;min-height:68px!important;padding:8px 4px!important;font-size:12px!important;line-height:1.5!important;overflow-wrap:anywhere}
+  .route-node small{font-size:10px!important;line-height:1.4!important}
+  .network-stats{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
+  .network-stats .stat{min-width:0!important;padding:10px!important}
+  .network-stats .stat strong{font-size:16px!important}
+  .network-stats .stat span{font-size:11px!important}
+  .section{padding:34px 0!important}
+  .section-title{font-size:23px!important;line-height:1.5!important}
+  .section-description{font-size:14px!important;line-height:1.9!important}
+  .mobile-nav{height:calc(66px + env(safe-area-inset-bottom))!important;padding-bottom:env(safe-area-inset-bottom)!important;box-sizing:border-box!important;grid-template-columns:repeat(4,minmax(0,1fr))!important}
+  .mobile-nav button{font-size:11px!important;min-width:0!important;padding:7px 2px!important;line-height:1.5!important}
+  .mobile-nav button span{display:none!important}
+  .quickbar{bottom:calc(74px + env(safe-area-inset-bottom))!important}
+  .ai-fab{bottom:calc(82px + env(safe-area-inset-bottom))!important}
+  .store-empty-state{min-height:132px!important;padding:22px 14px!important}
+  .store-empty-state strong{font-size:16px!important}
+  .store-empty-state span{font-size:13px!important}
+}
+@media(max-width:390px){
+  .hero-actions{grid-template-columns:1fr!important}
+  .hero h1{font-size:29px!important}
+  .route-node{font-size:11px!important}
+}
+</style>
 </head>
 
 <body>
@@ -5343,47 +5405,8 @@ ${formatPrice(total)}
     ========================================== */
 
     function renderCategories(){
-
-      const box =
-        document.getElementById(
-          "categoryGrid"
-        );
-
-      box.innerHTML =
-        CATEGORIES.map(cat => `
-
-          <div
-            class="category-card"
-            onclick="showPage('${cat.id}')">
-
-            <div class="category-image">
-              <img
-                src="${cat.image}"
-                alt="${cat.title}"
-                loading="lazy">
-            </div>
-
-            <div class="category-content">
-
-              <div class="category-icon">
-                ${cat.icon}
-              </div>
-
-              <h3>${cat.title}</h3>
-
-              <p>${cat.desc}</p>
-
-              <div class="category-footer">
-                <span>مشاهده سرویس‌ها</span>
-                <span>←</span>
-              </div>
-
-            </div>
-
-          </div>
-
-        `).join("");
-
+      const box=document.getElementById("categoryGrid");
+      if(box) box.innerHTML='<div class="store-empty-state"><strong>فروشگاه در حال آماده‌سازی است</strong><span>به‌محض اضافه‌شدن محصولات جدید، دسته‌بندی‌ها اینجا نمایش داده می‌شوند.</span></div>';
     }
 
 
@@ -5391,96 +5414,71 @@ ${formatPrice(total)}
        WIREGUARD
     ========================================== */
 
-    function renderWireguard(plans = WIREGUARD_PLANS){
+    function emptyStoreMessage(){
+      return '<div class="store-empty-state"><strong>محصولی برای نمایش وجود ندارد</strong><span>محصولات جدید پس از ثبت و فعال‌سازی در پنل مدیریت، در این بخش نمایش داده می‌شوند.</span></div>';
+    }
 
-      const box =
-        document.getElementById(
-          "wireguardProducts"
-        );
+    function escapeStoreText(value){
+      return String(value ?? "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+    }
 
-      box.innerHTML =
-        plans.map(plan => {
+    function storeProductCard(product){
+      const key=escapeStoreText(product.product_key);
+      const name=escapeStoreText(product.name);
+      const category=escapeStoreText(product.category || "سرویس");
+      const description=escapeStoreText(product.description || "");
+      const volume=escapeStoreText(product.volume || "");
+      const duration=escapeStoreText(product.duration || "");
+      const image=typeof product.image_url==="string" && /^https:\/\//i.test(product.image_url) ? escapeStoreText(product.image_url) : "";
+      const price=Math.max(0,Number(product.price)||0);
+      const discount=Math.min(100,Math.max(0,Number(product.discount_percent)||0));
+      const finalPrice=Math.round(price*(100-discount)/100);
+      const imageHTML=image ? `<img class="store-product-image" src="${image}" alt="${name}" loading="lazy">` : `<div class="store-product-image store-product-placeholder" aria-hidden="true"></div>`;
+      const meta=[volume,duration].filter(Boolean).join(" • ");
+      return `<article class="product-card store-db-product">
+        ${imageHTML}
+        <div class="store-db-content">
+          <div class="product-type">${category}</div>
+          <h3>${name}</h3>
+          ${description ? `<p class="store-db-description">${description}</p>` : ""}
+          ${meta ? `<div class="store-db-meta">${meta}</div>` : ""}
+          <div class="store-db-price">${formatPrice(finalPrice)} <small>تومان</small></div>
+          ${discount ? `<div class="store-db-discount">${toFa(discount)}٪ تخفیف</div>` : ""}
+          <button class="btn btn-primary" type="button" data-product="${escapeStoreText(JSON.stringify({id:product.product_key,name:product.name,price:finalPrice,category:product.category||"سرویس",meta}))}" onclick="addToCart(JSON.parse(this.dataset.product))">افزودن به سبد خرید</button>
+        </div>
+      </article>`;
+    }
 
-          const product =
-            FIXED_PRODUCTS[plan.id];
+    async function loadStoreProducts(){
+      const targets={wireguard:document.getElementById("wireguardProducts"),v2box:document.getElementById("v2boxProducts"),jumpjump:document.getElementById("jumpjumpProducts")};
+      Object.values(targets).forEach(box=>{if(box)box.innerHTML=emptyStoreMessage()});
+      if(!supabaseClient) return;
+      try{
+        const {data,error}=await supabaseClient.from("products").select("product_key,name,category,price,active,description,volume,duration,stock,image_url,sort_order,discount_percent").eq("active",true).order("sort_order",{ascending:true}).order("name",{ascending:true});
+        if(error) throw error;
+        const activeKeys=new Set((data||[]).map(product=>String(product.product_key)));
+        cart=cart.filter(item=>activeKeys.has(String(item.id)));
+        saveCart();
+        updateCartUI();
+        const groups={wireguard:[],v2box:[],jumpjump:[]};
+        (data||[]).forEach(product=>{
+          const c=String(product.category||"").toLowerCase();
+          const group=c.includes("jump") ? "jumpjump" : c.includes("v2") ? "v2box" : "wireguard";
+          groups[group].push(product);
+        });
+        Object.entries(groups).forEach(([key,items])=>{
+          const box=targets[key];
+          if(box) box.innerHTML=items.length ? items.map(storeProductCard).join("") : emptyStoreMessage();
+        });
+      }catch(error){
+        console.warn("V2GURD public products could not be loaded:",error);
+        Object.values(targets).forEach(box=>{if(box)box.innerHTML='<div class="store-empty-state"><strong>بارگذاری محصولات ممکن نشد</strong><span>لطفاً کمی بعد دوباره تلاش کنید.</span></div>'});
+      }
+    }
 
-          return `
-
-            <article class="product-card ${plan.special ? "special" : ""}">
-
-              ${
-                plan.special
-                ? `<div class="product-badge">پیشنهاد ویژه</div>`
-                : ""
-              }
-
-              <div class="product-top">
-
-                <div class="product-icon">
-                  
-                </div>
-
-                <div>
-                  <h3>
-                    وایرگارد ${toFa(plan.gb)} گیگ
-                  </h3>
-
-                  <div class="product-type">
-                    تک‌کاربره • ۳۰ روزه
-                  </div>
-                </div>
-
-              </div>
-
-              <ul class="product-features">
-
-                <li>تک‌کاربره و تک‌سرور</li>
-                <li>IP ثابت</li>
-                <li>سرعت و پایداری بالا</li>
-                <li>اعتبار ۳۰ روزه</li>
-                <li>پشتیبانی سریع</li>
-
-              </ul>
-
-              <div class="product-price-row">
-
-                <div>
-                  <div class="price-label">
-                    قیمت نهایی
-                  </div>
-
-                  <div class="price">
-                    ${formatPrice(plan.price)}
-                    <span class="price-unit">
-                      تومان
-                    </span>
-                  </div>
-                </div>
-
-              </div>
-
-              <div class="product-actions">
-
-                <button
-                  class="btn btn-primary"
-                  onclick="addFixedProduct('${plan.id}')">
-                  افزودن به سبد
-                </button>
-
-                <button
-                  class="btn btn-outline"
-                  onclick="openProductDetail('${plan.id}')">
-                  جزئیات
-                </button>
-
-              </div>
-
-            </article>
-
-          `;
-
-        }).join("");
-
+    function renderWireguard(){
+      const box=document.getElementById("wireguardProducts");
+      if(box) box.innerHTML=emptyStoreMessage();
     }
 
 
@@ -5517,110 +5515,8 @@ ${formatPrice(total)}
     ========================================== */
 
     function renderV2Box(){
-
-      const box =
-        document.getElementById(
-          "v2boxProducts"
-        );
-
-      box.innerHTML =
-        V2BOX_PLANS.map(plan => `
-
-          <article class="product-card ${plan.special ? "special" : ""}">
-
-            ${
-              plan.special
-              ? `<div class="product-badge">${plan.status}</div>`
-              : ""
-            }
-
-            <div class="product-top">
-
-              <div class="product-icon">
-                ${plan.icon}
-              </div>
-
-              <div>
-                <h3>
-                  ${plan.title}
-                </h3>
-
-                <div class="product-type">
-                  ${plan.type} • ${plan.status}
-                </div>
-              </div>
-
-            </div>
-
-            <ul class="product-features">
-
-              ${plan.desc.map(
-                item =>
-                  `<li>${item}</li>`
-              ).join("")}
-
-              <li>
-                مناسب: ${plan.bestFor}
-              </li>
-
-            </ul>
-
-            <div class="volume-box">
-
-              <label>
-                انتخاب حجم
-              </label>
-
-              <select
-                id="volume-${plan.id}"
-                onchange="updateV2BoxPrice('${plan.id}')">
-
-                ${GB_OPTIONS.map(
-                  gb =>
-                    `<option value="${gb}">
-                      ${toFa(gb)} گیگ
-                    </option>`
-                ).join("")}
-
-              </select>
-
-              <div class="volume-total">
-
-                <span>
-                  قیمت هر گیگ:
-                  ${formatPrice(plan.pricePerGB)}
-                </span>
-
-                <strong id="total-${plan.id}">
-                  ${formatPrice(
-                    50 * plan.pricePerGB
-                  )}
-                </strong>
-
-              </div>
-
-            </div>
-
-            <div class="product-actions">
-
-              <button
-                class="btn btn-primary"
-                onclick="addV2BoxProduct('${plan.id}')">
-                افزودن به سبد
-              </button>
-
-              <button
-                class="btn btn-outline"
-                onclick="openV2BoxDetail('${plan.id}')">
-                جزئیات
-              </button>
-
-            </div>
-
-          </article>
-
-        `).join("");
-
+      const box=document.getElementById("v2boxProducts");
+      if(box) box.innerHTML=emptyStoreMessage();
     }
 
 
@@ -5658,9 +5554,8 @@ ${formatPrice(total)}
 
     function renderCompare(){
 
-      document.getElementById(
-        "compareBody"
-      ).innerHTML = '<tr><td colspan="4" style="text-align:center;padding:24px">محصول جدیدی برای نمایش وجود ندارد.</td></tr>';
+      const body=document.getElementById("compareBody");
+      if(body) body.innerHTML='<tr><td colspan="4" style="text-align:center;padding:24px">محصول جدیدی برای نمایش وجود ندارد.</td></tr>';
       return;
       V2BOX_PLANS.map(plan => `
 
@@ -5698,122 +5593,10 @@ ${formatPrice(total)}
     ========================================== */
 
     function renderJumpJump(){
-
-      const box =
-        document.getElementById(
-          "jumpjumpProducts"
-        );
-
-      box.innerHTML =
-        JUMPJUMP_PLANS.map(plan => {
-
-          const product =
-            FIXED_PRODUCTS[plan.id];
-
-          return `
-
-            <article class="product-card ${plan.special ? "special" : ""}">
-
-              ${
-                plan.special
-                ? `<div class="product-badge">${plan.status}</div>`
-                : ""
-              }
-
-              <div class="product-top">
-
-                <div class="product-icon">
-                  
-                </div>
-
-                <div>
-                  <h3>
-                    JumpJump
-                  </h3>
-
-                  <div class="product-type">
-                    ${toFa(plan.devices)} دستگاه •
-                    ${toFa(plan.months)} ماه
-                  </div>
-                </div>
-
-              </div>
-
-              <ul class="product-features">
-
-                <li>
-                  ${toFa(plan.devices)} دستگاه
-                </li>
-
-                <li>
-                  ${toFa(plan.months)} ماه اعتبار
-                </li>
-
-                <li>
-                  سرویس چند دستگاه
-                </li>
-
-                <li>
-                  پشتیبانی V2GURD
-                </li>
-
-                <li>
-                  مناسب استفاده روزمره
-                </li>
-
-              </ul>
-
-              <div class="product-price-row">
-
-                <div>
-
-                  <div class="price-label">
-                    قیمت
-                  </div>
-
-                  <div class="price">
-                    ${formatPrice(plan.price)}
-                    <span class="price-unit">
-                      تومان
-                    </span>
-                  </div>
-
-                </div>
-
-              </div>
-
-              <div class="product-actions">
-
-                <button
-                  class="btn ${
-                    plan.special
-                    ? "btn-gold"
-                    : "btn-primary"
-                  }"
-                  onclick="addFixedProduct('${plan.id}')">
-                  افزودن به سبد
-                </button>
-
-                <button
-                  class="btn btn-outline"
-                  onclick="openProductDetail('${plan.id}')">
-                  جزئیات
-                </button>
-
-              </div>
-
-            </article>
-
-          `;
-
-        }).join("");
-
+      const box=document.getElementById("jumpjumpProducts");
+      if(box) box.innerHTML=emptyStoreMessage();
     }
 
-
-    /* ==========================================
-       DOWNLOADS
-    ========================================== */
 
     function renderDownloads(){
 
@@ -7124,6 +6907,7 @@ ${formatPrice(cartTotal())}
       try{
 
         initSupabase();
+        loadStoreProducts();
 
         renderCategories();
         renderWireguard();
